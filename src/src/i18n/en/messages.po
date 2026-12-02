@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: rgglez-website\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-27 00:17-0600\n"
+"POT-Creation-Date: 2026-12-01 21:27-0600\n"
 "PO-Revision-Date: 2026-10-16 20:43-0600\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -136,57 +136,73 @@ msgstr "Results calculated."
 msgid "Copyright © %1$s %2$s"
 msgstr "Copyright © %1$s %2$s"
 
-#: src/components/Header.astro:43
+#: src/components/Header.astro:44
 #, javascript-format
 msgid "Skip to content"
 msgstr "Skip to content"
 
-#: src/components/Header.astro:71 src/components/Header.astro:72
+#: src/components/Header.astro:74 src/components/Header.astro:75
 #, javascript-format
 msgid "Open Menu"
 msgstr "Open Menu"
 
-#: src/components/Header.astro:73
+#: src/components/Header.astro:76
 #, javascript-format
 msgid "Close Menu"
 msgstr "Close Menu"
 
-#: src/components/Header.astro:94 src/components/PortfolioTabs.astro:51
-#: src/pages/[lang]/cv/index.astro:374
-#: src/pages/[lang]/portfolio/index.astro:21
-#: src/pages/[lang]/portfolio/index.astro:29
+#: src/components/Header.astro:99 src/components/PortfolioTabs.astro:51
+#: src/pages/[lang]/cv/index.astro:375
+#: src/pages/[lang]/portfolio/index.astro:22
+#: src/pages/[lang]/portfolio/index.astro:30
 #, javascript-format
 msgid "Portfolio"
 msgstr "Portfolio"
 
-#: src/components/Header.astro:102 src/pages/[lang]/cv/index.astro:169
+#: src/components/Header.astro:107 src/pages/[lang]/cv/index.astro:170
 #, javascript-format
 msgid "CV"
 msgstr "CV"
 
-#: src/components/Header.astro:110 src/pages/[lang]/archives/[...page].astro:44
+#: src/components/Header.astro:115 src/pages/[lang]/archives/[...page].astro:44
 #, javascript-format
 msgid "Blog"
 msgstr "Blog"
 
-#: src/components/Header.astro:120 src/components/Header.astro:121
-#: src/components/Header.astro:124 src/pages/[lang]/search.astro:21
+#: src/components/Header.astro:125 src/components/Header.astro:126
+#: src/components/Header.astro:129 src/pages/[lang]/search.astro:21
 #: src/pages/[lang]/search.astro:23 src/pages/search.astro:15
 #: src/pages/search.astro:17
 #, javascript-format
 msgid "Search"
 msgstr "Search"
 
-#: src/components/Header.astro:132 src/components/Header.astro:133
-#: src/components/Header.astro:140
+#: src/components/Header.astro:137 src/components/Header.astro:138
+#: src/components/Header.astro:145
 #, javascript-format
 msgid "RSS Feed"
 msgstr "RSS Feed"
 
-#: src/components/Header.astro:174
+#: src/components/Header.astro:179
 #, javascript-format
 msgid "Toggles light & dark"
 msgstr "Toggles light & dark"
+
+#: src/components/Header.astro:189 src/components/Header.astro:190
+#: src/components/Header.astro:206
+#, javascript-format
+msgid "Color theme"
+msgstr "Color theme"
+
+#: src/components/Header.astro:211
+#, javascript-format
+msgid "Warm theme"
+msgstr "Warm theme"
+
+#: src/components/Header.astro:212
+#, javascript-format
+msgid "Cool theme"
+msgstr "Cool theme"
 
 #: src/components/LangMenu.astro:28 src/components/LangMenu.astro:29
 #: src/components/LangMenu.astro:34
@@ -215,7 +231,7 @@ msgstr ""
 msgid "License for original content:"
 msgstr "License for original content:"
 
-#: src/components/LicenseModal.astro:58 src/layouts/PostDetails.astro:252
+#: src/components/LicenseModal.astro:58 src/layouts/PostDetails.astro:250
 #, javascript-format
 msgid "Non-original content is included or referenced under fair use."
 msgstr "Non-original content is included or referenced under fair use."
@@ -387,27 +403,27 @@ msgstr "Filter…"
 msgid "Filter tags"
 msgstr "Filter tags"
 
-#: src/layouts/PostDetails.astro:222
+#: src/layouts/PostDetails.astro:220
 #, javascript-format
 msgid "Copy"
 msgstr "Copy"
 
-#: src/layouts/PostDetails.astro:223
+#: src/layouts/PostDetails.astro:221
 #, javascript-format
 msgid "Copied"
 msgstr "Copied"
 
-#: src/layouts/PostDetails.astro:249
+#: src/layouts/PostDetails.astro:247
 #, javascript-format
 msgid "Read the License for the original content"
 msgstr "Read the License for the original content"
 
-#: src/layouts/PostDetails.astro:285
+#: src/layouts/PostDetails.astro:283
 #, javascript-format
 msgid "Previous Post"
 msgstr "Previous Post"
 
-#: src/layouts/PostDetails.astro:298
+#: src/layouts/PostDetails.astro:296
 #, javascript-format
 msgid "Next Post"
 msgstr "Next Post"
@@ -449,82 +465,82 @@ msgstr "Archive"
 msgid "All the articles I've archived."
 msgstr "All the articles I've archived."
 
-#: src/pages/[lang]/cv/index.astro:45
+#: src/pages/[lang]/cv/index.astro:46
 #, javascript-format
 msgid "Present"
 msgstr "Present"
 
-#: src/pages/[lang]/cv/index.astro:51
+#: src/pages/[lang]/cv/index.astro:52
 #, javascript-format
 msgid "Remote"
 msgstr "Remote"
 
-#: src/pages/[lang]/cv/index.astro:52
+#: src/pages/[lang]/cv/index.astro:53
 #, javascript-format
 msgid "On-site"
 msgstr "On-site"
 
-#: src/pages/[lang]/cv/index.astro:53
+#: src/pages/[lang]/cv/index.astro:54
 #, javascript-format
 msgid "Hybrid"
 msgstr "Hybrid"
 
-#: src/pages/[lang]/cv/index.astro:72
+#: src/pages/[lang]/cv/index.astro:73
 #, javascript-format
 msgid "Experience"
 msgstr "Experience"
 
-#: src/pages/[lang]/cv/index.astro:92
+#: src/pages/[lang]/cv/index.astro:93
 #, javascript-format
 msgid "Education"
 msgstr "Education"
 
-#: src/pages/[lang]/cv/index.astro:104
+#: src/pages/[lang]/cv/index.astro:105
 #, javascript-format
 msgid "Courses"
 msgstr "Courses"
 
-#: src/pages/[lang]/cv/index.astro:109
+#: src/pages/[lang]/cv/index.astro:110
 #, javascript-format
 msgid "Volunteering"
 msgstr "Volunteering"
 
-#: src/pages/[lang]/cv/index.astro:123
+#: src/pages/[lang]/cv/index.astro:124
 #, javascript-format
 msgid "Skills"
 msgstr "Skills"
 
-#: src/pages/[lang]/cv/index.astro:145 src/pages/[lang]/cv/index.astro:373
+#: src/pages/[lang]/cv/index.astro:146 src/pages/[lang]/cv/index.astro:374
 #, javascript-format
 msgid "Projects"
 msgstr "Projects"
 
-#: src/pages/[lang]/cv/index.astro:147 src/pages/[lang]/cv/index.astro:381
+#: src/pages/[lang]/cv/index.astro:148 src/pages/[lang]/cv/index.astro:382
 #, javascript-format
 msgid "Spoken languages"
 msgstr "Spoken languages"
 
-#: src/pages/[lang]/cv/index.astro:149 src/pages/[lang]/cv/index.astro:396
+#: src/pages/[lang]/cv/index.astro:150 src/pages/[lang]/cv/index.astro:397
 #, javascript-format
 msgid "Interests"
 msgstr "Interests"
 
-#: src/pages/[lang]/cv/index.astro:170
+#: src/pages/[lang]/cv/index.astro:171
 #, javascript-format
 msgid "Curriculum vitae"
 msgstr "Curriculum vitae"
 
-#: src/pages/[lang]/cv/index.astro:202
+#: src/pages/[lang]/cv/index.astro:203
 #, javascript-format
 msgid "Objective"
 msgstr "Objective"
 
-#: src/pages/[lang]/cv/index.astro:209
+#: src/pages/[lang]/cv/index.astro:210
 #, javascript-format
 msgid "Filter"
 msgstr "Filter"
 
-#: src/pages/[lang]/cv/index.astro:214
+#: src/pages/[lang]/cv/index.astro:215
 #, javascript-format
 msgid ""
 "Pick profiles or tags to filter the highlights. An item is shown if it "
@@ -533,42 +549,42 @@ msgstr ""
 "Pick profiles or tags to filter the highlights. An item is shown if it "
 "matches any selected tag."
 
-#: src/pages/[lang]/cv/index.astro:219
+#: src/pages/[lang]/cv/index.astro:220
 #, javascript-format
 msgid "Profiles"
 msgstr "Profiles"
 
-#: src/pages/[lang]/cv/index.astro:238
+#: src/pages/[lang]/cv/index.astro:239
 #, javascript-format
 msgid "Clear filters"
 msgstr "Clear filters"
 
-#: src/pages/[lang]/cv/index.astro:243
+#: src/pages/[lang]/cv/index.astro:244
 #, javascript-format
 msgid "Search tags"
 msgstr "Search tags"
 
-#: src/pages/[lang]/cv/index.astro:249
+#: src/pages/[lang]/cv/index.astro:250
 #, javascript-format
 msgid "Type a tag and press Enter"
 msgstr "Type a tag and press Enter"
 
-#: src/pages/[lang]/cv/index.astro:252
+#: src/pages/[lang]/cv/index.astro:253
 #, javascript-format
 msgid "Tag not found"
 msgstr "Tag not found"
 
-#: src/pages/[lang]/cv/index.astro:253
+#: src/pages/[lang]/cv/index.astro:254
 #, javascript-format
 msgid "Remove tag %s"
 msgstr "Remove tag %s"
 
-#: src/pages/[lang]/cv/index.astro:261
+#: src/pages/[lang]/cv/index.astro:262
 #, javascript-format
 msgid "All tags (%d)"
 msgstr "All tags (%d)"
 
-#: src/pages/[lang]/cv/index.astro:282
+#: src/pages/[lang]/cv/index.astro:283
 #, javascript-format
 msgid "Sections"
 msgstr "Sections"
@@ -588,7 +604,7 @@ msgstr "Recent Posts"
 msgid "All Posts"
 msgstr "All Posts"
 
-#: src/pages/[lang]/portfolio/index.astro:22
+#: src/pages/[lang]/portfolio/index.astro:23
 #, javascript-format
 msgid "Public GitHub projects by language and topics."
 msgstr "Public GitHub projects by language and topics."

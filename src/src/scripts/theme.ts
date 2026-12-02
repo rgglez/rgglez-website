@@ -2,6 +2,12 @@
 const THEME = "theme";
 const LIGHT = "light";
 const DARK = "dark";
+const PALETTE = "palette";
+
+// Paleta: "warm" es el default; "cool" solo si el visitante la guardó
+function getPalette(): string {
+  return localStorage.getItem(PALETTE) === "cool" ? "cool" : "warm";
+}
 
 // Initial color scheme
 // Can be "light", "dark", or empty string for system's prefers-color-scheme
@@ -31,6 +37,17 @@ function setPreference(): void {
 
 function reflectPreference(): void {
   document.firstElementChild?.setAttribute("data-theme", themeValue);
+
+  const palette = getPalette();
+  document.firstElementChild?.setAttribute("data-palette", palette);
+  document
+    .querySelectorAll<HTMLElement>("#palette-menu [data-palette]")
+    .forEach(el =>
+      el.setAttribute(
+        "aria-checked",
+        String(el.dataset.palette === palette)
+      )
+    );
 
   document.querySelector("#theme-btn")?.setAttribute("aria-label", themeValue);
 
@@ -81,7 +98,37 @@ function setThemeFeature(): void {
     window.theme?.setTheme(themeValue);
     setPreference();
   });
+
+  const paletteBtn = document.querySelector("#palette-btn");
+  const paletteMenu = document.querySelector("#palette-menu");
+  if (!paletteBtn || !paletteMenu) return;
+
+  paletteBtn.addEventListener("click", e => {
+    e.stopPropagation();
+    const isOpen = paletteBtn.getAttribute("aria-expanded") === "true";
+    paletteBtn.setAttribute("aria-expanded", String(!isOpen));
+    paletteMenu.classList.toggle("hidden", isOpen);
+  });
+
+  paletteMenu.addEventListener("click", e => {
+    const item = (e.target as Element).closest<HTMLElement>("[data-palette]");
+    if (!item?.dataset.palette) return;
+    localStorage.setItem(PALETTE, item.dataset.palette);
+    reflectPreference();
+    closePaletteMenu();
+  });
 }
+
+function closePaletteMenu(): void {
+  document.querySelector("#palette-btn")?.setAttribute("aria-expanded", "false");
+  document.querySelector("#palette-menu")?.classList.add("hidden");
+}
+
+// Registrados una sola vez: consultan el DOM vigente tras cada navegación
+document.addEventListener("click", closePaletteMenu);
+document.addEventListener("keydown", e => {
+  if (e.key === "Escape") closePaletteMenu();
+});
 
 // Set up theme features after page load
 setThemeFeature();

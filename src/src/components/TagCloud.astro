@@ -99,10 +99,13 @@ const { _ } = useGettext(Astro);
       }
     }
 
-    // Restart when theme toggles (data-theme changes on <html>)
+    // Restart when theme or palette toggles (data-theme/data-palette on <html>)
     const themeObserver = new MutationObserver((mutations) => {
       for (const m of mutations) {
-        if (m.attributeName === "data-theme") {
+        if (
+          m.attributeName === "data-theme" ||
+          m.attributeName === "data-palette"
+        ) {
           startCloud();
           break;
         }

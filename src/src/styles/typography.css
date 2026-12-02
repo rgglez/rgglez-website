@@ -39,7 +39,7 @@
     }
 
     li {
-      @apply marker:text-[#8c826c] dark:marker:text-[#625c4a];
+      @apply marker:text-(--marker);
     }
 
     /* Los guiones suaves (&shy;) los inserta @rgglez/rehype-hyphenate en build;

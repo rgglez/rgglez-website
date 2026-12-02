@@ -224,6 +224,11 @@ const structuredData = jsonLd ?? articleStructuredData;
 
         // Set theme immediately to prevent flash
         document.firstElementChild?.setAttribute("data-theme", themeValue);
+        // Paleta: "warm" (default) o "cool" si se guardó
+        document.firstElementChild?.setAttribute(
+          "data-palette",
+          localStorage.getItem("palette") === "cool" ? "cool" : "warm"
+        );
 
         // Export minimal API for external script
         window.theme = {

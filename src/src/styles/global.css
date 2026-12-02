@@ -20,6 +20,7 @@ html[data-theme="light"] {
   /* Barra superior: un paso más oscura que los laterales */
   --nav: #d6ccb1;
   --nav-border: #c4b896;
+  --marker: #8c826c;
 }
 
 html[data-theme="dark"] {
@@ -34,6 +35,37 @@ html[data-theme="dark"] {
   /* Barra superior: un paso más clara que la hoja */
   --nav: #26211a;
   --nav-border: #3a3326;
+  --marker: #625c4a;
+}
+
+/* Tema frío. Claro: grises azulados, nunca blanco, para no cansar la vista. */
+html[data-palette="cool"][data-theme="light"] {
+  --background: #e6e9ee;
+  --foreground: #4a5361;
+  --heading: #1b2230;
+  --accent: #0b5cc4;
+  --accent-2: #2f7bd8;
+  --muted: #dbe0e6;
+  --border: #cdd3dc;
+  --side: #d6dbe2;
+  --nav: #c9d0da;
+  --nav-border: #b4bdc9;
+  --marker: #7d8794;
+}
+
+/* Tema frío. Obscuro: basado en la paleta "dark default" de GitHub. */
+html[data-palette="cool"][data-theme="dark"] {
+  --background: #0d1117;
+  --foreground: #9198a1;
+  --heading: #e6edf3;
+  --accent: #4493f8;
+  --accent-2: #79c0ff;
+  --muted: #151b23;
+  --border: #21262d;
+  --side: #010409;
+  --nav: #161b22;
+  --nav-border: #30363d;
+  --marker: #4d5662;
 }
 
 @theme inline {

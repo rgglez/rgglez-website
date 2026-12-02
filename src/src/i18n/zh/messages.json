@@ -1,579 +1,69 @@
 {
-   "headers" : {
-      "Language" : "zh",
-      "Report-Msgid-Bugs-To" : "",
-      "Content-Type" : "text/plain; charset=UTF-8",
-      "POT-Creation-Date" : "2026-11-27 00:17-0600",
-      "Language-Team" : "none",
-      "Last-Translator" : "Automatically generated",
-      "Project-Id-Version" : "rgglez-website",
-      "PO-Revision-Date" : "2026-10-16 20:43-0600",
-      "Plural-Forms" : "nplurals=1; plural=0;",
-      "Content-Transfer-Encoding" : "8bit",
-      "MIME-Version" : "1.0"
-   },
    "charset" : "utf-8",
    "translations" : {
+      "" : {
+         "" : {
+            "msgstr" : [
+               "Project-Id-Version: rgglez-website\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2026-12-01 21:27-0600\nPO-Revision-Date: 2026-10-16 20:43-0600\nLast-Translator: Automatically generated\nLanguage-Team: none\nLanguage: zh\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=1; plural=0;\n"
+            ],
+            "msgid" : ""
+         }
+      },
       "app" : {
-         "Page Not Found" : {
-            "msgid" : "Page Not Found",
-            "msgctxt" : "app",
-            "msgstr" : [
-               "页面未找到"
-            ]
-         },
-         "Tags" : {
-            "msgctxt" : "app",
-            "msgstr" : [
-               "标签"
-            ],
-            "msgid" : "Tags"
-         },
-         "Formula" : {
-            "msgstr" : [
-               "公式"
-            ],
-            "msgctxt" : "app",
-            "msgid" : "Formula"
-         },
-         "Budget at completion" : {
-            "msgctxt" : "app",
-            "msgstr" : [
-               "完工预算"
-            ],
-            "msgid" : "Budget at completion"
-         },
-         "Posts (page %s)" : {
-            "msgid" : "Posts (page %s)",
-            "msgstr" : [
-               "文章（第 %s 页）"
-            ],
-            "msgctxt" : "app"
-         },
-         "Portfolio" : {
-            "msgstr" : [
-               "作品集"
-            ],
-            "msgctxt" : "app",
-            "msgid" : "Portfolio"
-         },
-         "%d result." : {
-            "msgid" : "%d result.",
-            "msgstr" : [
-               "%d 条结果。"
-            ],
-            "msgid_plural" : "%d results.",
-            "msgctxt" : "app"
-         },
-         "Clear filters" : {
-            "msgctxt" : "app",
-            "msgstr" : [
-               "清除筛选"
-            ],
-            "msgid" : "Clear filters"
-         },
-         "No answers yet" : {
-            "msgid" : "No answers yet",
-            "msgctxt" : "app",
-            "msgstr" : [
-               "尚未作答"
-            ]
-         },
-         "Sections" : {
-            "msgstr" : [
-               "章节"
-            ],
-            "msgctxt" : "app",
-            "msgid" : "Sections"
-         },
-         "%1$d of %2$d correct" : {
-            "msgid" : "%1$d of %2$d correct",
-            "msgctxt" : "app",
-            "msgstr" : [
-               "%2$d 题中答对 %1$d 题"
-            ]
-         },
-         "Non-original content is included or referenced under fair use." : {
-            "msgid" : "Non-original content is included or referenced under fair use.",
-            "msgstr" : [
-               "非原创内容依据合理使用原则收录或引用。"
-            ],
-            "msgctxt" : "app"
-         },
-         "Copied" : {
-            "msgstr" : [
-               "已复制"
-            ],
-            "msgctxt" : "app",
-            "msgid" : "Copied"
-         },
-         "Experience" : {
-            "msgstr" : [
-               "工作经历"
-            ],
-            "msgctxt" : "app",
-            "msgid" : "Experience"
-         },
-         "Search" : {
-            "msgid" : "Search",
-            "msgstr" : [
-               "搜索"
-            ],
-            "msgctxt" : "app"
-         },
-         "Question %1$d of %2$d" : {
-            "msgid" : "Question %1$d of %2$d",
-            "msgstr" : [
-               "第 %1$d 题，共 %2$d 题"
-            ],
-            "msgctxt" : "app"
-         },
-         "Pick profiles or tags to filter the highlights. An item is shown if it matches any selected tag." : {
-            "msgid" : "Pick profiles or tags to filter the highlights. An item is shown if it matches any selected tag.",
-            "msgstr" : [
-               "选择档案或标签来筛选成就。只要与任一所选标签匹配，条目就会显示。"
-            ],
-            "msgctxt" : "app"
-         },
-         "Enter the amounts in the same currency. Use a single cutoff date for PV, EV and AC." : {
-            "msgid" : "Enter the amounts in the same currency. Use a single cutoff date for PV, EV and AC.",
-            "msgctxt" : "app",
-            "msgstr" : [
-               "请使用同一种货币输入金额。PV、EV 和 AC 请使用同一个截止日期。"
-            ]
-         },
-         "Search ..." : {
-            "msgstr" : [
-               "搜索…"
-            ],
-            "msgctxt" : "app",
-            "msgid" : "Search ..."
-         },
-         "Remove tag %s" : {
-            "msgctxt" : "app",
-            "msgstr" : [
-               "移除标签 %s"
-            ],
-            "msgid" : "Remove tag %s"
-         },
-         "Projects" : {
-            "msgstr" : [
-               "项目"
-            ],
-            "msgctxt" : "app",
-            "msgid" : "Projects"
-         },
-         "All Posts" : {
-            "msgid" : "All Posts",
-            "msgstr" : [
-               "全部文章"
-            ],
-            "msgctxt" : "app"
-         },
-         "Search tags" : {
-            "msgid" : "Search tags",
-            "msgstr" : [
-               "搜索标签"
-            ],
-            "msgctxt" : "app"
-         },
-         "Recent Posts" : {
-            "msgid" : "Recent Posts",
-            "msgctxt" : "app",
-            "msgstr" : [
-               "最新文章"
-            ]
-         },
-         "Next Post" : {
-            "msgstr" : [
-               "下一篇"
-            ],
-            "msgctxt" : "app",
-            "msgid" : "Next Post"
-         },
-         "The quiz \"%s\" has no questions." : {
-            "msgstr" : [
-               "测验“%s”没有题目。"
-            ],
-            "msgctxt" : "app",
-            "msgid" : "The quiz \"%s\" has no questions."
-         },
-         "Indicator" : {
-            "msgctxt" : "app",
-            "msgstr" : [
-               "指标"
-            ],
-            "msgid" : "Indicator"
-         },
-         "Updated:" : {
-            "msgstr" : [
-               "更新于："
-            ],
-            "msgctxt" : "app",
-            "msgid" : "Updated:"
-         },
-         "Type a tag and press Enter" : {
-            "msgctxt" : "app",
-            "msgstr" : [
-               "输入标签并按回车"
-            ],
-            "msgid" : "Type a tag and press Enter"
-         },
-         "Assumption to estimate the final cost (EAC)" : {
-            "msgid" : "Assumption to estimate the final cost (EAC)",
-            "msgctxt" : "app",
-            "msgstr" : [
-               "估算完工成本 (EAC) 的假设"
-            ]
-         },
-         "True or false" : {
-            "msgstr" : [
-               "判断题"
-            ],
-            "msgctxt" : "app",
-            "msgid" : "True or false"
-         },
-         "Toggles light & dark" : {
-            "msgstr" : [
-               "切换浅色/深色模式"
-            ],
-            "msgctxt" : "app",
-            "msgid" : "Toggles light & dark"
-         },
-         "About" : {
-            "msgctxt" : "app",
-            "msgstr" : [
-               "关于"
-            ],
-            "msgid" : "About"
-         },
-         "Copy" : {
-            "msgid" : "Copy",
-            "msgctxt" : "app",
-            "msgstr" : [
-               "复制"
-            ]
-         },
-         "Multiple answers" : {
-            "msgstr" : [
-               "多选题"
-            ],
-            "msgctxt" : "app",
-            "msgid" : "Multiple answers"
-         },
-         "Check" : {
-            "msgstr" : [
-               "检查"
-            ],
-            "msgctxt" : "app",
-            "msgid" : "Check"
-         },
-         "Spoken languages" : {
-            "msgid" : "Spoken languages",
-            "msgstr" : [
-               "语言能力"
-            ],
-            "msgctxt" : "app"
-         },
-         "The full text of this license is not bundled on this site. Use the official license link above." : {
-            "msgid" : "The full text of this license is not bundled on this site. Use the official license link above.",
-            "msgctxt" : "app",
-            "msgstr" : [
-               "本站未收录此许可协议的全文。请使用上方的官方许可协议链接。"
-            ]
-         },
-         "Back To Top" : {
-            "msgstr" : [
-               "返回顶部"
-            ],
-            "msgctxt" : "app",
-            "msgid" : "Back To Top"
-         },
-         "Go to previous page" : {
-            "msgid" : "Go to previous page",
-            "msgctxt" : "app",
-            "msgstr" : [
-               "前往上一页"
-            ]
-         },
-         "Remote" : {
-            "msgstr" : [
-               "远程"
-            ],
-            "msgctxt" : "app",
-            "msgid" : "Remote"
-         },
-         "Incorrect answer" : {
-            "msgstr" : [
-               "错误答案"
-            ],
-            "msgctxt" : "app",
-            "msgid" : "Incorrect answer"
-         },
          "All the articles I've archived." : {
+            "msgid" : "All the articles I've archived.",
             "msgstr" : [
                "所有已归档的文章。"
             ],
-            "msgctxt" : "app",
-            "msgid" : "All the articles I've archived."
-         },
-         "Featured" : {
-            "msgid" : "Featured",
-            "msgstr" : [
-               "精选"
-            ],
             "msgctxt" : "app"
          },
-         "Correct" : {
+         "Search" : {
             "msgstr" : [
-               "正确"
+               "搜索"
             ],
-            "msgctxt" : "app",
-            "msgid" : "Correct"
+            "msgid" : "Search",
+            "msgctxt" : "app"
          },
-         "DEV mode warning!" : {
+         "Posts (page %s)" : {
+            "msgctxt" : "app",
             "msgstr" : [
-               "开发模式警告！"
+               "文章（第 %s 页）"
             ],
-            "msgctxt" : "app",
-            "msgid" : "DEV mode warning!"
+            "msgid" : "Posts (page %s)"
          },
-         "Browse tags" : {
+         "You need to build the project at least once to see search results during development." : {
             "msgstr" : [
-               "浏览标签"
+               "开发期间需要至少构建一次项目才能看到搜索结果。"
             ],
-            "msgctxt" : "app",
-            "msgid" : "Browse tags"
+            "msgid" : "You need to build the project at least once to see search results during development.",
+            "msgctxt" : "app"
          },
-         "Go back" : {
+         "Cool theme" : {
             "msgctxt" : "app",
+            "msgid" : "Cool theme",
             "msgstr" : [
-               "返回"
-            ],
-            "msgid" : "Go back"
-         },
-         "Close license" : {
-            "msgid" : "Close license",
-            "msgctxt" : "app",
-            "msgstr" : [
-               "关闭许可协议"
+               "冷色主题"
             ]
-         },
-         "Hide explanation" : {
-            "msgid" : "Hide explanation",
-            "msgctxt" : "app",
-            "msgstr" : [
-               "隐藏解释"
-            ]
-         },
-         "CV" : {
-            "msgid" : "CV",
-            "msgctxt" : "app",
-            "msgstr" : [
-               "简历"
-            ]
-         },
-         "site" : {
-            "msgid" : "site",
-            "msgctxt" : "app",
-            "msgstr" : [
-               "网站"
-            ]
-         },
-         "Skip to content" : {
-            "msgstr" : [
-               "跳到正文"
-            ],
-            "msgctxt" : "app",
-            "msgid" : "Skip to content"
          },
          "Incorrect" : {
-            "msgid" : "Incorrect",
-            "msgctxt" : "app",
             "msgstr" : [
                "错误"
-            ]
-         },
-         "Explain" : {
-            "msgid" : "Explain",
-            "msgctxt" : "app",
-            "msgstr" : [
-               "解释"
-            ]
-         },
-         "Your browser does not support canvas." : {
-            "msgctxt" : "app",
-            "msgstr" : [
-               "你的浏览器不支持 canvas。"
             ],
-            "msgid" : "Your browser does not support canvas."
+            "msgid" : "Incorrect",
+            "msgctxt" : "app"
          },
-         "Languages" : {
-            "msgid" : "Languages",
-            "msgctxt" : "app",
+         "Page Not Found" : {
+            "msgid" : "Page Not Found",
             "msgstr" : [
-               "编程语言"
-            ]
-         },
-         "All the articles with the tag \"%s\"." : {
-            "msgid" : "All the articles with the tag \"%s\".",
-            "msgctxt" : "app",
-            "msgstr" : [
-               "所有带有标签“%s”的文章。"
-            ]
-         },
-         "Spotify player" : {
-            "msgctxt" : "app",
-            "msgstr" : [
-               "Spotify 播放器"
-            ],
-            "msgid" : "Spotify player"
-         },
-         "Correct answers" : {
-            "msgctxt" : "app",
-            "msgstr" : [
-               "正确答案"
-            ],
-            "msgid" : "Correct answers"
-         },
-         "%1$s (page %2$s)" : {
-            "msgid" : "%1$s (page %2$s)",
-            "msgctxt" : "app",
-            "msgstr" : [
-               "%1$s（第 %2$s 页）"
-            ]
-         },
-         "Prev" : {
-            "msgstr" : [
-               "上一页"
-            ],
-            "msgctxt" : "app",
-            "msgid" : "Prev"
-         },
-         "License for original content:" : {
-            "msgid" : "License for original content:",
-            "msgstr" : [
-               "原创内容许可协议："
+               "页面未找到"
             ],
             "msgctxt" : "app"
          },
-         "Result" : {
+         "Copyright © %1$s %2$s" : {
             "msgctxt" : "app",
+            "msgid" : "Copyright © %1$s %2$s",
             "msgstr" : [
-               "结果"
-            ],
-            "msgid" : "Result"
-         },
-         "Present" : {
-            "msgstr" : [
-               "至今"
-            ],
-            "msgctxt" : "app",
-            "msgid" : "Present"
-         },
-         "breadcrumb" : {
-            "msgstr" : [
-               "面包屑导航"
-            ],
-            "msgctxt" : "app",
-            "msgid" : "breadcrumb"
-         },
-         "Filter…" : {
-            "msgctxt" : "app",
-            "msgstr" : [
-               "筛选…"
-            ],
-            "msgid" : "Filter…"
-         },
-         "Could not load the local license text. Use the official license link above." : {
-            "msgid" : "Could not load the local license text. Use the official license link above.",
-            "msgstr" : [
-               "无法加载本地许可协议文本。请使用上方的官方许可协议链接。"
-            ],
-            "msgctxt" : "app"
-         },
-         "Share this post on:" : {
-            "msgid" : "Share this post on:",
-            "msgctxt" : "app",
-            "msgstr" : [
-               "分享这篇文章到："
-            ]
-         },
-         "Change language" : {
-            "msgid" : "Change language",
-            "msgstr" : [
-               "切换语言"
-            ],
-            "msgctxt" : "app"
-         },
-         "No language selected." : {
-            "msgid" : "No language selected.",
-            "msgstr" : [
-               "未选择语言。"
-            ],
-            "msgctxt" : "app"
-         },
-         "Interests" : {
-            "msgstr" : [
-               "兴趣"
-            ],
-            "msgctxt" : "app",
-            "msgid" : "Interests"
-         },
-         "Skills" : {
-            "msgid" : "Skills",
-            "msgstr" : [
-               "技能"
-            ],
-            "msgctxt" : "app"
-         },
-         "Archive" : {
-            "msgid" : "Archive",
-            "msgctxt" : "app",
-            "msgstr" : [
-               "归档"
-            ]
-         },
-         "Go to next page" : {
-            "msgid" : "Go to next page",
-            "msgstr" : [
-               "前往下一页"
-            ],
-            "msgctxt" : "app"
-         },
-         "Posts" : {
-            "msgctxt" : "app",
-            "msgstr" : [
-               "文章"
-            ],
-            "msgid" : "Posts"
-         },
-         "Tag: %s" : {
-            "msgid" : "Tag: %s",
-            "msgstr" : [
-               "标签：%s"
-            ],
-            "msgctxt" : "app"
-         },
-         "Search any article ..." : {
-            "msgid" : "Search any article ...",
-            "msgctxt" : "app",
-            "msgstr" : [
-               "搜索任意文章…"
-            ]
-         },
-         "Topics" : {
-            "msgstr" : [
-               "主题"
-            ],
-            "msgctxt" : "app",
-            "msgid" : "Topics"
-         },
-         "Read the License for the original content" : {
-            "msgid" : "Read the License for the original content",
-            "msgctxt" : "app",
-            "msgstr" : [
-               "阅读原创内容许可协议"
+               "版权所有 © %1$s %2$s"
             ]
          },
          "All the articles I've posted." : {
@@ -583,123 +73,108 @@
             ],
             "msgctxt" : "app"
          },
-         "RSS Feed" : {
+         "Budget at completion" : {
+            "msgid" : "Budget at completion",
             "msgstr" : [
-               "RSS 订阅"
-            ],
-            "msgctxt" : "app",
-            "msgid" : "RSS Feed"
-         },
-         "Volunteering" : {
-            "msgstr" : [
-               "志愿活动"
-            ],
-            "msgctxt" : "app",
-            "msgid" : "Volunteering"
-         },
-         "Actual cost" : {
-            "msgid" : "Actual cost",
-            "msgstr" : [
-               "实际成本"
+               "完工预算"
             ],
             "msgctxt" : "app"
          },
-         "Filter" : {
-            "msgstr" : [
-               "筛选"
-            ],
+         "Earned value form" : {
             "msgctxt" : "app",
-            "msgid" : "Filter"
-         },
-         "On-site" : {
-            "msgid" : "On-site",
             "msgstr" : [
-               "现场"
+               "挣值计算表"
+            ],
+            "msgid" : "Earned value form"
+         },
+         "DEV mode warning!" : {
+            "msgid" : "DEV mode warning!",
+            "msgstr" : [
+               "开发模式警告！"
             ],
             "msgctxt" : "app"
          },
-         "Filter tags" : {
+         "Tag: %s" : {
             "msgstr" : [
-               "筛选标签"
+               "标签：%s"
             ],
-            "msgctxt" : "app",
-            "msgid" : "Filter tags"
+            "msgid" : "Tag: %s",
+            "msgctxt" : "app"
          },
-         "Earned value" : {
-            "msgid" : "Earned value",
+         "Recent Posts" : {
             "msgctxt" : "app",
             "msgstr" : [
-               "挣值"
+               "最新文章"
+            ],
+            "msgid" : "Recent Posts"
+         },
+         "Tag not found" : {
+            "msgid" : "Tag not found",
+            "msgstr" : [
+               "未找到该标签"
+            ],
+            "msgctxt" : "app"
+         },
+         "Projects" : {
+            "msgid" : "Projects",
+            "msgstr" : [
+               "项目"
+            ],
+            "msgctxt" : "app"
+         },
+         "Skip to content" : {
+            "msgctxt" : "app",
+            "msgid" : "Skip to content",
+            "msgstr" : [
+               "跳到正文"
             ]
          },
-         "Courses" : {
-            "msgid" : "Courses",
+         "Prev" : {
+            "msgid" : "Prev",
             "msgstr" : [
-               "课程"
+               "上一页"
             ],
             "msgctxt" : "app"
          },
-         "Results calculated." : {
-            "msgctxt" : "app",
+         "Type a tag and press Enter" : {
+            "msgid" : "Type a tag and press Enter",
             "msgstr" : [
-               "已计算结果。"
-            ],
-            "msgid" : "Results calculated."
-         },
-         "No results." : {
-            "msgid" : "No results.",
-            "msgctxt" : "app",
-            "msgstr" : [
-               "没有结果。"
-            ]
-         },
-         "The observed cost efficiency continues" : {
-            "msgctxt" : "app",
-            "msgstr" : [
-               "保持目前观察到的成本效率"
-            ],
-            "msgid" : "The observed cost efficiency continues"
-         },
-         "Education" : {
-            "msgid" : "Education",
-            "msgstr" : [
-               "教育背景"
+               "输入标签并按回车"
             ],
             "msgctxt" : "app"
          },
-         "Hybrid" : {
-            "msgctxt" : "app",
+         "404 Not Found" : {
             "msgstr" : [
-               "混合"
+               "404 未找到"
             ],
-            "msgid" : "Hybrid"
+            "msgid" : "404 Not Found",
+            "msgctxt" : "app"
          },
-         "Curriculum vitae" : {
-            "msgid" : "Curriculum vitae",
+         "Warm theme" : {
+            "msgid" : "Warm theme",
             "msgstr" : [
-               "个人简历"
+               "暖色主题"
             ],
             "msgctxt" : "app"
          },
-         "%d star" : {
-            "msgid" : "%d star",
-            "msgid_plural" : "%d stars",
+         "Tags" : {
+            "msgid" : "Tags",
             "msgstr" : [
-               "%d 颗星"
+               "标签"
             ],
             "msgctxt" : "app"
          },
-         "Planned value" : {
-            "msgid" : "Planned value",
+         "Color theme" : {
             "msgctxt" : "app",
             "msgstr" : [
-               "计划价值"
-            ]
+               "颜色主题"
+            ],
+            "msgid" : "Color theme"
          },
-         "Go back home" : {
-            "msgid" : "Go back home",
+         "Updated:" : {
+            "msgid" : "Updated:",
             "msgstr" : [
-               "返回首页"
+               "更新于："
             ],
             "msgctxt" : "app"
          },
@@ -710,24 +185,80 @@
             ],
             "msgid" : "Objective"
          },
-         "Showing the first %d." : {
-            "msgid" : "Showing the first %d.",
+         "Incorrect answer" : {
             "msgstr" : [
-               "显示前 %d 条。"
+               "错误答案"
+            ],
+            "msgid" : "Incorrect answer",
+            "msgctxt" : "app"
+         },
+         "Curriculum vitae" : {
+            "msgctxt" : "app",
+            "msgid" : "Curriculum vitae",
+            "msgstr" : [
+               "个人简历"
+            ]
+         },
+         "Planned value" : {
+            "msgctxt" : "app",
+            "msgstr" : [
+               "计划价值"
+            ],
+            "msgid" : "Planned value"
+         },
+         "The quiz \"%s\" has no questions." : {
+            "msgctxt" : "app",
+            "msgstr" : [
+               "测验“%s”没有题目。"
+            ],
+            "msgid" : "The quiz \"%s\" has no questions."
+         },
+         "Spoken languages" : {
+            "msgid" : "Spoken languages",
+            "msgstr" : [
+               "语言能力"
             ],
             "msgctxt" : "app"
          },
-         "Public GitHub projects by language and topics." : {
+         "Search ..." : {
             "msgstr" : [
-               "按编程语言和主题分类的公开 GitHub 项目。"
+               "搜索…"
             ],
-            "msgctxt" : "app",
-            "msgid" : "Public GitHub projects by language and topics."
+            "msgid" : "Search ...",
+            "msgctxt" : "app"
          },
-         "You need to build the project at least once to see search results during development." : {
-            "msgid" : "You need to build the project at least once to see search results during development.",
+         "Previous Post" : {
+            "msgctxt" : "app",
+            "msgid" : "Previous Post",
             "msgstr" : [
-               "开发期间需要至少构建一次项目才能看到搜索结果。"
+               "上一篇"
+            ]
+         },
+         "Filter tags" : {
+            "msgctxt" : "app",
+            "msgid" : "Filter tags",
+            "msgstr" : [
+               "筛选标签"
+            ]
+         },
+         "Showing the first %d." : {
+            "msgctxt" : "app",
+            "msgid" : "Showing the first %d.",
+            "msgstr" : [
+               "显示前 %d 条。"
+            ]
+         },
+         "Go back" : {
+            "msgid" : "Go back",
+            "msgstr" : [
+               "返回"
+            ],
+            "msgctxt" : "app"
+         },
+         "Next Post" : {
+            "msgid" : "Next Post",
+            "msgstr" : [
+               "下一篇"
             ],
             "msgctxt" : "app"
          },
@@ -738,124 +269,229 @@
             ],
             "msgctxt" : "app"
          },
-         "Visit project site" : {
-            "msgid" : "Visit project site",
+         "Go to previous page" : {
             "msgstr" : [
-               "访问项目网站"
+               "前往上一页"
+            ],
+            "msgid" : "Go to previous page",
+            "msgctxt" : "app"
+         },
+         "Non-original content is included or referenced under fair use." : {
+            "msgctxt" : "app",
+            "msgid" : "Non-original content is included or referenced under fair use.",
+            "msgstr" : [
+               "非原创内容依据合理使用原则收录或引用。"
+            ]
+         },
+         "CV" : {
+            "msgctxt" : "app",
+            "msgstr" : [
+               "简历"
+            ],
+            "msgid" : "CV"
+         },
+         "Enter the amounts in the same currency. Use a single cutoff date for PV, EV and AC." : {
+            "msgstr" : [
+               "请使用同一种货币输入金额。PV、EV 和 AC 请使用同一个截止日期。"
+            ],
+            "msgid" : "Enter the amounts in the same currency. Use a single cutoff date for PV, EV and AC.",
+            "msgctxt" : "app"
+         },
+         "Share this post on:" : {
+            "msgctxt" : "app",
+            "msgstr" : [
+               "分享这篇文章到："
+            ],
+            "msgid" : "Share this post on:"
+         },
+         "No answers yet" : {
+            "msgid" : "No answers yet",
+            "msgstr" : [
+               "尚未作答"
             ],
             "msgctxt" : "app"
          },
-         "No repositories in this category." : {
+         "Spotify player" : {
             "msgstr" : [
-               "此类别下没有仓库。"
+               "Spotify 播放器"
             ],
-            "msgctxt" : "app",
-            "msgid" : "No repositories in this category."
+            "msgid" : "Spotify player",
+            "msgctxt" : "app"
          },
-         "Open Menu" : {
+         "Search tags" : {
             "msgctxt" : "app",
+            "msgid" : "Search tags",
             "msgstr" : [
-               "打开菜单"
-            ],
-            "msgid" : "Open Menu"
-         },
-         "Blog" : {
-            "msgid" : "Blog",
-            "msgctxt" : "app",
-            "msgstr" : [
-               "博客"
+               "搜索标签"
             ]
          },
-         "Loading license…" : {
-            "msgid" : "Loading license…",
-            "msgctxt" : "app",
+         "Search any article ..." : {
+            "msgid" : "Search any article ...",
             "msgstr" : [
-               "正在加载许可协议…"
-            ]
-         },
-         "Earned value form" : {
-            "msgid" : "Earned value form",
-            "msgstr" : [
-               "挣值计算表"
+               "搜索任意文章…"
             ],
             "msgctxt" : "app"
          },
-         "Next" : {
-            "msgctxt" : "app",
+         "Back To Top" : {
+            "msgid" : "Back To Top",
             "msgstr" : [
-               "下一页"
+               "返回顶部"
             ],
-            "msgid" : "Next"
+            "msgctxt" : "app"
          },
-         "Home" : {
-            "msgid" : "Home",
+         "Multiple choice" : {
             "msgctxt" : "app",
+            "msgid" : "Multiple choice",
             "msgstr" : [
-               "首页"
+               "单选题"
             ]
          },
-         "Pagination Navigation" : {
+         "Copy" : {
+            "msgid" : "Copy",
             "msgstr" : [
-               "分页导航"
+               "复制"
             ],
-            "msgctxt" : "app",
-            "msgid" : "Pagination Navigation"
+            "msgctxt" : "app"
          },
-         "404 Not Found" : {
+         "Filter" : {
             "msgctxt" : "app",
+            "msgid" : "Filter",
             "msgstr" : [
-               "404 未找到"
-            ],
-            "msgid" : "404 Not Found"
-         },
-         "Profiles" : {
-            "msgstr" : [
-               "档案"
-            ],
-            "msgctxt" : "app",
-            "msgid" : "Profiles"
-         },
-         "Tag not found" : {
-            "msgctxt" : "app",
-            "msgstr" : [
-               "未找到该标签"
-            ],
-            "msgid" : "Tag not found"
-         },
-         "Undefined" : {
-            "msgid" : "Undefined",
-            "msgctxt" : "app",
-            "msgstr" : [
-               "未定义"
+               "筛选"
             ]
          },
-         "Correct answer" : {
-            "msgid" : "Correct answer",
+         "No language selected." : {
             "msgctxt" : "app",
+            "msgstr" : [
+               "未选择语言。"
+            ],
+            "msgid" : "No language selected."
+         },
+         "Topics" : {
+            "msgstr" : [
+               "主题"
+            ],
+            "msgid" : "Topics",
+            "msgctxt" : "app"
+         },
+         "Question %1$d of %2$d" : {
+            "msgstr" : [
+               "第 %1$d 题，共 %2$d 题"
+            ],
+            "msgid" : "Question %1$d of %2$d",
+            "msgctxt" : "app"
+         },
+         "Explain" : {
+            "msgstr" : [
+               "解释"
+            ],
+            "msgid" : "Explain",
+            "msgctxt" : "app"
+         },
+         "Correct answers" : {
+            "msgctxt" : "app",
+            "msgid" : "Correct answers",
             "msgstr" : [
                "正确答案"
             ]
          },
-         "All tags (%d)" : {
-            "msgid" : "All tags (%d)",
-            "msgstr" : [
-               "全部标签（%d）"
-            ],
-            "msgctxt" : "app"
-         },
-         "Previous Post" : {
-            "msgid" : "Previous Post",
-            "msgstr" : [
-               "上一篇"
-            ],
-            "msgctxt" : "app"
-         },
-         "Copyright © %1$s %2$s" : {
-            "msgstr" : [
-               "版权所有 © %1$s %2$s"
-            ],
+         "No results." : {
             "msgctxt" : "app",
-            "msgid" : "Copyright © %1$s %2$s"
+            "msgid" : "No results.",
+            "msgstr" : [
+               "没有结果。"
+            ]
+         },
+         "Archive" : {
+            "msgid" : "Archive",
+            "msgstr" : [
+               "归档"
+            ],
+            "msgctxt" : "app"
+         },
+         "breadcrumb" : {
+            "msgctxt" : "app",
+            "msgid" : "breadcrumb",
+            "msgstr" : [
+               "面包屑导航"
+            ]
+         },
+         "Your browser does not support canvas." : {
+            "msgid" : "Your browser does not support canvas.",
+            "msgstr" : [
+               "你的浏览器不支持 canvas。"
+            ],
+            "msgctxt" : "app"
+         },
+         "Change language" : {
+            "msgstr" : [
+               "切换语言"
+            ],
+            "msgid" : "Change language",
+            "msgctxt" : "app"
+         },
+         "Close license" : {
+            "msgstr" : [
+               "关闭许可协议"
+            ],
+            "msgid" : "Close license",
+            "msgctxt" : "app"
+         },
+         "Check" : {
+            "msgid" : "Check",
+            "msgstr" : [
+               "检查"
+            ],
+            "msgctxt" : "app"
+         },
+         "Go to next page" : {
+            "msgctxt" : "app",
+            "msgstr" : [
+               "前往下一页"
+            ],
+            "msgid" : "Go to next page"
+         },
+         "Public GitHub projects by language and topics." : {
+            "msgctxt" : "app",
+            "msgid" : "Public GitHub projects by language and topics.",
+            "msgstr" : [
+               "按编程语言和主题分类的公开 GitHub 项目。"
+            ]
+         },
+         "Sections" : {
+            "msgctxt" : "app",
+            "msgstr" : [
+               "章节"
+            ],
+            "msgid" : "Sections"
+         },
+         "Education" : {
+            "msgctxt" : "app",
+            "msgstr" : [
+               "教育背景"
+            ],
+            "msgid" : "Education"
+         },
+         "Languages" : {
+            "msgctxt" : "app",
+            "msgstr" : [
+               "编程语言"
+            ],
+            "msgid" : "Languages"
+         },
+         "Copied" : {
+            "msgctxt" : "app",
+            "msgstr" : [
+               "已复制"
+            ],
+            "msgid" : "Copied"
+         },
+         "Result" : {
+            "msgid" : "Result",
+            "msgstr" : [
+               "结果"
+            ],
+            "msgctxt" : "app"
          },
          "Calculate" : {
             "msgid" : "Calculate",
@@ -864,28 +500,413 @@
             ],
             "msgctxt" : "app"
          },
-         "Multiple choice" : {
-            "msgid" : "Multiple choice",
+         "Clear filters" : {
             "msgctxt" : "app",
             "msgstr" : [
-               "单选题"
+               "清除筛选"
+            ],
+            "msgid" : "Clear filters"
+         },
+         "Actual cost" : {
+            "msgctxt" : "app",
+            "msgid" : "Actual cost",
+            "msgstr" : [
+               "实际成本"
             ]
          },
+         "Assumption to estimate the final cost (EAC)" : {
+            "msgctxt" : "app",
+            "msgstr" : [
+               "估算完工成本 (EAC) 的假设"
+            ],
+            "msgid" : "Assumption to estimate the final cost (EAC)"
+         },
+         "Go back home" : {
+            "msgctxt" : "app",
+            "msgstr" : [
+               "返回首页"
+            ],
+            "msgid" : "Go back home"
+         },
+         "Read the License for the original content" : {
+            "msgid" : "Read the License for the original content",
+            "msgstr" : [
+               "阅读原创内容许可协议"
+            ],
+            "msgctxt" : "app"
+         },
+         "Indicator" : {
+            "msgstr" : [
+               "指标"
+            ],
+            "msgid" : "Indicator",
+            "msgctxt" : "app"
+         },
+         "Hybrid" : {
+            "msgctxt" : "app",
+            "msgstr" : [
+               "混合"
+            ],
+            "msgid" : "Hybrid"
+         },
+         "Hide explanation" : {
+            "msgctxt" : "app",
+            "msgid" : "Hide explanation",
+            "msgstr" : [
+               "隐藏解释"
+            ]
+         },
+         "RSS Feed" : {
+            "msgctxt" : "app",
+            "msgid" : "RSS Feed",
+            "msgstr" : [
+               "RSS 订阅"
+            ]
+         },
+         "%d star" : {
+            "msgstr" : [
+               "%d 颗星"
+            ],
+            "msgid" : "%d star",
+            "msgid_plural" : "%d stars",
+            "msgctxt" : "app"
+         },
+         "True or false" : {
+            "msgctxt" : "app",
+            "msgstr" : [
+               "判断题"
+            ],
+            "msgid" : "True or false"
+         },
+         "Featured" : {
+            "msgctxt" : "app",
+            "msgid" : "Featured",
+            "msgstr" : [
+               "精选"
+            ]
+         },
+         "The observed cost efficiency continues" : {
+            "msgctxt" : "app",
+            "msgstr" : [
+               "保持目前观察到的成本效率"
+            ],
+            "msgid" : "The observed cost efficiency continues"
+         },
+         "Filter…" : {
+            "msgid" : "Filter…",
+            "msgstr" : [
+               "筛选…"
+            ],
+            "msgctxt" : "app"
+         },
+         "About" : {
+            "msgid" : "About",
+            "msgstr" : [
+               "关于"
+            ],
+            "msgctxt" : "app"
+         },
+         "Multiple answers" : {
+            "msgctxt" : "app",
+            "msgstr" : [
+               "多选题"
+            ],
+            "msgid" : "Multiple answers"
+         },
          "Close Menu" : {
-            "msgid" : "Close Menu",
             "msgctxt" : "app",
             "msgstr" : [
                "关闭菜单"
-            ]
-         }
-      },
-      "" : {
-         "" : {
-            "msgid" : "",
+            ],
+            "msgid" : "Close Menu"
+         },
+         "Courses" : {
+            "msgctxt" : "app",
             "msgstr" : [
-               "Project-Id-Version: rgglez-website\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2026-11-27 00:17-0600\nPO-Revision-Date: 2026-10-16 20:43-0600\nLast-Translator: Automatically generated\nLanguage-Team: none\nLanguage: zh\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=1; plural=0;\n"
+               "课程"
+            ],
+            "msgid" : "Courses"
+         },
+         "Experience" : {
+            "msgstr" : [
+               "工作经历"
+            ],
+            "msgid" : "Experience",
+            "msgctxt" : "app"
+         },
+         "All Posts" : {
+            "msgctxt" : "app",
+            "msgstr" : [
+               "全部文章"
+            ],
+            "msgid" : "All Posts"
+         },
+         "License for original content:" : {
+            "msgstr" : [
+               "原创内容许可协议："
+            ],
+            "msgid" : "License for original content:",
+            "msgctxt" : "app"
+         },
+         "site" : {
+            "msgctxt" : "app",
+            "msgstr" : [
+               "网站"
+            ],
+            "msgid" : "site"
+         },
+         "Next" : {
+            "msgstr" : [
+               "下一页"
+            ],
+            "msgid" : "Next",
+            "msgctxt" : "app"
+         },
+         "All the articles with the tag \"%s\"." : {
+            "msgid" : "All the articles with the tag \"%s\".",
+            "msgstr" : [
+               "所有带有标签“%s”的文章。"
+            ],
+            "msgctxt" : "app"
+         },
+         "Loading license…" : {
+            "msgctxt" : "app",
+            "msgid" : "Loading license…",
+            "msgstr" : [
+               "正在加载许可协议…"
             ]
+         },
+         "Browse tags" : {
+            "msgstr" : [
+               "浏览标签"
+            ],
+            "msgid" : "Browse tags",
+            "msgctxt" : "app"
+         },
+         "Pick profiles or tags to filter the highlights. An item is shown if it matches any selected tag." : {
+            "msgctxt" : "app",
+            "msgid" : "Pick profiles or tags to filter the highlights. An item is shown if it matches any selected tag.",
+            "msgstr" : [
+               "选择档案或标签来筛选成就。只要与任一所选标签匹配，条目就会显示。"
+            ]
+         },
+         "Open Menu" : {
+            "msgctxt" : "app",
+            "msgstr" : [
+               "打开菜单"
+            ],
+            "msgid" : "Open Menu"
+         },
+         "Earned value" : {
+            "msgctxt" : "app",
+            "msgstr" : [
+               "挣值"
+            ],
+            "msgid" : "Earned value"
+         },
+         "Skills" : {
+            "msgctxt" : "app",
+            "msgid" : "Skills",
+            "msgstr" : [
+               "技能"
+            ]
+         },
+         "Visit project site" : {
+            "msgid" : "Visit project site",
+            "msgstr" : [
+               "访问项目网站"
+            ],
+            "msgctxt" : "app"
+         },
+         "Results calculated." : {
+            "msgstr" : [
+               "已计算结果。"
+            ],
+            "msgid" : "Results calculated.",
+            "msgctxt" : "app"
+         },
+         "Remove tag %s" : {
+            "msgid" : "Remove tag %s",
+            "msgstr" : [
+               "移除标签 %s"
+            ],
+            "msgctxt" : "app"
+         },
+         "%1$s (page %2$s)" : {
+            "msgstr" : [
+               "%1$s（第 %2$s 页）"
+            ],
+            "msgid" : "%1$s (page %2$s)",
+            "msgctxt" : "app"
+         },
+         "On-site" : {
+            "msgctxt" : "app",
+            "msgid" : "On-site",
+            "msgstr" : [
+               "现场"
+            ]
+         },
+         "Blog" : {
+            "msgstr" : [
+               "博客"
+            ],
+            "msgid" : "Blog",
+            "msgctxt" : "app"
+         },
+         "Could not load the local license text. Use the official license link above." : {
+            "msgid" : "Could not load the local license text. Use the official license link above.",
+            "msgstr" : [
+               "无法加载本地许可协议文本。请使用上方的官方许可协议链接。"
+            ],
+            "msgctxt" : "app"
+         },
+         "Profiles" : {
+            "msgctxt" : "app",
+            "msgid" : "Profiles",
+            "msgstr" : [
+               "档案"
+            ]
+         },
+         "Home" : {
+            "msgid" : "Home",
+            "msgstr" : [
+               "首页"
+            ],
+            "msgctxt" : "app"
+         },
+         "Remote" : {
+            "msgctxt" : "app",
+            "msgstr" : [
+               "远程"
+            ],
+            "msgid" : "Remote"
+         },
+         "%1$d of %2$d correct" : {
+            "msgctxt" : "app",
+            "msgstr" : [
+               "%2$d 题中答对 %1$d 题"
+            ],
+            "msgid" : "%1$d of %2$d correct"
+         },
+         "Present" : {
+            "msgstr" : [
+               "至今"
+            ],
+            "msgid" : "Present",
+            "msgctxt" : "app"
+         },
+         "No repositories in this category." : {
+            "msgstr" : [
+               "此类别下没有仓库。"
+            ],
+            "msgid" : "No repositories in this category.",
+            "msgctxt" : "app"
+         },
+         "Posts" : {
+            "msgctxt" : "app",
+            "msgstr" : [
+               "文章"
+            ],
+            "msgid" : "Posts"
+         },
+         "Volunteering" : {
+            "msgid" : "Volunteering",
+            "msgstr" : [
+               "志愿活动"
+            ],
+            "msgctxt" : "app"
+         },
+         "Interests" : {
+            "msgid" : "Interests",
+            "msgstr" : [
+               "兴趣"
+            ],
+            "msgctxt" : "app"
+         },
+         "All tags (%d)" : {
+            "msgctxt" : "app",
+            "msgstr" : [
+               "全部标签（%d）"
+            ],
+            "msgid" : "All tags (%d)"
+         },
+         "Correct" : {
+            "msgctxt" : "app",
+            "msgid" : "Correct",
+            "msgstr" : [
+               "正确"
+            ]
+         },
+         "Portfolio" : {
+            "msgid" : "Portfolio",
+            "msgstr" : [
+               "作品集"
+            ],
+            "msgctxt" : "app"
+         },
+         "Formula" : {
+            "msgctxt" : "app",
+            "msgid" : "Formula",
+            "msgstr" : [
+               "公式"
+            ]
+         },
+         "Pagination Navigation" : {
+            "msgstr" : [
+               "分页导航"
+            ],
+            "msgid" : "Pagination Navigation",
+            "msgctxt" : "app"
+         },
+         "Undefined" : {
+            "msgctxt" : "app",
+            "msgstr" : [
+               "未定义"
+            ],
+            "msgid" : "Undefined"
+         },
+         "The full text of this license is not bundled on this site. Use the official license link above." : {
+            "msgctxt" : "app",
+            "msgstr" : [
+               "本站未收录此许可协议的全文。请使用上方的官方许可协议链接。"
+            ],
+            "msgid" : "The full text of this license is not bundled on this site. Use the official license link above."
+         },
+         "Toggles light & dark" : {
+            "msgctxt" : "app",
+            "msgid" : "Toggles light & dark",
+            "msgstr" : [
+               "切换浅色/深色模式"
+            ]
+         },
+         "Correct answer" : {
+            "msgctxt" : "app",
+            "msgid" : "Correct answer",
+            "msgstr" : [
+               "正确答案"
+            ]
+         },
+         "%d result." : {
+            "msgid" : "%d result.",
+            "msgstr" : [
+               "%d 条结果。"
+            ],
+            "msgid_plural" : "%d results.",
+            "msgctxt" : "app"
          }
       }
+   },
+   "headers" : {
+      "Plural-Forms" : "nplurals=1; plural=0;",
+      "Report-Msgid-Bugs-To" : "",
+      "Content-Type" : "text/plain; charset=UTF-8",
+      "Content-Transfer-Encoding" : "8bit",
+      "PO-Revision-Date" : "2026-10-16 20:43-0600",
+      "Last-Translator" : "Automatically generated",
+      "Language" : "zh",
+      "POT-Creation-Date" : "2026-12-01 21:27-0600",
+      "MIME-Version" : "1.0",
+      "Project-Id-Version" : "rgglez-website",
+      "Language-Team" : "none"
    }
 }

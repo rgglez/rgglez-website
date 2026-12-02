@@ -1,186 +1,144 @@
 {
    "charset" : "utf-8",
-   "headers" : {
-      "Report-Msgid-Bugs-To" : "",
-      "Content-Type" : "text/plain; charset=UTF-8",
-      "POT-Creation-Date" : "2026-11-27 00:17-0600",
-      "Last-Translator" : "Automatically generated",
-      "Language-Team" : "none",
-      "Language" : "es",
-      "Content-Transfer-Encoding" : "8bit",
-      "Project-Id-Version" : "rgglez-website",
-      "Plural-Forms" : "nplurals=2; plural=(n != 1);",
-      "PO-Revision-Date" : "2026-10-16 20:43-0600",
-      "MIME-Version" : "1.0"
-   },
    "translations" : {
-      "" : {
-         "" : {
-            "msgid" : "",
-            "msgstr" : [
-               "Project-Id-Version: rgglez-website\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2026-11-27 00:17-0600\nPO-Revision-Date: 2026-10-16 20:43-0600\nLast-Translator: Automatically generated\nLanguage-Team: none\nLanguage: es\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
-            ]
-         }
-      },
       "app" : {
-         "Question %1$d of %2$d" : {
-            "msgid" : "Question %1$d of %2$d",
+         "License for original content:" : {
+            "msgid" : "License for original content:",
             "msgstr" : [
-               "Pregunta %1$d de %2$d"
+               "Licencia del contenido original:"
             ],
             "msgctxt" : "app"
-         },
-         "No results." : {
-            "msgid" : "No results.",
-            "msgstr" : [
-               "Sin resultados."
-            ],
-            "msgctxt" : "app"
-         },
-         "True or false" : {
-            "msgctxt" : "app",
-            "msgid" : "True or false",
-            "msgstr" : [
-               "Verdadero o falso"
-            ]
-         },
-         "Portfolio" : {
-            "msgid" : "Portfolio",
-            "msgstr" : [
-               "Portafolio"
-            ],
-            "msgctxt" : "app"
-         },
-         "Topics" : {
-            "msgctxt" : "app",
-            "msgstr" : [
-               "Temas"
-            ],
-            "msgid" : "Topics"
-         },
-         "Objective" : {
-            "msgid" : "Objective",
-            "msgstr" : [
-               "Objetivo"
-            ],
-            "msgctxt" : "app"
-         },
-         "Search tags" : {
-            "msgctxt" : "app",
-            "msgstr" : [
-               "Buscar etiquetas"
-            ],
-            "msgid" : "Search tags"
-         },
-         "Go to next page" : {
-            "msgctxt" : "app",
-            "msgstr" : [
-               "Ir a la página siguiente"
-            ],
-            "msgid" : "Go to next page"
-         },
-         "Volunteering" : {
-            "msgstr" : [
-               "Voluntariado"
-            ],
-            "msgid" : "Volunteering",
-            "msgctxt" : "app"
-         },
-         "Search" : {
-            "msgid" : "Search",
-            "msgstr" : [
-               "Buscar"
-            ],
-            "msgctxt" : "app"
-         },
-         "All the articles I've archived." : {
-            "msgstr" : [
-               "Todos los artículos archivados."
-            ],
-            "msgid" : "All the articles I've archived.",
-            "msgctxt" : "app"
-         },
-         "Change language" : {
-            "msgid" : "Change language",
-            "msgstr" : [
-               "Cambiar idioma"
-            ],
-            "msgctxt" : "app"
-         },
-         "Result" : {
-            "msgid" : "Result",
-            "msgstr" : [
-               "Resultado"
-            ],
-            "msgctxt" : "app"
-         },
-         "Pagination Navigation" : {
-            "msgstr" : [
-               "Navegación de páginas"
-            ],
-            "msgid" : "Pagination Navigation",
-            "msgctxt" : "app"
-         },
-         "Go back home" : {
-            "msgctxt" : "app",
-            "msgstr" : [
-               "Volver al inicio"
-            ],
-            "msgid" : "Go back home"
-         },
-         "Sections" : {
-            "msgctxt" : "app",
-            "msgid" : "Sections",
-            "msgstr" : [
-               "Secciones"
-            ]
-         },
-         "All the articles I've posted." : {
-            "msgctxt" : "app",
-            "msgstr" : [
-               "Todos los artículos publicados."
-            ],
-            "msgid" : "All the articles I've posted."
-         },
-         "Posts (page %s)" : {
-            "msgstr" : [
-               "Artículos (página %s)"
-            ],
-            "msgid" : "Posts (page %s)",
-            "msgctxt" : "app"
-         },
-         "Earned value form" : {
-            "msgstr" : [
-               "Formulario de valor ganado"
-            ],
-            "msgid" : "Earned value form",
-            "msgctxt" : "app"
-         },
-         "Archive" : {
-            "msgstr" : [
-               "Archivo"
-            ],
-            "msgid" : "Archive",
-            "msgctxt" : "app"
-         },
-         "Correct answers" : {
-            "msgctxt" : "app",
-            "msgid" : "Correct answers",
-            "msgstr" : [
-               "Respuestas correctas"
-            ]
-         },
-         "Showing the first %d." : {
-            "msgctxt" : "app",
-            "msgid" : "Showing the first %d.",
-            "msgstr" : [
-               "Se muestran los primeros %d."
-            ]
          },
          "Tag not found" : {
             "msgid" : "Tag not found",
             "msgstr" : [
                "No existe esa etiqueta"
+            ],
+            "msgctxt" : "app"
+         },
+         "No language selected." : {
+            "msgid" : "No language selected.",
+            "msgstr" : [
+               "No hay ningún idioma seleccionado."
+            ],
+            "msgctxt" : "app"
+         },
+         "Earned value form" : {
+            "msgid" : "Earned value form",
+            "msgstr" : [
+               "Formulario de valor ganado"
+            ],
+            "msgctxt" : "app"
+         },
+         "Topics" : {
+            "msgid" : "Topics",
+            "msgstr" : [
+               "Temas"
+            ],
+            "msgctxt" : "app"
+         },
+         "Result" : {
+            "msgstr" : [
+               "Resultado"
+            ],
+            "msgctxt" : "app",
+            "msgid" : "Result"
+         },
+         "Could not load the local license text. Use the official license link above." : {
+            "msgctxt" : "app",
+            "msgstr" : [
+               "No se pudo cargar el texto local de la licencia. Usa el enlace oficial de arriba."
+            ],
+            "msgid" : "Could not load the local license text. Use the official license link above."
+         },
+         "Remote" : {
+            "msgid" : "Remote",
+            "msgstr" : [
+               "Remoto"
+            ],
+            "msgctxt" : "app"
+         },
+         "Calculate" : {
+            "msgid" : "Calculate",
+            "msgctxt" : "app",
+            "msgstr" : [
+               "Calcular"
+            ]
+         },
+         "Correct answer" : {
+            "msgctxt" : "app",
+            "msgstr" : [
+               "Respuesta correcta"
+            ],
+            "msgid" : "Correct answer"
+         },
+         "site" : {
+            "msgid" : "site",
+            "msgctxt" : "app",
+            "msgstr" : [
+               "sitio"
+            ]
+         },
+         "Copyright © %1$s %2$s" : {
+            "msgid" : "Copyright © %1$s %2$s",
+            "msgctxt" : "app",
+            "msgstr" : [
+               "Copyright © %1$s %2$s"
+            ]
+         },
+         "Portfolio" : {
+            "msgctxt" : "app",
+            "msgstr" : [
+               "Portafolio"
+            ],
+            "msgid" : "Portfolio"
+         },
+         "Correct answers" : {
+            "msgid" : "Correct answers",
+            "msgstr" : [
+               "Respuestas correctas"
+            ],
+            "msgctxt" : "app"
+         },
+         "Toggles light & dark" : {
+            "msgctxt" : "app",
+            "msgstr" : [
+               "Alterna entre modo claro y oscuro"
+            ],
+            "msgid" : "Toggles light & dark"
+         },
+         "breadcrumb" : {
+            "msgid" : "breadcrumb",
+            "msgctxt" : "app",
+            "msgstr" : [
+               "ruta de navegación"
+            ]
+         },
+         "Hide explanation" : {
+            "msgid" : "Hide explanation",
+            "msgstr" : [
+               "Ocultar explicación"
+            ],
+            "msgctxt" : "app"
+         },
+         "Assumption to estimate the final cost (EAC)" : {
+            "msgstr" : [
+               "Supuesto para estimar el coste final (EAC)"
+            ],
+            "msgctxt" : "app",
+            "msgid" : "Assumption to estimate the final cost (EAC)"
+         },
+         "Multiple choice" : {
+            "msgstr" : [
+               "Opción múltiple"
+            ],
+            "msgctxt" : "app",
+            "msgid" : "Multiple choice"
+         },
+         "Go to previous page" : {
+            "msgid" : "Go to previous page",
+            "msgstr" : [
+               "Ir a la página anterior"
             ],
             "msgctxt" : "app"
          },
@@ -191,39 +149,326 @@
             ],
             "msgctxt" : "app"
          },
-         "All tags (%d)" : {
-            "msgid" : "All tags (%d)",
+         "Courses" : {
             "msgstr" : [
-               "Todas las etiquetas (%d)"
+               "Cursos"
+            ],
+            "msgctxt" : "app",
+            "msgid" : "Courses"
+         },
+         "Type a tag and press Enter" : {
+            "msgctxt" : "app",
+            "msgstr" : [
+               "Escribe una etiqueta y pulsa Enter"
+            ],
+            "msgid" : "Type a tag and press Enter"
+         },
+         "Pick profiles or tags to filter the highlights. An item is shown if it matches any selected tag." : {
+            "msgid" : "Pick profiles or tags to filter the highlights. An item is shown if it matches any selected tag.",
+            "msgstr" : [
+               "Elige perfiles o etiquetas para filtrar los logros. Se muestra cada elemento que coincida con alguna etiqueta seleccionada."
+            ],
+            "msgctxt" : "app"
+         },
+         "Read the License for the original content" : {
+            "msgid" : "Read the License for the original content",
+            "msgstr" : [
+               "Lee la licencia del contenido original"
             ],
             "msgctxt" : "app"
          },
          "Filter tags" : {
             "msgid" : "Filter tags",
+            "msgctxt" : "app",
             "msgstr" : [
                "Filtrar etiquetas"
+            ]
+         },
+         "Non-original content is included or referenced under fair use." : {
+            "msgstr" : [
+               "El contenido no original se incluye o referencia bajo uso justo."
+            ],
+            "msgctxt" : "app",
+            "msgid" : "Non-original content is included or referenced under fair use."
+         },
+         "All the articles I've posted." : {
+            "msgid" : "All the articles I've posted.",
+            "msgstr" : [
+               "Todos los artículos publicados."
             ],
             "msgctxt" : "app"
          },
-         "DEV mode warning!" : {
+         "No answers yet" : {
+            "msgid" : "No answers yet",
+            "msgstr" : [
+               "Sin respuestas todavía"
+            ],
+            "msgctxt" : "app"
+         },
+         "No repositories in this category." : {
             "msgctxt" : "app",
+            "msgstr" : [
+               "No hay repositorios en esta categoría."
+            ],
+            "msgid" : "No repositories in this category."
+         },
+         "Interests" : {
+            "msgctxt" : "app",
+            "msgstr" : [
+               "Intereses"
+            ],
+            "msgid" : "Interests"
+         },
+         "Change language" : {
+            "msgctxt" : "app",
+            "msgstr" : [
+               "Cambiar idioma"
+            ],
+            "msgid" : "Change language"
+         },
+         "Incorrect answer" : {
+            "msgstr" : [
+               "Respuesta incorrecta"
+            ],
+            "msgctxt" : "app",
+            "msgid" : "Incorrect answer"
+         },
+         "Incorrect" : {
+            "msgstr" : [
+               "Incorrecta"
+            ],
+            "msgctxt" : "app",
+            "msgid" : "Incorrect"
+         },
+         "All the articles I've archived." : {
+            "msgid" : "All the articles I've archived.",
+            "msgctxt" : "app",
+            "msgstr" : [
+               "Todos los artículos archivados."
+            ]
+         },
+         "Profiles" : {
+            "msgstr" : [
+               "Perfiles"
+            ],
+            "msgctxt" : "app",
+            "msgid" : "Profiles"
+         },
+         "404 Not Found" : {
+            "msgctxt" : "app",
+            "msgstr" : [
+               "404 No encontrado"
+            ],
+            "msgid" : "404 Not Found"
+         },
+         "The observed cost efficiency continues" : {
+            "msgstr" : [
+               "Se mantiene la eficiencia de coste observada"
+            ],
+            "msgctxt" : "app",
+            "msgid" : "The observed cost efficiency continues"
+         },
+         "%1$d of %2$d correct" : {
+            "msgid" : "%1$d of %2$d correct",
+            "msgctxt" : "app",
+            "msgstr" : [
+               "%1$d de %2$d correctas"
+            ]
+         },
+         "Loading license…" : {
+            "msgid" : "Loading license…",
+            "msgctxt" : "app",
+            "msgstr" : [
+               "Cargando licencia…"
+            ]
+         },
+         "Public GitHub projects by language and topics." : {
+            "msgid" : "Public GitHub projects by language and topics.",
+            "msgctxt" : "app",
+            "msgstr" : [
+               "Proyectos públicos en GitHub por lenguaje y tema."
+            ]
+         },
+         "Color theme" : {
+            "msgid" : "Color theme",
+            "msgstr" : [
+               "Tema de color"
+            ],
+            "msgctxt" : "app"
+         },
+         "Posts" : {
+            "msgid" : "Posts",
+            "msgstr" : [
+               "Artículos"
+            ],
+            "msgctxt" : "app"
+         },
+         "Prev" : {
+            "msgid" : "Prev",
+            "msgstr" : [
+               "Anterior"
+            ],
+            "msgctxt" : "app"
+         },
+         "Objective" : {
+            "msgstr" : [
+               "Objetivo"
+            ],
+            "msgctxt" : "app",
+            "msgid" : "Objective"
+         },
+         "Education" : {
+            "msgstr" : [
+               "Formación"
+            ],
+            "msgctxt" : "app",
+            "msgid" : "Education"
+         },
+         "All Posts" : {
+            "msgstr" : [
+               "Todos los artículos"
+            ],
+            "msgctxt" : "app",
+            "msgid" : "All Posts"
+         },
+         "Tag: %s" : {
+            "msgstr" : [
+               "Etiqueta: %s"
+            ],
+            "msgctxt" : "app",
+            "msgid" : "Tag: %s"
+         },
+         "Archive" : {
+            "msgid" : "Archive",
+            "msgstr" : [
+               "Archivo"
+            ],
+            "msgctxt" : "app"
+         },
+         "Remove tag %s" : {
+            "msgid" : "Remove tag %s",
+            "msgctxt" : "app",
+            "msgstr" : [
+               "Quitar la etiqueta %s"
+            ]
+         },
+         "The quiz \"%s\" has no questions." : {
+            "msgstr" : [
+               "La batería \"%s\" no tiene preguntas."
+            ],
+            "msgctxt" : "app",
+            "msgid" : "The quiz \"%s\" has no questions."
+         },
+         "DEV mode warning!" : {
             "msgid" : "DEV mode warning!",
+            "msgctxt" : "app",
             "msgstr" : [
                "¡Aviso de modo DEV!"
             ]
          },
-         "Next" : {
-            "msgctxt" : "app",
-            "msgid" : "Next",
+         "On-site" : {
             "msgstr" : [
-               "Siguiente"
+               "Presencial"
+            ],
+            "msgctxt" : "app",
+            "msgid" : "On-site"
+         },
+         "Cool theme" : {
+            "msgctxt" : "app",
+            "msgstr" : [
+               "Tema frío"
+            ],
+            "msgid" : "Cool theme"
+         },
+         "%1$s (page %2$s)" : {
+            "msgid" : "%1$s (page %2$s)",
+            "msgstr" : [
+               "%1$s (página %2$s)"
+            ],
+            "msgctxt" : "app"
+         },
+         "Multiple answers" : {
+            "msgid" : "Multiple answers",
+            "msgctxt" : "app",
+            "msgstr" : [
+               "Respuesta múltiple"
             ]
          },
-         "Undefined" : {
+         "Explain" : {
+            "msgid" : "Explain",
             "msgctxt" : "app",
-            "msgid" : "Undefined",
             "msgstr" : [
-               "Sin definir"
+               "Explicar"
+            ]
+         },
+         "Curriculum vitae" : {
+            "msgid" : "Curriculum vitae",
+            "msgctxt" : "app",
+            "msgstr" : [
+               "Currículum vítae"
+            ]
+         },
+         "Spoken languages" : {
+            "msgctxt" : "app",
+            "msgstr" : [
+               "Idiomas"
+            ],
+            "msgid" : "Spoken languages"
+         },
+         "Search ..." : {
+            "msgid" : "Search ...",
+            "msgctxt" : "app",
+            "msgstr" : [
+               "Buscar…"
+            ]
+         },
+         "Copied" : {
+            "msgstr" : [
+               "Copiado"
+            ],
+            "msgctxt" : "app",
+            "msgid" : "Copied"
+         },
+         "Filter" : {
+            "msgid" : "Filter",
+            "msgctxt" : "app",
+            "msgstr" : [
+               "Filtro"
+            ]
+         },
+         "Skip to content" : {
+            "msgid" : "Skip to content",
+            "msgctxt" : "app",
+            "msgstr" : [
+               "Saltar al contenido"
+            ]
+         },
+         "Pagination Navigation" : {
+            "msgctxt" : "app",
+            "msgstr" : [
+               "Navegación de páginas"
+            ],
+            "msgid" : "Pagination Navigation"
+         },
+         "Clear filters" : {
+            "msgid" : "Clear filters",
+            "msgctxt" : "app",
+            "msgstr" : [
+               "Quitar filtros"
+            ]
+         },
+         "RSS Feed" : {
+            "msgctxt" : "app",
+            "msgstr" : [
+               "Feed RSS"
+            ],
+            "msgid" : "RSS Feed"
+         },
+         "Share this post on:" : {
+            "msgid" : "Share this post on:",
+            "msgctxt" : "app",
+            "msgstr" : [
+               "Comparte este artículo en:"
             ]
          },
          "Browse tags" : {
@@ -233,82 +478,103 @@
             ],
             "msgctxt" : "app"
          },
-         "Explain" : {
-            "msgid" : "Explain",
+         "Planned value" : {
             "msgstr" : [
-               "Explicar"
+               "Valor planificado"
+            ],
+            "msgctxt" : "app",
+            "msgid" : "Planned value"
+         },
+         "True or false" : {
+            "msgctxt" : "app",
+            "msgstr" : [
+               "Verdadero o falso"
+            ],
+            "msgid" : "True or false"
+         },
+         "Next" : {
+            "msgid" : "Next",
+            "msgstr" : [
+               "Siguiente"
             ],
             "msgctxt" : "app"
          },
-         "Projects" : {
+         "All tags (%d)" : {
             "msgctxt" : "app",
-            "msgid" : "Projects",
             "msgstr" : [
-               "Proyectos"
+               "Todas las etiquetas (%d)"
+            ],
+            "msgid" : "All tags (%d)"
+         },
+         "Spotify player" : {
+            "msgstr" : [
+               "Reproductor de Spotify"
+            ],
+            "msgctxt" : "app",
+            "msgid" : "Spotify player"
+         },
+         "Search tags" : {
+            "msgstr" : [
+               "Buscar etiquetas"
+            ],
+            "msgctxt" : "app",
+            "msgid" : "Search tags"
+         },
+         "Go to next page" : {
+            "msgctxt" : "app",
+            "msgstr" : [
+               "Ir a la página siguiente"
+            ],
+            "msgid" : "Go to next page"
+         },
+         "CV" : {
+            "msgctxt" : "app",
+            "msgstr" : [
+               "CV"
+            ],
+            "msgid" : "CV"
+         },
+         "Posts (page %s)" : {
+            "msgid" : "Posts (page %s)",
+            "msgctxt" : "app",
+            "msgstr" : [
+               "Artículos (página %s)"
             ]
          },
-         "Previous Post" : {
-            "msgid" : "Previous Post",
+         "All the articles with the tag \"%s\"." : {
             "msgstr" : [
-               "Artículo anterior"
+               "Todos los artículos con la etiqueta «%s»."
+            ],
+            "msgctxt" : "app",
+            "msgid" : "All the articles with the tag \"%s\"."
+         },
+         "Check" : {
+            "msgid" : "Check",
+            "msgstr" : [
+               "Comprobar"
             ],
             "msgctxt" : "app"
          },
-         "Filter" : {
-            "msgctxt" : "app",
-            "msgid" : "Filter",
+         "Undefined" : {
+            "msgid" : "Undefined",
             "msgstr" : [
-               "Filtro"
+               "Sin definir"
+            ],
+            "msgctxt" : "app"
+         },
+         "Skills" : {
+            "msgctxt" : "app",
+            "msgstr" : [
+               "Habilidades"
+            ],
+            "msgid" : "Skills"
+         },
+         "Present" : {
+            "msgid" : "Present",
+            "msgctxt" : "app",
+            "msgstr" : [
+               "Actual"
             ]
-         },
-         "Go to previous page" : {
-            "msgid" : "Go to previous page",
-            "msgstr" : [
-               "Ir a la página anterior"
-            ],
-            "msgctxt" : "app"
-         },
-         "Recent Posts" : {
-            "msgstr" : [
-               "Artículos recientes"
-            ],
-            "msgid" : "Recent Posts",
-            "msgctxt" : "app"
-         },
-         "site" : {
-            "msgctxt" : "app",
-            "msgstr" : [
-               "sitio"
-            ],
-            "msgid" : "site"
-         },
-         "All Posts" : {
-            "msgctxt" : "app",
-            "msgid" : "All Posts",
-            "msgstr" : [
-               "Todos los artículos"
-            ]
-         },
-         "Featured" : {
-            "msgctxt" : "app",
-            "msgid" : "Featured",
-            "msgstr" : [
-               "Destacados"
-            ]
-         },
-         "Multiple answers" : {
-            "msgstr" : [
-               "Respuesta múltiple"
-            ],
-            "msgid" : "Multiple answers",
-            "msgctxt" : "app"
-         },
-         "RSS Feed" : {
-            "msgctxt" : "app",
-            "msgstr" : [
-               "Feed RSS"
-            ],
-            "msgid" : "RSS Feed"
          },
          "Hybrid" : {
             "msgid" : "Hybrid",
@@ -317,132 +583,46 @@
             ],
             "msgctxt" : "app"
          },
-         "About" : {
+         "Go back home" : {
+            "msgid" : "Go back home",
             "msgctxt" : "app",
             "msgstr" : [
-               "Acerca de"
-            ],
-            "msgid" : "About"
-         },
-         "Interests" : {
-            "msgid" : "Interests",
-            "msgstr" : [
-               "Intereses"
-            ],
-            "msgctxt" : "app"
-         },
-         "Read the License for the original content" : {
-            "msgctxt" : "app",
-            "msgstr" : [
-               "Lee la licencia del contenido original"
-            ],
-            "msgid" : "Read the License for the original content"
-         },
-         "Public GitHub projects by language and topics." : {
-            "msgctxt" : "app",
-            "msgstr" : [
-               "Proyectos públicos en GitHub por lenguaje y tema."
-            ],
-            "msgid" : "Public GitHub projects by language and topics."
-         },
-         "Share this post on:" : {
-            "msgctxt" : "app",
-            "msgid" : "Share this post on:",
-            "msgstr" : [
-               "Comparte este artículo en:"
+               "Volver al inicio"
             ]
          },
-         "Type a tag and press Enter" : {
+         "The remaining work is done at the budgeted cost" : {
+            "msgid" : "The remaining work is done at the budgeted cost",
             "msgstr" : [
-               "Escribe una etiqueta y pulsa Enter"
-            ],
-            "msgid" : "Type a tag and press Enter",
-            "msgctxt" : "app"
-         },
-         "Copy" : {
-            "msgid" : "Copy",
-            "msgstr" : [
-               "Copiar"
+               "El trabajo pendiente se realiza al coste presupuestado"
             ],
             "msgctxt" : "app"
-         },
-         "%d star" : {
-            "msgid" : "%d star",
-            "msgstr" : [
-               "%d estrella",
-               "%d estrellas"
-            ],
-            "msgctxt" : "app",
-            "msgid_plural" : "%d stars"
-         },
-         "Correct answer" : {
-            "msgid" : "Correct answer",
-            "msgstr" : [
-               "Respuesta correcta"
-            ],
-            "msgctxt" : "app"
-         },
-         "Enter the amounts in the same currency. Use a single cutoff date for PV, EV and AC." : {
-            "msgctxt" : "app",
-            "msgstr" : [
-               "Ingresa los importes en la misma moneda. Usa una sola fecha de corte para PV, EV y AC."
-            ],
-            "msgid" : "Enter the amounts in the same currency. Use a single cutoff date for PV, EV and AC."
-         },
-         "Assumption to estimate the final cost (EAC)" : {
-            "msgstr" : [
-               "Supuesto para estimar el coste final (EAC)"
-            ],
-            "msgid" : "Assumption to estimate the final cost (EAC)",
-            "msgctxt" : "app"
-         },
-         "Next Post" : {
-            "msgstr" : [
-               "Artículo siguiente"
-            ],
-            "msgid" : "Next Post",
-            "msgctxt" : "app"
-         },
-         "All the articles with the tag \"%s\"." : {
-            "msgstr" : [
-               "Todos los artículos con la etiqueta «%s»."
-            ],
-            "msgid" : "All the articles with the tag \"%s\".",
-            "msgctxt" : "app"
-         },
-         "Pick profiles or tags to filter the highlights. An item is shown if it matches any selected tag." : {
-            "msgctxt" : "app",
-            "msgid" : "Pick profiles or tags to filter the highlights. An item is shown if it matches any selected tag.",
-            "msgstr" : [
-               "Elige perfiles o etiquetas para filtrar los logros. Se muestra cada elemento que coincida con alguna etiqueta seleccionada."
-            ]
-         },
-         "Check" : {
-            "msgctxt" : "app",
-            "msgid" : "Check",
-            "msgstr" : [
-               "Comprobar"
-            ]
          },
          "Go back" : {
-            "msgctxt" : "app",
             "msgid" : "Go back",
+            "msgctxt" : "app",
             "msgstr" : [
                "Regresar"
             ]
          },
-         "Incorrect" : {
-            "msgid" : "Incorrect",
+         "Volunteering" : {
             "msgstr" : [
-               "Incorrecta"
+               "Voluntariado"
             ],
-            "msgctxt" : "app"
+            "msgctxt" : "app",
+            "msgid" : "Volunteering"
          },
-         "Correct" : {
+         "Tags" : {
             "msgstr" : [
-               "Correcta"
+               "Etiquetas"
             ],
-            "msgid" : "Correct",
+            "msgctxt" : "app",
+            "msgid" : "Tags"
+         },
+         "About" : {
+            "msgid" : "About",
+            "msgstr" : [
+               "Acerca de"
+            ],
             "msgctxt" : "app"
          },
          "The full text of this license is not bundled on this site. Use the official license link above." : {
@@ -452,145 +632,149 @@
             ],
             "msgid" : "The full text of this license is not bundled on this site. Use the official license link above."
          },
-         "Formula" : {
+         "Filter…" : {
+            "msgid" : "Filter…",
             "msgctxt" : "app",
             "msgstr" : [
-               "Fórmula"
-            ],
-            "msgid" : "Formula"
-         },
-         "The remaining work is done at the budgeted cost" : {
-            "msgctxt" : "app",
-            "msgid" : "The remaining work is done at the budgeted cost",
-            "msgstr" : [
-               "El trabajo pendiente se realiza al coste presupuestado"
-            ]
-         },
-         "Copyright © %1$s %2$s" : {
-            "msgstr" : [
-               "Copyright © %1$s %2$s"
-            ],
-            "msgid" : "Copyright © %1$s %2$s",
-            "msgctxt" : "app"
-         },
-         "CV" : {
-            "msgstr" : [
-               "CV"
-            ],
-            "msgid" : "CV",
-            "msgctxt" : "app"
-         },
-         "Education" : {
-            "msgctxt" : "app",
-            "msgstr" : [
-               "Formación"
-            ],
-            "msgid" : "Education"
-         },
-         "Spoken languages" : {
-            "msgstr" : [
-               "Idiomas"
-            ],
-            "msgid" : "Spoken languages",
-            "msgctxt" : "app"
-         },
-         "Tags" : {
-            "msgstr" : [
-               "Etiquetas"
-            ],
-            "msgid" : "Tags",
-            "msgctxt" : "app"
-         },
-         "%1$d of %2$d correct" : {
-            "msgid" : "%1$d of %2$d correct",
-            "msgstr" : [
-               "%1$d de %2$d correctas"
-            ],
-            "msgctxt" : "app"
-         },
-         "Actual cost" : {
-            "msgstr" : [
-               "Coste real"
-            ],
-            "msgid" : "Actual cost",
-            "msgctxt" : "app"
-         },
-         "breadcrumb" : {
-            "msgstr" : [
-               "ruta de navegación"
-            ],
-            "msgid" : "breadcrumb",
-            "msgctxt" : "app"
-         },
-         "No answers yet" : {
-            "msgctxt" : "app",
-            "msgid" : "No answers yet",
-            "msgstr" : [
-               "Sin respuestas todavía"
-            ]
-         },
-         "The quiz \"%s\" has no questions." : {
-            "msgctxt" : "app",
-            "msgid" : "The quiz \"%s\" has no questions.",
-            "msgstr" : [
-               "La batería \"%s\" no tiene preguntas."
-            ]
-         },
-         "Loading license…" : {
-            "msgctxt" : "app",
-            "msgid" : "Loading license…",
-            "msgstr" : [
-               "Cargando licencia…"
-            ]
-         },
-         "Close license" : {
-            "msgid" : "Close license",
-            "msgstr" : [
-               "Cerrar licencia"
-            ],
-            "msgctxt" : "app"
-         },
-         "Could not load the local license text. Use the official license link above." : {
-            "msgctxt" : "app",
-            "msgid" : "Could not load the local license text. Use the official license link above.",
-            "msgstr" : [
-               "No se pudo cargar el texto local de la licencia. Usa el enlace oficial de arriba."
-            ]
-         },
-         "Search ..." : {
-            "msgid" : "Search ...",
-            "msgstr" : [
-               "Buscar…"
-            ],
-            "msgctxt" : "app"
-         },
-         "Close Menu" : {
-            "msgid" : "Close Menu",
-            "msgstr" : [
-               "Cerrar menú"
-            ],
-            "msgctxt" : "app"
-         },
-         "No language selected." : {
-            "msgctxt" : "app",
-            "msgstr" : [
-               "No hay ningún idioma seleccionado."
-            ],
-            "msgid" : "No language selected."
-         },
-         "Incorrect answer" : {
-            "msgctxt" : "app",
-            "msgid" : "Incorrect answer",
-            "msgstr" : [
-               "Respuesta incorrecta"
+               "Filtrar…"
             ]
          },
          "Results calculated." : {
+            "msgid" : "Results calculated.",
             "msgctxt" : "app",
             "msgstr" : [
                "Resultados calculados."
+            ]
+         },
+         "Close Menu" : {
+            "msgid" : "Close Menu",
+            "msgctxt" : "app",
+            "msgstr" : [
+               "Cerrar menú"
+            ]
+         },
+         "Languages" : {
+            "msgid" : "Languages",
+            "msgctxt" : "app",
+            "msgstr" : [
+               "Lenguajes"
+            ]
+         },
+         "Search" : {
+            "msgctxt" : "app",
+            "msgstr" : [
+               "Buscar"
             ],
-            "msgid" : "Results calculated."
+            "msgid" : "Search"
+         },
+         "Sections" : {
+            "msgstr" : [
+               "Secciones"
+            ],
+            "msgctxt" : "app",
+            "msgid" : "Sections"
+         },
+         "Close license" : {
+            "msgctxt" : "app",
+            "msgstr" : [
+               "Cerrar licencia"
+            ],
+            "msgid" : "Close license"
+         },
+         "Blog" : {
+            "msgctxt" : "app",
+            "msgstr" : [
+               "Blog"
+            ],
+            "msgid" : "Blog"
+         },
+         "%d star" : {
+            "msgid" : "%d star",
+            "msgctxt" : "app",
+            "msgstr" : [
+               "%d estrella",
+               "%d estrellas"
+            ],
+            "msgid_plural" : "%d stars"
+         },
+         "Your browser does not support canvas." : {
+            "msgid" : "Your browser does not support canvas.",
+            "msgstr" : [
+               "Tu navegador no soporta canvas."
+            ],
+            "msgctxt" : "app"
+         },
+         "Projects" : {
+            "msgid" : "Projects",
+            "msgctxt" : "app",
+            "msgstr" : [
+               "Proyectos"
+            ]
+         },
+         "Home" : {
+            "msgstr" : [
+               "Inicio"
+            ],
+            "msgctxt" : "app",
+            "msgid" : "Home"
+         },
+         "Earned value" : {
+            "msgid" : "Earned value",
+            "msgctxt" : "app",
+            "msgstr" : [
+               "Valor ganado"
+            ]
+         },
+         "Actual cost" : {
+            "msgctxt" : "app",
+            "msgstr" : [
+               "Coste real"
+            ],
+            "msgid" : "Actual cost"
+         },
+         "%d result." : {
+            "msgid" : "%d result.",
+            "msgstr" : [
+               "%d resultado.",
+               "%d resultados."
+            ],
+            "msgctxt" : "app",
+            "msgid_plural" : "%d results."
+         },
+         "Experience" : {
+            "msgctxt" : "app",
+            "msgstr" : [
+               "Experiencia"
+            ],
+            "msgid" : "Experience"
+         },
+         "Open Menu" : {
+            "msgid" : "Open Menu",
+            "msgctxt" : "app",
+            "msgstr" : [
+               "Abrir menú"
+            ]
+         },
+         "Question %1$d of %2$d" : {
+            "msgstr" : [
+               "Pregunta %1$d de %2$d"
+            ],
+            "msgctxt" : "app",
+            "msgid" : "Question %1$d of %2$d"
+         },
+         "No results." : {
+            "msgid" : "No results.",
+            "msgstr" : [
+               "Sin resultados."
+            ],
+            "msgctxt" : "app"
+         },
+         "Showing the first %d." : {
+            "msgctxt" : "app",
+            "msgstr" : [
+               "Se muestran los primeros %d."
+            ],
+            "msgid" : "Showing the first %d."
          },
          "Search any article ..." : {
             "msgid" : "Search any article ...",
@@ -599,117 +783,59 @@
             ],
             "msgctxt" : "app"
          },
-         "Tag: %s" : {
+         "Warm theme" : {
+            "msgstr" : [
+               "Tema cálido"
+            ],
+            "msgctxt" : "app",
+            "msgid" : "Warm theme"
+         },
+         "Previous Post" : {
+            "msgid" : "Previous Post",
             "msgctxt" : "app",
             "msgstr" : [
-               "Etiqueta: %s"
-            ],
-            "msgid" : "Tag: %s"
-         },
-         "Open Menu" : {
-            "msgid" : "Open Menu",
-            "msgstr" : [
-               "Abrir menú"
-            ],
-            "msgctxt" : "app"
-         },
-         "Remote" : {
-            "msgid" : "Remote",
-            "msgstr" : [
-               "Remoto"
-            ],
-            "msgctxt" : "app"
-         },
-         "Home" : {
-            "msgctxt" : "app",
-            "msgid" : "Home",
-            "msgstr" : [
-               "Inicio"
+               "Artículo anterior"
             ]
          },
-         "Hide explanation" : {
+         "Recent Posts" : {
+            "msgid" : "Recent Posts",
             "msgstr" : [
-               "Ocultar explicación"
+               "Artículos recientes"
             ],
-            "msgid" : "Hide explanation",
             "msgctxt" : "app"
          },
-         "Blog" : {
+         "Formula" : {
+            "msgid" : "Formula",
             "msgctxt" : "app",
-            "msgid" : "Blog",
             "msgstr" : [
-               "Blog"
+               "Fórmula"
             ]
          },
-         "Page Not Found" : {
-            "msgid" : "Page Not Found",
+         "Featured" : {
             "msgstr" : [
-               "Página no encontrada"
+               "Destacados"
             ],
-            "msgctxt" : "app"
-         },
-         "Clear filters" : {
             "msgctxt" : "app",
-            "msgid" : "Clear filters",
+            "msgid" : "Featured"
+         },
+         "Back To Top" : {
+            "msgid" : "Back To Top",
+            "msgctxt" : "app",
             "msgstr" : [
-               "Quitar filtros"
+               "Volver arriba"
             ]
          },
-         "404 Not Found" : {
+         "Enter the amounts in the same currency. Use a single cutoff date for PV, EV and AC." : {
             "msgctxt" : "app",
             "msgstr" : [
-               "404 No encontrado"
+               "Ingresa los importes en la misma moneda. Usa una sola fecha de corte para PV, EV y AC."
             ],
-            "msgid" : "404 Not Found"
+            "msgid" : "Enter the amounts in the same currency. Use a single cutoff date for PV, EV and AC."
          },
-         "Experience" : {
-            "msgid" : "Experience",
+         "Updated:" : {
+            "msgid" : "Updated:",
             "msgstr" : [
-               "Experiencia"
-            ],
-            "msgctxt" : "app"
-         },
-         "%d result." : {
-            "msgstr" : [
-               "%d resultado.",
-               "%d resultados."
-            ],
-            "msgid" : "%d result.",
-            "msgctxt" : "app",
-            "msgid_plural" : "%d results."
-         },
-         "Posts" : {
-            "msgid" : "Posts",
-            "msgstr" : [
-               "Artículos"
-            ],
-            "msgctxt" : "app"
-         },
-         "Multiple choice" : {
-            "msgid" : "Multiple choice",
-            "msgstr" : [
-               "Opción múltiple"
-            ],
-            "msgctxt" : "app"
-         },
-         "Remove tag %s" : {
-            "msgid" : "Remove tag %s",
-            "msgstr" : [
-               "Quitar la etiqueta %s"
-            ],
-            "msgctxt" : "app"
-         },
-         "The observed cost efficiency continues" : {
-            "msgstr" : [
-               "Se mantiene la eficiencia de coste observada"
-            ],
-            "msgid" : "The observed cost efficiency continues",
-            "msgctxt" : "app"
-         },
-         "No repositories in this category." : {
-            "msgid" : "No repositories in this category.",
-            "msgstr" : [
-               "No hay repositorios en esta categoría."
+               "Actualizado:"
             ],
             "msgctxt" : "app"
          },
@@ -720,138 +846,40 @@
             ],
             "msgctxt" : "app"
          },
-         "Filter…" : {
+         "Next Post" : {
             "msgctxt" : "app",
-            "msgid" : "Filter…",
             "msgstr" : [
-               "Filtrar…"
+               "Artículo siguiente"
+            ],
+            "msgid" : "Next Post"
+         },
+         "Correct" : {
+            "msgid" : "Correct",
+            "msgstr" : [
+               "Correcta"
+            ],
+            "msgctxt" : "app"
+         },
+         "Copy" : {
+            "msgid" : "Copy",
+            "msgctxt" : "app",
+            "msgstr" : [
+               "Copiar"
             ]
          },
-         "Copied" : {
-            "msgid" : "Copied",
-            "msgstr" : [
-               "Copiado"
-            ],
-            "msgctxt" : "app"
-         },
-         "Back To Top" : {
-            "msgstr" : [
-               "Volver arriba"
-            ],
-            "msgid" : "Back To Top",
-            "msgctxt" : "app"
-         },
-         "Toggles light & dark" : {
+         "Page Not Found" : {
+            "msgid" : "Page Not Found",
             "msgctxt" : "app",
             "msgstr" : [
-               "Alterna entre modo claro y oscuro"
-            ],
-            "msgid" : "Toggles light & dark"
-         },
-         "Skills" : {
-            "msgstr" : [
-               "Habilidades"
-            ],
-            "msgid" : "Skills",
-            "msgctxt" : "app"
+               "Página no encontrada"
+            ]
          },
          "You need to build the project at least once to see search results during development." : {
-            "msgctxt" : "app",
             "msgid" : "You need to build the project at least once to see search results during development.",
+            "msgctxt" : "app",
             "msgstr" : [
                "Debes compilar el proyecto al menos una vez para ver resultados de búsqueda durante el desarrollo."
             ]
-         },
-         "Skip to content" : {
-            "msgid" : "Skip to content",
-            "msgstr" : [
-               "Saltar al contenido"
-            ],
-            "msgctxt" : "app"
-         },
-         "On-site" : {
-            "msgid" : "On-site",
-            "msgstr" : [
-               "Presencial"
-            ],
-            "msgctxt" : "app"
-         },
-         "Prev" : {
-            "msgctxt" : "app",
-            "msgstr" : [
-               "Anterior"
-            ],
-            "msgid" : "Prev"
-         },
-         "Calculate" : {
-            "msgstr" : [
-               "Calcular"
-            ],
-            "msgid" : "Calculate",
-            "msgctxt" : "app"
-         },
-         "Your browser does not support canvas." : {
-            "msgid" : "Your browser does not support canvas.",
-            "msgstr" : [
-               "Tu navegador no soporta canvas."
-            ],
-            "msgctxt" : "app"
-         },
-         "License for original content:" : {
-            "msgctxt" : "app",
-            "msgid" : "License for original content:",
-            "msgstr" : [
-               "Licencia del contenido original:"
-            ]
-         },
-         "Planned value" : {
-            "msgstr" : [
-               "Valor planificado"
-            ],
-            "msgid" : "Planned value",
-            "msgctxt" : "app"
-         },
-         "Non-original content is included or referenced under fair use." : {
-            "msgctxt" : "app",
-            "msgstr" : [
-               "El contenido no original se incluye o referencia bajo uso justo."
-            ],
-            "msgid" : "Non-original content is included or referenced under fair use."
-         },
-         "Curriculum vitae" : {
-            "msgctxt" : "app",
-            "msgstr" : [
-               "Currículum vítae"
-            ],
-            "msgid" : "Curriculum vitae"
-         },
-         "Courses" : {
-            "msgstr" : [
-               "Cursos"
-            ],
-            "msgid" : "Courses",
-            "msgctxt" : "app"
-         },
-         "Present" : {
-            "msgstr" : [
-               "Actual"
-            ],
-            "msgid" : "Present",
-            "msgctxt" : "app"
-         },
-         "Profiles" : {
-            "msgctxt" : "app",
-            "msgstr" : [
-               "Perfiles"
-            ],
-            "msgid" : "Profiles"
-         },
-         "%1$s (page %2$s)" : {
-            "msgid" : "%1$s (page %2$s)",
-            "msgstr" : [
-               "%1$s (página %2$s)"
-            ],
-            "msgctxt" : "app"
          },
          "Budget at completion" : {
             "msgid" : "Budget at completion",
@@ -859,35 +887,28 @@
                "Presupuesto al finalizar"
             ],
             "msgctxt" : "app"
-         },
-         "Languages" : {
-            "msgid" : "Languages",
+         }
+      },
+      "" : {
+         "" : {
+            "msgid" : "",
             "msgstr" : [
-               "Lenguajes"
-            ],
-            "msgctxt" : "app"
-         },
-         "Updated:" : {
-            "msgctxt" : "app",
-            "msgid" : "Updated:",
-            "msgstr" : [
-               "Actualizado:"
-            ]
-         },
-         "Spotify player" : {
-            "msgctxt" : "app",
-            "msgid" : "Spotify player",
-            "msgstr" : [
-               "Reproductor de Spotify"
-            ]
-         },
-         "Earned value" : {
-            "msgctxt" : "app",
-            "msgid" : "Earned value",
-            "msgstr" : [
-               "Valor ganado"
+               "Project-Id-Version: rgglez-website\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2026-12-01 21:27-0600\nPO-Revision-Date: 2026-10-16 20:43-0600\nLast-Translator: Automatically generated\nLanguage-Team: none\nLanguage: es\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
             ]
          }
       }
+   },
+   "headers" : {
+      "Plural-Forms" : "nplurals=2; plural=(n != 1);",
+      "Content-Type" : "text/plain; charset=UTF-8",
+      "Last-Translator" : "Automatically generated",
+      "MIME-Version" : "1.0",
+      "PO-Revision-Date" : "2026-10-16 20:43-0600",
+      "Content-Transfer-Encoding" : "8bit",
+      "Report-Msgid-Bugs-To" : "",
+      "Language" : "es",
+      "Language-Team" : "none",
+      "POT-Creation-Date" : "2026-12-01 21:27-0600",
+      "Project-Id-Version" : "rgglez-website"
    }
 }
