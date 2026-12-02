@@ -17,6 +17,9 @@ html[data-theme="light"] {
   --muted: #e8e1d0;
   --border: #ded5c0;
   --side: #e3dbc6;
+  /* Barra superior: un paso más oscura que los laterales */
+  --nav: #d6ccb1;
+  --nav-border: #c4b896;
 }
 
 html[data-theme="dark"] {
@@ -28,6 +31,9 @@ html[data-theme="dark"] {
   --muted: #221e17;
   --border: #2b261c;
   --side: #0f0d09;
+  /* Barra superior: un paso más clara que la hoja */
+  --nav: #26211a;
+  --nav-border: #3a3326;
 }
 
 @theme inline {
@@ -250,7 +256,8 @@ svg.mindmapDiagram [class*="section-"] span {
 }
 
 /* Barra superior en pantallas anchas (lg+). En angostas no cambia nada.
-   Siempre fija y a todo el ancho, con el color de los laterales; logo y menú
+   Siempre fija y a todo el ancho, con color propio (--nav) que contrasta con
+   la hoja y con los laterales; logo y menú
    pegados a los extremos. La hoja empieza debajo. */
 @media (width >= 64rem) {
   html {
@@ -268,8 +275,8 @@ svg.mindmapDiagram [class*="section-"] span {
     z-index: 40;
     max-width: none;
     padding-inline: 2rem;
-    background-color: var(--side);
-    border-bottom: 1px solid var(--border);
+    background-color: var(--nav);
+    border-bottom: 1px solid var(--nav-border);
   }
   #site-header #top-nav-wrap {
     background-color: transparent;
