@@ -569,12 +569,12 @@
         },
         {
             "name": "Programming languages",
-            "keywords": ["Go", "Python", "PHP", "JavaScript", "SQL", "HTML", "CSS", "Perl"],
+            "keywords": ["Go", "Python", "PHP", "JavaScript", "SQL", "HTML (HTML5)", "CSS (CSS3)", "Perl", "C", "C++", "Prolog", "Lisp", "C#", "R", "Pascal", "8088 assembly", "Mathematica", "MATLAB"],
             "tags": ["go", "python", "php", "javascript", "html", "css", "perl"]
         },
         {
             "name": "Frameworks and libraries",
-            "keywords": ["Svelte", "SvelteKit", "Flutter", "Go Fiber", "GORM", "SQLAlchemy", "Yii", "jQuery", "Unit testing"],
+            "keywords": ["Svelte", "SvelteKit", "Flutter", "Go Fiber", "GORM", "SQLAlchemy", "Yii", "jQuery", "Unit testing", "Laravel", "Bootstrap", "pytest"],
             "tags": ["svelte", "sveltekit", "flutter", "gofiber", "sqlalchemy", "yii", "jquery", "testing"]
         },
         {
@@ -584,23 +584,38 @@
         },
         {
             "name": "Databases",
-            "keywords": ["MySQL", "PostgreSQL", "Aurora Serverless", "Apsara RDS", "Redis", "Memcached"],
+            "keywords": ["MySQL", "PostgreSQL", "Aurora Serverless", "Apsara RDS", "Redis", "Memcached", "MariaDB", "SQLite", "MongoDB", "DynamoDB", "Tablestore", "Neo4j", "AgensGraph", "Elasticsearch"],
             "tags": ["mysql", "postgresql", "aurora", "apsara-rds", "redis", "memcached"]
         },
         {
             "name": "Systems and networks",
-            "keywords": ["Linux (Ubuntu, RHEL, Slackware)", "FreeBSD", "nginx", "Apache", "Varnish", "Postfix", "Dovecot", "Nagios", "DNS", "SSL/TLS", "Cisco", "Radius", "Squid"],
+            "keywords": ["Linux (Ubuntu, RHEL, Slackware, CentOS, Fedora, Debian, Alpine Linux)", "FreeBSD", "nginx", "Apache", "Varnish", "Postfix", "Dovecot", "Nagios", "DNS", "SSL/TLS", "Cisco", "Radius", "Squid", "ProFTPD", "Roundcube", "Cacti", "Ansible", "AWK", "Bash", "tinydns", "BIND", "Samba", "Fluentd"],
             "tags": ["linux", "freebsd", "nginx", "apache", "varnish", "postfix", "nagios", "dns", "ssl", "cisco", "redes"]
         },
         {
             "name": "Artificial intelligence",
-            "keywords": ["Generative AI", "RAG", "Semantic search", "Sentence Transformers", "Embeddings", "FAISS", "BM25", "OCR", "Web scraping"],
+            "keywords": ["Generative AI", "RAG", "Semantic search", "Sentence Transformers", "Embeddings", "FAISS", "BM25", "OCR", "Web scraping", "PyTorch", "TensorFlow", "Claude Code", "Codex", "Cursor", "Gemini", "OpenCode", "Qwen", "Hugging Face", "Ollama", "DeepSeek Harness", "Jupyter Notebook"],
             "tags": ["ia", "inteligencia-artificial", "rag", "incrustaciones", "busqueda-semantica"]
         },
         {
             "name": "Leadership and management",
             "keywords": ["Technical leadership", "Team and vendor coordination", "Project management", "Management skills"],
             "tags": ["liderazgo", "coordinación", "equipos", "habilidad-blanda", "dirección"]
+        },
+        {
+            "name": "Development and documentation tools",
+            "keywords": ["Node.js", "Git", "Subversion", "Make", "LaTeX", "XML", "YAML"],
+            "tags": ["javascript", "git", "subversion", "make", "latex", "xml", "yaml"]
+        },
+        {
+            "name": "Platforms and integrations",
+            "keywords": ["JasperReports", "WordPress", "Moodle", "PayPal"],
+            "tags": ["php", "api", "jasperreports", "wordpress", "moodle", "paypal"]
+        },
+        {
+            "name": "Hardware",
+            "keywords": ["PC", "Sun Microsystems"],
+            "tags": ["hardware", "redes"]
         }
     ],
     "languages": [
@@ -624,11 +639,15 @@
     "interests": [
         {
             "name": "Music production",
-            "keywords": ["Music", "Synthesizers"]
+            "keywords": ["Music", "Synthesizers", "Ableton Live", "Studio One", "Audacity"]
         },
         {
             "name": "Video production",
-            "keywords": ["Video"]
+            "keywords": ["Video", "Adobe Premiere Pro"]
+        },
+        {
+            "name": "Image editing",
+            "keywords": ["GIMP", "Adobe Photoshop"]
         }
     ],
     "projects": [

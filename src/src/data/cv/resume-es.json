@@ -65,7 +65,7 @@
                     "tags": ["svelte", "cloudflare", "cloudflare-workers"]
                 },
                 {
-                    "highlight": "Reemplacé con Go el backend de administración del LMS TopCourses, desarrollado en PHP con Yii, eliminando el stack PHP y alineándolo con la arquitectura del resto del sistema.",
+                    "highlight": "Recodifiqué, utilizando Claude Code, el backend de administración del LMS TopCourses, desarrollado en PHP con Yii, a Golang, eliminando el stack PHP y alineándolo con la arquitectura del resto del sistema.",
                     "tags": ["yii", "php", "go", "arquitectura"]
                 },
                 {
@@ -455,12 +455,12 @@
         },
         {
             "name": "Lenguajes de programación",
-            "keywords": ["Go", "Python", "PHP", "JavaScript", "SQL", "HTML", "CSS", "Perl"],
+            "keywords": ["Go", "Python", "PHP", "JavaScript", "SQL", "HTML (HTML5)", "CSS (CSS3)", "Perl", "C", "C++", "Prolog", "Lisp", "C#", "R", "Pascal", "Ensamblador 8088", "Mathematica", "MATLAB"],
             "tags": ["go", "python", "php", "javascript", "html", "css", "perl"]
         },
         {
             "name": "Frameworks y librerías",
-            "keywords": ["Svelte", "SvelteKit", "Flutter", "Go Fiber", "GORM", "SQLAlchemy", "Yii", "jQuery", "Pruebas unitarias"],
+            "keywords": ["Svelte", "SvelteKit", "Flutter", "Go Fiber", "GORM", "SQLAlchemy", "Yii", "jQuery", "Pruebas unitarias", "Laravel", "Bootstrap", "pytest"],
             "tags": ["svelte", "sveltekit", "flutter", "gofiber", "sqlalchemy", "yii", "jquery", "testing"]
         },
         {
@@ -470,23 +470,38 @@
         },
         {
             "name": "Bases de datos",
-            "keywords": ["MySQL", "PostgreSQL", "Aurora Serverless", "Apsara RDS", "Redis", "Memcached"],
+            "keywords": ["MySQL", "PostgreSQL", "Aurora Serverless", "Apsara RDS", "Redis", "Memcached", "MariaDB", "SQLite", "MongoDB", "DynamoDB", "Tablestore", "Neo4j", "AgensGraph", "Elasticsearch"],
             "tags": ["mysql", "postgresql", "aurora", "apsara-rds", "redis", "memcached"]
         },
         {
             "name": "Sistemas y redes",
-            "keywords": ["Linux (Ubuntu, RHEL, Slackware)", "FreeBSD", "nginx", "Apache", "Varnish", "Postfix", "Dovecot", "Nagios", "DNS", "SSL/TLS", "Cisco", "Radius", "Squid"],
+            "keywords": ["Linux (Ubuntu, RHEL, Slackware, CentOS, Fedora, Debian, Alpine Linux)", "FreeBSD", "nginx", "Apache", "Varnish", "Postfix", "Dovecot", "Nagios", "DNS", "SSL/TLS", "Cisco", "Radius", "Squid", "ProFTPD", "Roundcube", "Cacti", "Ansible", "AWK", "Bash", "tinydns", "BIND", "Samba", "Fluentd"],
             "tags": ["linux", "freebsd", "nginx", "apache", "varnish", "postfix", "nagios", "dns", "ssl", "cisco", "redes"]
         },
         {
             "name": "Inteligencia artificial",
-            "keywords": ["IA generativa", "RAG", "Búsqueda semántica", "Sentence Transformers", "Embeddings", "FAISS", "BM25", "OCR", "Web scraping"],
+            "keywords": ["IA generativa", "RAG", "Búsqueda semántica", "Sentence Transformers", "Embeddings", "FAISS", "BM25", "OCR", "Web scraping", "PyTorch", "TensorFlow", "Claude Code", "Codex", "Cursor", "Gemini", "OpenCode", "Qwen", "Hugging Face", "Ollama", "DeepSeek Harness", "Jupyter Notebook"],
             "tags": ["ia", "inteligencia-artificial", "rag", "incrustaciones", "busqueda-semantica"]
         },
         {
             "name": "Liderazgo y gestión",
             "keywords": ["Liderazgo técnico", "Coordinación de equipos y proveedores", "Gestión de proyectos", "Habilidades directivas"],
             "tags": ["liderazgo", "coordinación", "equipos", "habilidad-blanda", "dirección"]
+        },
+        {
+            "name": "Herramientas de desarrollo y documentación",
+            "keywords": ["Node.js", "Git", "Subversion", "Make", "LaTeX", "XML", "YAML"],
+            "tags": ["javascript", "git", "subversion", "make", "latex", "xml", "yaml"]
+        },
+        {
+            "name": "Plataformas e integraciones",
+            "keywords": ["JasperReports", "WordPress", "Moodle", "PayPal"],
+            "tags": ["php", "api", "jasperreports", "wordpress", "moodle", "paypal"]
+        },
+        {
+            "name": "Hardware",
+            "keywords": ["PC", "Sun Microsystems"],
+            "tags": ["hardware", "redes"]
         }
     ],
     "languages": [
@@ -510,11 +525,15 @@
     "interests": [
         {
             "name": "Producción musical",
-            "keywords": ["Música", "Sintetizadores"]
+            "keywords": ["Música", "Sintetizadores", "Ableton Live", "Studio One", "Audacity"]
         },
         {
             "name": "Producción de video",
-            "keywords": ["Video"]
+            "keywords": ["Video", "Adobe Premiere Pro"]
+        },
+        {
+            "name": "Edición de imágenes",
+            "keywords": ["GIMP", "Adobe Photoshop"]
         }
     ],
     "projects": [
