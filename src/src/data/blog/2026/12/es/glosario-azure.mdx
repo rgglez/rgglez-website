@@ -19,6 +19,8 @@ license: "CC BY-NC-ND 4.0"
 licenseUrl: "https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode.es"
 ---
 
+import CloudServiceLinks from "@/components/CloudServiceLinks.astro";
+
 ## Introducción
 
 Los nombres de Microsoft Azure suelen ser descriptivos, como Azure Virtual
@@ -58,6 +60,31 @@ discos que requiere la carga. Puedes instalar software con requisitos
 específicos y administrar el sistema invitado, mientras Azure se ocupa de la
 infraestructura física que lo aloja.
 
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "/es/posts/2026/12/glosario-aliyun#ecs-elastic-compute-service--máquinas-virtuales",
+      "Elastic Compute Service (ECS)",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#amazon-ec2-elastic-compute-cloud--máquinas-virtuales",
+      "Amazon EC2",
+    ],
+    [
+      "Azure",
+      "https://azure.microsoft.com/en-us/products/virtual-machines/",
+      "Azure Virtual Machines",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#compute-engine--máquinas-virtuales",
+      "Compute Engine",
+    ],
+  ]}
+/>
+
 ### Azure Virtual Machine Scale Sets — Escalamiento automático de máquinas virtuales
 
 Administra un conjunto de máquinas virtuales como una sola unidad. Puedes
@@ -65,11 +92,61 @@ configurar reglas que agregan instancias cuando aumenta la carga y las retiran
 cuando disminuye. Las instancias pueden repartirse entre zonas de disponibilidad
 para tolerar fallas.
 
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "/es/posts/2026/12/glosario-aliyun#auto-scaling-ess--escalamiento-automático-de-máquinas-virtuales",
+      "Auto Scaling (ESS)",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#amazon-ec2-auto-scaling--escalamiento-automático-de-máquinas-virtuales",
+      "Amazon EC2 Auto Scaling",
+    ],
+    [
+      "Azure",
+      "https://azure.microsoft.com/en-us/products/virtual-machine-scale-sets/",
+      "Azure Virtual Machine Scale Sets",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#autoscaler-de-compute-engine--escalamiento-automático-de-máquinas-virtuales",
+      "Autoscaler de Compute Engine",
+    ],
+  ]}
+/>
+
 ### AKS (Azure Kubernetes Service) — Kubernetes administrado
 
 Administra el plano de control de un clúster de Kubernetes. Puedes distribuir
 cargas entre grupos de nodos y conectar las aplicaciones con redes,
 balanceadores y servicios de almacenamiento de Azure.
+
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "/es/posts/2026/12/glosario-aliyun#ack-container-service-for-kubernetes--kubernetes-administrado",
+      "Container Service for Kubernetes (ACK)",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#amazon-eks-elastic-kubernetes-service--kubernetes-administrado",
+      "Amazon EKS",
+    ],
+    [
+      "Azure",
+      "https://azure.microsoft.com/en-us/products/kubernetes-service/",
+      "AKS (Azure Kubernetes Service)",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#gke-google-kubernetes-engine--kubernetes-administrado",
+      "Google Kubernetes Engine (GKE)",
+    ],
+  ]}
+/>
 
 ### Azure Container Instances — Contenedores sin administrar servidores
 
@@ -78,12 +155,62 @@ un clúster. Es adecuado para tareas aisladas, como un proceso de compilación o
 un trabajo de datos. AKS puede usarlo como nodos virtuales para absorber picos
 de carga.
 
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "/es/posts/2026/12/glosario-aliyun#eci-elastic-container-instance--contenedores-sin-administrar-servidores",
+      "Elastic Container Instance (ECI)",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#aws-fargate--contenedores-sin-administrar-servidores",
+      "AWS Fargate",
+    ],
+    [
+      "Azure",
+      "https://azure.microsoft.com/en-us/products/container-instances/",
+      "Azure Container Instances",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#gke-google-kubernetes-engine--kubernetes-administrado",
+      "GKE Autopilot",
+    ],
+  ]}
+/>
+
 ### Azure Functions — Funciones sin servidor
 
 Ejecuta código cuando se activa un desencadenador como una solicitud HTTP, un
 temporizador o un mensaje. Puedes usar una función para validar un archivo al
 recibirlo. El plan de hospedaje determina aspectos como el escalamiento, la
 conectividad y las opciones de ejecución.
+
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "/es/posts/2026/12/glosario-aliyun#fc-function-compute--funciones-sin-servidor",
+      "Function Compute (FC)",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#aws-lambda--funciones-sin-servidor",
+      "AWS Lambda",
+    ],
+    [
+      "Azure",
+      "https://azure.microsoft.com/en-us/products/functions/",
+      "Azure Functions",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#cloud-run-functions-antes-cloud-functions--funciones-sin-servidor",
+      "Cloud Run functions",
+    ],
+  ]}
+/>
 
 ### Azure Container Apps — Alojamiento de aplicaciones en contenedores
 
@@ -92,12 +219,62 @@ escalamiento. Puede ajustar el número de réplicas con base en solicitudes o
 fuentes de eventos compatibles. Resulta práctico para API, microservicios y
 procesadores en segundo plano.
 
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "/es/posts/2026/12/glosario-aliyun#sae-serverless-app-engine--alojamiento-de-aplicaciones-administrado",
+      "Serverless App Engine (SAE)",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#amazon-ecs-express-mode--alojamiento-de-contenedores-web",
+      "Amazon ECS Express Mode",
+    ],
+    [
+      "Azure",
+      "https://azure.microsoft.com/en-us/products/container-apps/",
+      "Azure Container Apps",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#cloud-run--alojamiento-de-aplicaciones-en-contenedores",
+      "Cloud Run",
+    ],
+  ]}
+/>
+
 ### Azure App Service — Plataforma administrada para aplicaciones web
 
 Aloja aplicaciones web y API escritas en .NET, Java, Node.js, Python o PHP, o
 empaquetadas como contenedor. Azure se ocupa del sistema operativo, el balanceo
 y el escalamiento. Las ranuras de implementación te permiten probar una versión
 nueva y después intercambiarla con la de producción.
+
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "/es/posts/2026/12/glosario-aliyun#sae-serverless-app-engine--alojamiento-de-aplicaciones-administrado",
+      "Serverless App Engine (SAE)",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#aws-elastic-beanstalk--plataforma-administrada-para-aplicaciones-web",
+      "AWS Elastic Beanstalk",
+    ],
+    [
+      "Azure",
+      "https://azure.microsoft.com/en-us/products/app-service/",
+      "Azure App Service",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#app-engine--plataforma-administrada-para-aplicaciones-web",
+      "App Engine",
+    ],
+  ]}
+/>
 
 ### Azure Batch — Trabajos por lotes
 
@@ -106,12 +283,57 @@ un trabajo con muchas tareas y Batch las reparte entre los nodos del grupo, que
 puede crecer o reducirse de forma automática. Se usa en simulaciones,
 renderizado y procesamiento de grandes volúmenes de archivos.
 
+<CloudServiceLinks
+  links={[
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#aws-batch--trabajos-por-lotes",
+      "AWS Batch",
+    ],
+    [
+      "Azure",
+      "https://azure.microsoft.com/en-us/products/batch/",
+      "Azure Batch",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#batch--trabajos-por-lotes",
+      "Batch",
+    ],
+  ]}
+/>
+
 ### ACR (Azure Container Registry) — Registro de imágenes de contenedor
 
 Conserva imágenes y otros artefactos OCI en registros privados. Puedes dar
 permiso a un proceso de compilación para publicar imágenes y a un entorno de
 ejecución para descargarlas mediante una identidad administrada cuando la
 integración lo admite.
+
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "/es/posts/2026/12/glosario-aliyun#acr-container-registry--registro-de-imágenes-de-contenedor",
+      "Container Registry (ACR)",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#amazon-ecr-elastic-container-registry--registro-de-imágenes-de-contenedor",
+      "Amazon ECR",
+    ],
+    [
+      "Azure",
+      "https://azure.microsoft.com/en-us/products/container-registry/",
+      "ACR (Azure Container Registry)",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#artifact-registry--registro-de-imágenes-y-paquetes",
+      "Artifact Registry",
+    ],
+  ]}
+/>
 
 ## Redes y entrega de contenido
 
@@ -121,11 +343,61 @@ Permite definir espacios de direcciones, subredes y rutas para los recursos de
 Azure. Una VNet puede conectarse con otras mediante emparejamiento o extender la
 comunicación hacia una red local mediante VPN o ExpressRoute.
 
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "/es/posts/2026/12/glosario-aliyun#vpc-virtual-private-cloud--red-virtual-privada",
+      "Virtual Private Cloud (VPC)",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#amazon-vpc-virtual-private-cloud--red-virtual-privada",
+      "Amazon VPC",
+    ],
+    [
+      "Azure",
+      "https://azure.microsoft.com/en-us/products/virtual-network/",
+      "Azure Virtual Network (VNet)",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#virtual-private-cloud-vpc--red-virtual-privada",
+      "Virtual Private Cloud (VPC)",
+    ],
+  ]}
+/>
+
 ### Azure Application Gateway — Balanceo HTTP y HTTPS
 
 Distribuye tráfico web dentro de una arquitectura regional. Puede terminar TLS,
 enrutar por nombre de host o ruta y comprobar si los destinos están disponibles.
 Las versiones con WAF integran políticas de protección en el punto de entrada.
+
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "/es/posts/2026/12/glosario-aliyun#alb-application-load-balancer--balanceo-de-tráfico-http-y-https",
+      "Application Load Balancer (ALB)",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#application-load-balancer-de-elastic-load-balancing--balanceo-http-y-https",
+      "Application Load Balancer de Elastic Load Balancing",
+    ],
+    [
+      "Azure",
+      "https://azure.microsoft.com/en-us/products/application-gateway/",
+      "Azure Application Gateway",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#application-load-balancer-de-cloud-load-balancing--balanceo-http-y-https",
+      "Application Load Balancer de Cloud Load Balancing",
+    ],
+  ]}
+/>
 
 ### Azure Load Balancer — Balanceo TCP y UDP
 
@@ -134,6 +406,31 @@ de escalado. Puede ser público, para recibir conexiones de Internet, o interno,
 para repartir tráfico dentro de una red virtual. Usa sondeos de estado para
 dejar de enviar conexiones a las instancias que no responden.
 
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "/es/posts/2026/12/glosario-aliyun#nlb-network-load-balancer--balanceo-tcp-y-udp",
+      "Network Load Balancer (NLB)",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#network-load-balancer-de-elastic-load-balancing--balanceo-tcp-y-udp",
+      "Network Load Balancer de Elastic Load Balancing",
+    ],
+    [
+      "Azure",
+      "https://azure.microsoft.com/en-us/products/load-balancer/",
+      "Azure Load Balancer",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#network-load-balancer-de-cloud-load-balancing--balanceo-tcp-y-udp",
+      "Network Load Balancer de Cloud Load Balancing",
+    ],
+  ]}
+/>
+
 ### Azure Front Door — Distribución de contenido y entrada web global
 
 Recibe peticiones en el borde de la red de Microsoft y puede servir respuestas
@@ -141,11 +438,57 @@ desde la caché o enrutar solicitudes a orígenes en distintas regiones. Es úti
 cuando una aplicación necesita una entrada global y reglas comunes para su
 tráfico web.
 
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "/es/posts/2026/12/glosario-aliyun#alibaba-cloud-cdn--distribución-de-contenido",
+      "Alibaba Cloud CDN",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#amazon-cloudfront--distribución-de-contenido",
+      "Amazon CloudFront",
+    ],
+    [
+      "Azure",
+      "https://azure.microsoft.com/en-us/products/frontdoor/",
+      "Azure Front Door",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#cloud-cdn--distribución-de-contenido",
+      "Cloud CDN",
+    ],
+  ]}
+/>
+
 ### Azure DNS — Resolución de nombres de dominio
 
 Aloja zonas públicas para dominios expuestos a Internet y zonas privadas para
 resolver nombres desde redes virtuales vinculadas. Puedes mantener un nombre
 estable para un recurso aunque cambie el destino al que apunta su registro.
+
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "/es/posts/2026/12/glosario-aliyun#alibaba-cloud-dns--resolución-de-nombres-de-dominio",
+      "Alibaba Cloud DNS",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#amazon-route-53--resolución-de-nombres-de-dominio",
+      "Amazon Route 53",
+    ],
+    ["Azure", "https://azure.microsoft.com/en-us/products/dns/", "Azure DNS"],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#cloud-dns--resolución-de-nombres-de-dominio",
+      "Cloud DNS",
+    ],
+  ]}
+/>
 
 ### Azure NAT Gateway — Traducción de direcciones de red
 
@@ -154,12 +497,62 @@ IP públicas configuradas en la pasarela. Puedes usar esas direcciones al
 registrar la salida de una aplicación en la lista de acceso de un servicio
 externo.
 
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "/es/posts/2026/12/glosario-aliyun#nat-gateway--traducción-de-direcciones-de-red",
+      "NAT Gateway",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#nat-gateway-de-amazon-vpc--traducción-de-direcciones-de-red",
+      "NAT Gateway de Amazon VPC",
+    ],
+    [
+      "Azure",
+      "https://azure.microsoft.com/en-us/products/azure-nat-gateway/",
+      "Azure NAT Gateway",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#cloud-nat--traducción-de-direcciones-de-red",
+      "Cloud NAT",
+    ],
+  ]}
+/>
+
 ### Azure Firewall — Firewall de red administrado
 
 Filtra el tráfico de entrada, de salida y entre redes virtuales con reglas de
 red y de aplicación. Puede limitar las conexiones de salida a nombres de dominio
 permitidos. El nivel Premium agrega inspección de TLS y detección de
 intrusiones.
+
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "/es/posts/2026/12/glosario-aliyun#cloud-firewall--firewall-de-red-administrado",
+      "Cloud Firewall",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#aws-network-firewall--firewall-de-red-administrado",
+      "AWS Network Firewall",
+    ],
+    [
+      "Azure",
+      "https://azure.microsoft.com/en-us/products/azure-firewall/",
+      "Azure Firewall",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#cloud-ngfw-cloud-next-generation-firewall--firewall-de-red-administrado",
+      "Cloud NGFW",
+    ],
+  ]}
+/>
 
 ### Azure ExpressRoute — Enlace privado con redes externas
 
@@ -168,11 +561,61 @@ directas compatibles para enlazar redes externas con Microsoft. Es una opción
 para conectar un centro de datos con redes virtuales de Azure sin usar Internet
 como ruta de tránsito.
 
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "/es/posts/2026/12/glosario-aliyun#express-connect--enlace-privado-con-redes-externas",
+      "Express Connect",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#aws-direct-connect--enlace-privado-con-redes-externas",
+      "AWS Direct Connect",
+    ],
+    [
+      "Azure",
+      "https://azure.microsoft.com/en-us/products/expressroute/",
+      "Azure ExpressRoute",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#cloud-interconnect--enlace-privado-con-redes-externas",
+      "Cloud Interconnect",
+    ],
+  ]}
+/>
+
 ### Azure VPN Gateway — Conexiones cifradas entre redes
 
 Conecta una red virtual con redes locales u otras redes virtuales mediante
 túneles. En una conexión de sitio a sitio, cifra el tráfico con IPsec. También
 ofrece conexiones de punto a sitio para equipos individuales.
+
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "/es/posts/2026/12/glosario-aliyun#vpn-gateway--conexiones-cifradas-entre-redes",
+      "VPN Gateway",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#aws-site-to-site-vpn--conexiones-cifradas-entre-redes",
+      "AWS Site-to-Site VPN",
+    ],
+    [
+      "Azure",
+      "https://azure.microsoft.com/en-us/products/vpn-gateway/",
+      "Azure VPN Gateway",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#cloud-vpn--conexiones-cifradas-entre-redes",
+      "Cloud VPN",
+    ],
+  ]}
+/>
 
 ### Azure Private Link — Acceso privado a servicios
 
@@ -181,11 +624,61 @@ dirección privada dentro de tu VNet. A través de ellos llegas a servicios como
 Blob Storage o Azure SQL Database, o a servicios propios, sin exponer el tráfico
 a Internet.
 
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "/es/posts/2026/12/glosario-aliyun#privatelink--acceso-privado-a-servicios",
+      "PrivateLink",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#aws-privatelink--acceso-privado-a-servicios",
+      "AWS PrivateLink",
+    ],
+    [
+      "Azure",
+      "https://azure.microsoft.com/en-us/products/private-link/",
+      "Azure Private Link",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#private-service-connect--acceso-privado-a-servicios",
+      "Private Service Connect",
+    ],
+  ]}
+/>
+
 ### Azure Virtual WAN — Interconexión de redes
 
 Reúne en centros virtuales administrados las conexiones entre redes virtuales,
 sucursales y usuarios remotos. Puedes conectar VNet, enlaces de VPN y circuitos
 de ExpressRoute a un mismo centro, que se encarga del enrutamiento entre ellos.
+
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "/es/posts/2026/12/glosario-aliyun#cen-cloud-enterprise-network--interconexión-de-redes",
+      "Cloud Enterprise Network (CEN)",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#aws-transit-gateway--interconexión-de-redes",
+      "AWS Transit Gateway",
+    ],
+    [
+      "Azure",
+      "https://azure.microsoft.com/en-us/products/virtual-wan/",
+      "Azure Virtual WAN",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#network-connectivity-center--interconexión-de-redes",
+      "Network Connectivity Center",
+    ],
+  ]}
+/>
 
 ## Almacenamiento
 
@@ -195,11 +688,61 @@ Guarda objetos en contenedores de una cuenta de almacenamiento. Sirve para
 imágenes, respaldos y datos para análisis. Distintos niveles de acceso permiten
 ajustar el costo a la frecuencia con la que lees o recuperas los objetos.
 
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "/es/posts/2026/12/glosario-aliyun#oss-object-storage-service--almacenamiento-de-objetos",
+      "Object Storage Service (OSS)",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#amazon-s3-simple-storage-service--almacenamiento-de-objetos",
+      "Amazon S3",
+    ],
+    [
+      "Azure",
+      "https://azure.microsoft.com/en-us/products/storage/blobs/",
+      "Azure Blob Storage",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#cloud-storage--almacenamiento-de-objetos",
+      "Cloud Storage",
+    ],
+  ]}
+/>
+
 ### Azure Managed Disks — Almacenamiento en bloques
 
 Proporciona discos de sistema y de datos para máquinas virtuales. Puedes
 seleccionar tipos con distintas características de rendimiento y tomar
 instantáneas para conservar una copia de un volumen en un momento específico.
+
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "/es/posts/2026/12/glosario-aliyun#ebs-elastic-block-storage--almacenamiento-en-bloques",
+      "Elastic Block Storage (EBS)",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#amazon-ebs-elastic-block-store--almacenamiento-en-bloques",
+      "Amazon EBS",
+    ],
+    [
+      "Azure",
+      "https://learn.microsoft.com/en-us/azure/virtual-machines/managed-disks-overview",
+      "Azure Managed Disks",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#hyperdisk-y-persistent-disk--almacenamiento-en-bloques",
+      "Hyperdisk y Persistent Disk",
+    ],
+  ]}
+/>
 
 ### Azure Files — Sistemas de archivos compartidos
 
@@ -207,12 +750,62 @@ Expone recursos compartidos administrados mediante SMB o NFS según el tipo de
 cuenta y la configuración. Puedes montar un recurso desde clientes autorizados y
 migrar aplicaciones que esperan encontrar archivos en una ruta compartida.
 
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "/es/posts/2026/12/glosario-aliyun#file-storage-nas--sistemas-de-archivos-compartidos",
+      "File Storage NAS",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#amazon-efs-elastic-file-system--sistemas-de-archivos-compartidos",
+      "Amazon EFS",
+    ],
+    [
+      "Azure",
+      "https://azure.microsoft.com/en-us/products/storage/files/",
+      "Azure Files",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#filestore--sistemas-de-archivos-compartidos",
+      "Filestore",
+    ],
+  ]}
+/>
+
 ### Azure Backup — Respaldos centralizados
 
 Respalda máquinas virtuales, recursos compartidos de Azure Files, bases de datos
 y servidores locales. Las directivas de respaldo definen la frecuencia y la
 retención, y los datos se guardan en almacenes separados de los recursos
 originales.
+
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "/es/posts/2026/12/glosario-aliyun#cloud-backup--respaldos-y-recuperación-ante-desastres",
+      "Cloud Backup",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#aws-backup--respaldos-centralizados",
+      "AWS Backup",
+    ],
+    [
+      "Azure",
+      "https://azure.microsoft.com/en-us/products/backup/",
+      "Azure Backup",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#backup-and-dr-service--respaldos-y-recuperación-ante-desastres",
+      "Backup and DR Service",
+    ],
+  ]}
+/>
 
 ## Bases de datos y caché
 
@@ -223,12 +816,62 @@ disponibilidad según la configuración. Otros motores tienen ofertas separadas,
 como Azure Database for MySQL y Azure SQL Database. Elige una según el motor y
 las funciones que utiliza la aplicación.
 
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "/es/posts/2026/12/glosario-aliyun#apsaradb-rds-relational-database-service--bases-relacionales-administradas",
+      "ApsaraDB RDS",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#amazon-rds-relational-database-service--bases-relacionales-administradas",
+      "Amazon RDS",
+    ],
+    [
+      "Azure",
+      "https://azure.microsoft.com/en-us/products/postgresql/",
+      "Azure Database for PostgreSQL",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#cloud-sql--bases-relacionales-administradas",
+      "Cloud SQL",
+    ],
+  ]}
+/>
+
 ### Azure HorizonDB (vista previa) — Base PostgreSQL nativa de la nube
 
 Es un servicio compatible con PostgreSQL que separa el cómputo del
 almacenamiento y escala las lecturas mediante réplicas. El almacenamiento
 resiste fallas de zona de forma predeterminada. Como está en vista previa,
 confirma su estado antes de planear una migración a producción.
+
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "/es/posts/2026/12/glosario-aliyun#polardb--base-relacional-nativa-de-la-nube",
+      "PolarDB",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#amazon-aurora--base-relacional-nativa-de-la-nube",
+      "Amazon Aurora",
+    ],
+    [
+      "Azure",
+      "https://learn.microsoft.com/en-us/azure/horizondb/overview/overview",
+      "Azure HorizonDB (vista previa)",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#alloydb-for-postgresql--base-postgresql-nativa-de-la-nube",
+      "AlloyDB for PostgreSQL",
+    ],
+  ]}
+/>
 
 ### Azure Cosmos DB for NoSQL — Base de datos NoSQL de documentos
 
@@ -237,6 +880,31 @@ ayuda a distribuir datos y solicitudes, por lo que su elección tiene efecto en
 el rendimiento. Puedes configurar la distribución por regiones y elegir un nivel
 de consistencia según las necesidades de la carga.
 
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "/es/posts/2026/12/glosario-aliyun#tablestore--base-de-datos-nosql-de-columnas-anchas",
+      "Tablestore",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#amazon-dynamodb--base-nosql-de-clave-valor-y-documentos",
+      "Amazon DynamoDB",
+    ],
+    [
+      "Azure",
+      "https://learn.microsoft.com/en-us/azure/cosmos-db/overview",
+      "Azure Cosmos DB for NoSQL",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#firestore--base-de-datos-nosql-de-documentos",
+      "Firestore",
+    ],
+  ]}
+/>
+
 ### Azure DocumentDB — Base de documentos compatible con MongoDB
 
 Usa el protocolo de red de MongoDB y un modelo de capacidad por núcleos
@@ -244,12 +912,62 @@ virtuales (vCore). Microsoft ofrece además Azure Cosmos DB for MongoDB, un
 servicio distribuido que se mide en unidades de solicitud. Revisa las versiones
 y los comandos de MongoDB que admite cada uno.
 
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "/es/posts/2026/12/glosario-aliyun#apsaradb-for-mongodb--base-de-documentos-compatible-con-mongodb",
+      "ApsaraDB for MongoDB",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#amazon-documentdb--base-de-documentos-compatible-con-mongodb",
+      "Amazon DocumentDB",
+    ],
+    [
+      "Azure",
+      "https://learn.microsoft.com/en-us/azure/documentdb/overview",
+      "Azure DocumentDB",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#firestore--base-de-datos-nosql-de-documentos",
+      "Firestore con compatibilidad con MongoDB",
+    ],
+  ]}
+/>
+
 ### Azure Managed Redis — Caché y base de datos en memoria
 
 Ofrece Redis administrado para sesiones, caché de lecturas y otras cargas que
 necesitan acceso rápido. Es la oferta a la que Microsoft dirige las migraciones
 de Azure Cache for Redis. Revisa el nivel de servicio para determinar qué
 opciones de replicación y persistencia puedes usar.
+
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "/es/posts/2026/12/glosario-aliyun#tair-redis-oss-compatible--caché-y-base-de-datos-en-memoria",
+      "Tair (Redis OSS-Compatible)",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#amazon-elasticache--caché-administrada-en-memoria",
+      "Amazon ElastiCache",
+    ],
+    [
+      "Azure",
+      "https://learn.microsoft.com/en-us/azure/redis/overview",
+      "Azure Managed Redis",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#memorystore--caché-administrada-en-memoria",
+      "Memorystore",
+    ],
+  ]}
+/>
 
 ## Integración y mensajería
 
@@ -264,11 +982,67 @@ En un tema, cada suscripción recibe su propia copia del mensaje. Así varios
 consumidores pueden reaccionar al mismo evento, por ejemplo, un servicio que
 factura un pedido y otro que lo envía.
 
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "/es/posts/2026/12/glosario-aliyun#smq-simple-message-queue-antes-mns--colas-y-temas-de-mensajes",
+      "Simple Message Queue (SMQ)",
+    ],
+    [
+      "AWS · Amazon SQS",
+      "/es/posts/2026/12/glosario-aws#amazon-sqs-simple-queue-service--colas-de-mensajes",
+    ],
+    [
+      "AWS · Amazon SNS",
+      "/es/posts/2026/12/glosario-aws#amazon-sns-simple-notification-service--publicación-y-suscripción",
+    ],
+    [
+      "Azure",
+      "https://azure.microsoft.com/en-us/products/service-bus/",
+      "Azure Service Bus",
+    ],
+    [
+      "Google Cloud · Cloud Tasks",
+      "/es/posts/2026/12/glosario-gcp#cloud-tasks--colas-para-ejecutar-tareas-asíncronas",
+    ],
+    [
+      "Google Cloud · Pub/Sub",
+      "/es/posts/2026/12/glosario-gcp#pubsub--publicación-y-suscripción",
+    ],
+  ]}
+/>
+
 ### Azure Event Grid — Enrutamiento de eventos
 
 Recibe notificaciones sobre cambios y las distribuye a suscriptores según
 filtros. Por ejemplo, una aplicación puede reaccionar a un objeto recién creado
 en Blob Storage o dirigir su notificación a un servicio de procesamiento.
+
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "/es/posts/2026/12/glosario-aliyun#eventbridge--enrutamiento-de-eventos",
+      "EventBridge",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#amazon-eventbridge--enrutamiento-de-eventos",
+      "Amazon EventBridge",
+    ],
+    [
+      "Azure",
+      "https://azure.microsoft.com/en-us/products/event-grid/",
+      "Azure Event Grid",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#eventarc--enrutamiento-de-eventos",
+      "Eventarc",
+    ],
+  ]}
+/>
 
 ### Azure Event Hubs — Ingesta de flujos de eventos
 
@@ -277,11 +1051,61 @@ puedan leerlos a velocidades independientes. Ofrece un punto de conexión
 compatible con el protocolo de Kafka. La compatibilidad depende del nivel y de
 las funciones de Kafka que utilice el cliente.
 
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "/es/posts/2026/12/glosario-aliyun#apsaramq-for-kafka--flujos-de-eventos-con-apache-kafka",
+      "ApsaraMQ for Kafka",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#amazon-msk-managed-streaming-for-apache-kafka--apache-kafka-administrado",
+      "Amazon MSK",
+    ],
+    [
+      "Azure",
+      "https://azure.microsoft.com/en-us/products/event-hubs/",
+      "Azure Event Hubs",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#managed-service-for-apache-kafka--apache-kafka-administrado",
+      "Managed Service for Apache Kafka",
+    ],
+  ]}
+/>
+
 ### Azure API Management — Publicación y control de API
 
 Sitúa una pasarela frente a los servicios que implementan una API. Puedes
 definir políticas de autenticación, control de tráfico y transformación de
 solicitudes, además de ofrecer un portal a los equipos que van a consumirla.
+
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "/es/posts/2026/12/glosario-aliyun#cloud-native-api-gateway--publicación-y-control-de-api",
+      "Cloud-native API Gateway",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#amazon-api-gateway--publicación-y-control-de-api",
+      "Amazon API Gateway",
+    ],
+    [
+      "Azure",
+      "https://azure.microsoft.com/en-us/products/api-management/",
+      "Azure API Management",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#apigee--administración-del-ciclo-de-vida-de-api",
+      "Apigee",
+    ],
+  ]}
+/>
 
 ### Azure Logic Apps — Orquestación de flujos de trabajo
 
@@ -289,6 +1113,31 @@ Define flujos que se activan con un evento o un horario y ejecutan una secuencia
 de acciones. Ofrece conectores para servicios de Azure y aplicaciones externas.
 Puedes, por ejemplo, recibir un archivo, validarlo con una función y notificar
 el resultado por correo.
+
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "/es/posts/2026/12/glosario-aliyun#cloudflow-antes-serverless-workflow--orquestación-de-flujos-de-trabajo",
+      "CloudFlow",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#aws-step-functions--orquestación-de-flujos-de-trabajo",
+      "AWS Step Functions",
+    ],
+    [
+      "Azure",
+      "https://azure.microsoft.com/en-us/products/logic-apps/",
+      "Azure Logic Apps",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#workflows--orquestación-de-flujos-de-trabajo",
+      "Workflows",
+    ],
+  ]}
+/>
 
 ## Seguridad y observabilidad
 
@@ -299,11 +1148,61 @@ Azure Role-Based Access Control (RBAC) asigna permisos sobre recursos mediante
 roles vinculados a un alcance, como una suscripción, un grupo de recursos o un
 recurso individual.
 
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "/es/posts/2026/12/glosario-aliyun#ram-resource-access-management--identidades-y-permisos",
+      "Resource Access Management (RAM)",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#aws-iam-identity-and-access-management--identidades-y-permisos",
+      "AWS IAM",
+    ],
+    [
+      "Azure",
+      "https://learn.microsoft.com/en-us/entra/fundamentals/what-is-entra",
+      "Microsoft Entra ID y Azure RBAC",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#iam-identity-and-access-management--identidades-y-permisos",
+      "IAM",
+    ],
+  ]}
+/>
+
 ### Azure Bastion — Acceso remoto sin exponer las máquinas
 
 Permite conectarse por RDP o SSH a máquinas virtuales desde el portal de Azure o
 un cliente nativo, sin asignarles direcciones IP públicas. El servicio se
 despliega dentro de la red virtual y recibe la conexión mediante TLS.
+
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "/es/posts/2026/12/glosario-aliyun#bastionhost--acceso-administrado-a-servidores",
+      "Bastionhost",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#aws-systems-manager-session-manager--acceso-remoto-sin-bastión",
+      "AWS Systems Manager Session Manager",
+    ],
+    [
+      "Azure",
+      "https://azure.microsoft.com/en-us/products/azure-bastion/",
+      "Azure Bastion",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#iap-identity-aware-proxy--acceso-según-la-identidad",
+      "Identity-Aware Proxy (IAP)",
+    ],
+  ]}
+/>
 
 ### Microsoft Entra External ID — Identidades para usuarios de aplicaciones
 
@@ -312,17 +1211,87 @@ aplicaciones. Admite cuentas locales, proveedores sociales como Google y la
 federación con otros proveedores de identidad. Puedes personalizar las pantallas
 de inicio de sesión con la marca de la aplicación.
 
+<CloudServiceLinks
+  links={[
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#amazon-cognito--identidades-para-usuarios-de-aplicaciones",
+      "Amazon Cognito",
+    ],
+    [
+      "Azure",
+      "https://learn.microsoft.com/en-us/entra/external-id/external-identities-overview",
+      "Microsoft Entra External ID",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#identity-platform--identidades-para-usuarios-de-aplicaciones",
+      "Identity Platform",
+    ],
+  ]}
+/>
+
 ### Azure Key Vault — Administración de claves criptográficas
 
 Administra claves usadas, por ejemplo, para cifrar datos mediante claves
 controladas por tu organización. Puedes conceder a una identidad acceso a las
 operaciones criptográficas que necesita y supervisar su uso.
 
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "/es/posts/2026/12/glosario-aliyun#kms-key-management-service--administración-de-claves-criptográficas",
+      "Key Management Service (KMS)",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#aws-kms-key-management-service--administración-de-claves-criptográficas",
+      "AWS KMS",
+    ],
+    [
+      "Azure",
+      "https://azure.microsoft.com/en-us/products/key-vault/",
+      "Azure Key Vault",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#cloud-kms-key-management-service--administración-de-claves-criptográficas",
+      "Cloud KMS",
+    ],
+  ]}
+/>
+
 ### Azure Key Vault Secrets — Administración de secretos
 
 Es la capacidad de Key Vault para conservar valores confidenciales como
 contraseñas y claves de API. Una aplicación con una identidad autorizada puede
 leer una versión del secreto y evitar guardar el valor dentro de su código.
+
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "/es/posts/2026/12/glosario-aliyun#secrets-manager-de-kms--administración-de-secretos",
+      "Secrets Manager de KMS",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#aws-secrets-manager--administración-de-secretos",
+      "AWS Secrets Manager",
+    ],
+    [
+      "Azure",
+      "https://learn.microsoft.com/en-us/azure/key-vault/secrets/about-secrets",
+      "Azure Key Vault Secrets",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#secret-manager--administración-de-secretos",
+      "Secret Manager",
+    ],
+  ]}
+/>
 
 ### Azure Key Vault Certificates — Certificados TLS
 
@@ -331,11 +1300,61 @@ Puedes solicitar certificados a autoridades integradas con el servicio y
 configurar la renovación automática. Servicios como App Service o Application
 Gateway pueden leer el certificado desde el almacén.
 
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "/es/posts/2026/12/glosario-aliyun#certificate-management-service--certificados-tls",
+      "Certificate Management Service",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#aws-certificate-manager-acm--certificados-tls",
+      "AWS Certificate Manager (ACM)",
+    ],
+    [
+      "Azure",
+      "https://learn.microsoft.com/en-us/azure/key-vault/certificates/about-certificates",
+      "Azure Key Vault Certificates",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#certificate-manager--certificados-tls",
+      "Certificate Manager",
+    ],
+  ]}
+/>
+
 ### Azure Web Application Firewall (WAF) — Protección de aplicaciones web
 
 Inspecciona tráfico web en servicios como Application Gateway y Front Door.
 Puedes activar conjuntos de reglas administradas y agregar reglas para filtrar
 solicitudes según sus características.
+
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "/es/posts/2026/12/glosario-aliyun#waf-web-application-firewall--protección-de-aplicaciones-web",
+      "Web Application Firewall (WAF)",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#aws-waf--protección-de-aplicaciones-web",
+      "AWS WAF",
+    ],
+    [
+      "Azure",
+      "https://azure.microsoft.com/en-us/products/web-application-firewall/",
+      "Azure Web Application Firewall (WAF)",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#google-cloud-armor--protección-de-aplicaciones-web-y-contra-ddos",
+      "Google Cloud Armor",
+    ],
+  ]}
+/>
 
 ### Azure DDoS Protection — Protección contra ataques DDoS
 
@@ -344,17 +1363,92 @@ de una red virtual. Aprende los patrones habituales del tráfico y aplica medida
 cuando detecta un ataque en las capas de red y de transporte. Para la capa de
 aplicación se complementa con el WAF.
 
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "/es/posts/2026/12/glosario-aliyun#anti-ddos--protección-contra-ataques-ddos",
+      "Anti-DDoS",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#aws-shield--protección-contra-ataques-ddos",
+      "AWS Shield",
+    ],
+    [
+      "Azure",
+      "https://azure.microsoft.com/en-us/products/ddos-protection/",
+      "Azure DDoS Protection",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#google-cloud-armor--protección-de-aplicaciones-web-y-contra-ddos",
+      "Google Cloud Armor",
+    ],
+  ]}
+/>
+
 ### Azure Monitor — Métricas, alertas y paneles
 
 Reúne datos operativos de recursos y aplicaciones. Por ejemplo, puedes graficar
 la latencia de una API o configurar una alerta cuando sube la tasa de errores.
 El servicio también integra registros y otras señales de observabilidad.
 
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "/es/posts/2026/12/glosario-aliyun#cloud-monitor--métricas-alertas-y-paneles",
+      "Cloud Monitor",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#amazon-cloudwatch--métricas-alertas-y-paneles",
+      "Amazon CloudWatch",
+    ],
+    [
+      "Azure",
+      "https://azure.microsoft.com/en-us/products/monitor/",
+      "Azure Monitor",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#cloud-monitoring--métricas-alertas-y-paneles",
+      "Cloud Monitoring",
+    ],
+  ]}
+/>
+
 ### Azure Monitor Logs y Log Analytics — Análisis de registros
 
 Azure Monitor Logs almacena registros en áreas de trabajo de Log Analytics.
 Puedes consultarlos con Kusto Query Language (KQL) para seguir una solicitud
 entre varios componentes o comparar errores antes y después de un despliegue.
+
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "/es/posts/2026/12/glosario-aliyun#sls-simple-log-service--recolección-y-análisis-de-registros",
+      "Simple Log Service (SLS)",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#amazon-cloudwatch-logs--recolección-y-análisis-de-registros",
+      "Amazon CloudWatch Logs",
+    ],
+    [
+      "Azure",
+      "https://learn.microsoft.com/en-us/azure/azure-monitor/logs/log-analytics-overview",
+      "Azure Monitor Logs y Log Analytics",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#cloud-logging--recolección-y-análisis-de-registros",
+      "Cloud Logging",
+    ],
+  ]}
+/>
 
 ### Application Insights — Monitoreo de aplicaciones y trazas
 
@@ -363,6 +1457,31 @@ OpenTelemetry con solicitudes, dependencias, excepciones y trazas distribuidas.
 Puedes ver un mapa de la aplicación y seguir una solicitud lenta hasta la
 llamada que la retrasa.
 
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "/es/posts/2026/12/glosario-aliyun#arms-application-real-time-monitoring-service--monitoreo-de-aplicaciones-y-trazas",
+      "Application Real-Time Monitoring Service (ARMS)",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#aws-x-ray--trazas-distribuidas",
+      "AWS X-Ray",
+    ],
+    [
+      "Azure",
+      "https://learn.microsoft.com/en-us/azure/azure-monitor/app/app-insights-overview",
+      "Application Insights",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#cloud-trace--trazas-distribuidas",
+      "Cloud Trace",
+    ],
+  ]}
+/>
+
 ### Microsoft Defender for Cloud — Detección de amenazas y postura de seguridad
 
 Evalúa la configuración de tus recursos frente a recomendaciones de seguridad y
@@ -370,12 +1489,62 @@ detecta amenazas en cargas como servidores, contenedores y bases de datos.
 Puedes revisar una puntuación de seguridad y atender las alertas que el servicio
 genera.
 
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "/es/posts/2026/12/glosario-aliyun#security-center--detección-de-amenazas-y-postura-de-seguridad",
+      "Security Center",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#amazon-guardduty--detección-de-amenazas",
+      "Amazon GuardDuty",
+    ],
+    [
+      "Azure",
+      "https://www.microsoft.com/en-us/security/business/cloud-security/microsoft-defender-cloud/",
+      "Microsoft Defender for Cloud",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#security-command-center--detección-de-amenazas-y-postura-de-seguridad",
+      "Security Command Center",
+    ],
+  ]}
+/>
+
 ### Registro de actividad de Azure Monitor — Auditoría de operaciones
 
 Registra las operaciones de administración realizadas sobre los recursos de una
 suscripción, como crear una máquina virtual o cambiar una asignación de roles.
 Puedes enviarlo a Log Analytics para conservarlo más tiempo y consultarlo junto
 con otros registros.
+
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "/es/posts/2026/12/glosario-aliyun#actiontrail--auditoría-de-operaciones",
+      "ActionTrail",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#aws-cloudtrail--auditoría-de-operaciones",
+      "AWS CloudTrail",
+    ],
+    [
+      "Azure",
+      "https://learn.microsoft.com/en-us/azure/azure-monitor/fundamentals/activity-log",
+      "Registro de actividad de Azure Monitor",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#cloud-audit-logs--auditoría-de-operaciones",
+      "Cloud Audit Logs",
+    ],
+  ]}
+/>
 
 ## Administración y automatización
 
@@ -387,12 +1556,62 @@ declarativo que se compila en plantillas de Resource Manager (ARM). Puedes
 describir un entorno completo en un archivo y desplegarlo de forma repetible en
 un grupo de recursos.
 
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "/es/posts/2026/12/glosario-aliyun#ros-resource-orchestration-service--infraestructura-como-código",
+      "Resource Orchestration Service (ROS)",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#aws-cloudformation--infraestructura-como-código",
+      "AWS CloudFormation",
+    ],
+    [
+      "Azure",
+      "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/overview",
+      "Azure Resource Manager y Bicep",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#infrastructure-manager--infraestructura-como-código",
+      "Infrastructure Manager",
+    ],
+  ]}
+/>
+
 ### Grupos de administración de Azure — Organización de suscripciones
 
 Agrupan suscripciones en una jerarquía. Las asignaciones de roles y las
 directivas que aplicas a un grupo se heredan en todas las suscripciones que
 contiene. Así puedes aplicar las mismas reglas a todas las suscripciones de
 producción.
+
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "/es/posts/2026/12/glosario-aliyun#resource-directory--organización-de-cuentas",
+      "Resource Directory",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#aws-organizations--organización-de-cuentas",
+      "AWS Organizations",
+    ],
+    [
+      "Azure",
+      "https://learn.microsoft.com/en-us/azure/governance/management-groups/overview",
+      "Grupos de administración de Azure",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#resource-manager--jerarquía-de-organización-carpetas-y-proyectos",
+      "Resource Manager",
+    ],
+  ]}
+/>
 
 ### Azure Policy — Directivas y cumplimiento
 
@@ -401,6 +1620,31 @@ permitidas. Una directiva puede auditar, impedir la creación de un recurso que
 no cumple o corregir los existentes. Los resultados se muestran en un panel de
 cumplimiento.
 
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "/es/posts/2026/12/glosario-aliyun#cloud-config--registro-de-configuración-y-cumplimiento",
+      "Cloud Config",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#aws-config--registro-de-configuración-y-cumplimiento",
+      "AWS Config",
+    ],
+    [
+      "Azure",
+      "https://azure.microsoft.com/en-us/products/azure-policy/",
+      "Azure Policy",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#organization-policy-service--restricciones-para-toda-la-organización",
+      "Organization Policy Service",
+    ],
+  ]}
+/>
+
 ### Azure Update Manager — Actualización de servidores
 
 Evalúa y aplica actualizaciones en máquinas Windows y Linux, tanto en Azure como
@@ -408,12 +1652,62 @@ en servidores locales o de otras nubes conectados mediante Azure Arc. Puedes
 programar ventanas de mantenimiento y revisar el cumplimiento desde un solo
 panel.
 
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "/es/posts/2026/12/glosario-aliyun#oos-cloudops-orchestration-service--automatización-de-operaciones",
+      "CloudOps Orchestration Service (OOS)",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#aws-systems-manager--operación-de-servidores",
+      "AWS Systems Manager",
+    ],
+    [
+      "Azure",
+      "https://learn.microsoft.com/en-us/azure/update-manager/overview",
+      "Azure Update Manager",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#vm-manager--operación-de-máquinas-virtuales",
+      "VM Manager",
+    ],
+  ]}
+/>
+
 ### Azure Pipelines — Integración y entrega continuas
 
 Es el servicio de Azure DevOps para compilar, probar y desplegar código. Las
 canalizaciones se definen en YAML junto al código y pueden desplegar en Azure,
 en otras nubes o en servidores locales. Muchos equipos usan también GitHub
 Actions para la misma función.
+
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "/es/posts/2026/12/glosario-aliyun#alibaba-cloud-devops-flow--integración-y-entrega-continuas",
+      "Alibaba Cloud DevOps Flow",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#aws-codepipeline-y-aws-codebuild--integración-y-entrega-continuas",
+      "AWS CodePipeline y AWS CodeBuild",
+    ],
+    [
+      "Azure",
+      "https://azure.microsoft.com/en-us/products/devops/pipelines/",
+      "Azure Pipelines",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#cloud-build--integración-y-entrega-continuas",
+      "Cloud Build",
+    ],
+  ]}
+/>
 
 ## Analítica e inteligencia artificial
 
@@ -424,6 +1718,31 @@ para ejecutar análisis sobre grandes volúmenes de datos. Dentro de Synapse
 existen otras modalidades, como SQL sin servidor para consultar archivos en un
 lago de datos.
 
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "/es/posts/2026/12/glosario-aliyun#maxcompute--almacén-de-datos-para-analítica",
+      "MaxCompute",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#amazon-redshift--almacén-de-datos-para-analítica",
+      "Amazon Redshift",
+    ],
+    [
+      "Azure",
+      "https://azure.microsoft.com/en-us/products/synapse-analytics/",
+      "Azure Synapse Analytics (grupo de SQL dedicado)",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#bigquery--almacén-de-datos-para-analítica",
+      "BigQuery",
+    ],
+  ]}
+/>
+
 ### Azure Databricks — Procesamiento distribuido con Apache Spark
 
 Proporciona entornos para ejecutar trabajos de Spark, preparar datos y operar
@@ -431,11 +1750,61 @@ flujos de procesamiento. Un equipo puede desarrollar transformaciones en
 cuadernos y después ejecutarlas como trabajos programados con acceso a su lago
 de datos.
 
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "/es/posts/2026/12/glosario-aliyun#emr-e-mapreduce--procesamiento-distribuido-de-datos",
+      "E-MapReduce (EMR)",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#amazon-emr--procesamiento-distribuido-de-datos",
+      "Amazon EMR",
+    ],
+    [
+      "Azure",
+      "https://azure.microsoft.com/en-us/products/databricks/",
+      "Azure Databricks",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#managed-service-for-apache-spark-antes-dataproc--procesamiento-distribuido",
+      "Managed Service for Apache Spark",
+    ],
+  ]}
+/>
+
 ### Azure Stream Analytics — Procesamiento de flujos
 
 Procesa eventos en tiempo real con un lenguaje parecido a SQL. Puedes leer un
 flujo de Event Hubs o de IoT Hub, calcular promedios por ventanas de tiempo y
 enviar los resultados a una base de datos o a un panel.
+
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "/es/posts/2026/12/glosario-aliyun#realtime-compute-for-apache-flink--procesamiento-de-flujos",
+      "Realtime Compute for Apache Flink",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#amazon-managed-service-for-apache-flink--procesamiento-de-flujos",
+      "Amazon Managed Service for Apache Flink",
+    ],
+    [
+      "Azure",
+      "https://azure.microsoft.com/en-us/products/stream-analytics/",
+      "Azure Stream Analytics",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#dataflow--procesamiento-de-flujos-y-lotes",
+      "Dataflow",
+    ],
+  ]}
+/>
 
 ### Azure Data Factory — Integración y transformación de datos
 
@@ -444,11 +1813,61 @@ que coordinan su transformación. Puedes programar una carga nocturna desde una
 base transaccional hacia el lago de datos y controlar las dependencias entre
 actividades.
 
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "/es/posts/2026/12/glosario-aliyun#dataworks--integración-y-desarrollo-de-datos",
+      "DataWorks",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#aws-glue--integración-y-transformación-de-datos",
+      "AWS Glue",
+    ],
+    [
+      "Azure",
+      "https://azure.microsoft.com/en-us/products/data-factory/",
+      "Azure Data Factory",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#cloud-data-fusion--integración-y-transformación-de-datos",
+      "Cloud Data Fusion",
+    ],
+  ]}
+/>
+
 ### Microsoft Power BI — Inteligencia de negocios
 
 Conecta fuentes de datos, construye modelos y publica informes y paneles
 interactivos. Los usuarios de negocio pueden filtrar indicadores y compartir los
 informes dentro de la organización.
+
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "/es/posts/2026/12/glosario-aliyun#quick-bi--inteligencia-de-negocios",
+      "Quick BI",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#aws-quick-sight-antes-amazon-quicksight--inteligencia-de-negocios",
+      "AWS Quick Sight",
+    ],
+    [
+      "Azure",
+      "https://www.microsoft.com/en-us/microsoft-fabric/features/power-bi",
+      "Microsoft Power BI",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#looker--inteligencia-de-negocios",
+      "Looker",
+    ],
+  ]}
+/>
 
 ### Azure Machine Learning — Desarrollo y despliegue de modelos
 
@@ -456,11 +1875,61 @@ Organiza experimentos, recursos de entrenamiento y versiones de modelos en un
 área de trabajo. Puedes ejecutar entrenamientos repetibles y desplegar el modelo
 en un punto de conexión en línea o en un proceso de inferencia por lotes.
 
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "/es/posts/2026/12/glosario-aliyun#pai-platform-for-ai--desarrollo-y-despliegue-de-modelos",
+      "Platform for AI (PAI)",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#amazon-sagemaker-ai--desarrollo-y-despliegue-de-modelos",
+      "Amazon SageMaker AI",
+    ],
+    [
+      "Azure",
+      "https://azure.microsoft.com/en-us/products/machine-learning/",
+      "Azure Machine Learning",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#managed-training-en-gemini-platform--entrenamiento-administrado",
+      "Managed training en Gemini platform",
+    ],
+  ]}
+/>
+
 ### Microsoft Foundry — Acceso a modelos de IA generativa
 
 Integra un catálogo de modelos con herramientas para probarlos, evaluarlos y
 desplegarlos. Desde Foundry Models puedes acceder a distintos proveedores y a
 Azure OpenAI, con modalidades de despliegue que dependen del modelo.
+
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "/es/posts/2026/12/glosario-aliyun#alibaba-cloud-model-studio--acceso-a-modelos-de-ia-generativa",
+      "Alibaba Cloud Model Studio",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#amazon-bedrock--acceso-a-modelos-de-ia-generativa",
+      "Amazon Bedrock",
+    ],
+    [
+      "Azure",
+      "https://learn.microsoft.com/en-us/azure/foundry/what-is-foundry?view=foundry",
+      "Microsoft Foundry",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#gemini-platform-antes-vertex-ai-platform--acceso-a-modelos-de-ia-generativa",
+      "Gemini platform",
+    ],
+  ]}
+/>
 
 ## Migración
 
@@ -471,12 +1940,62 @@ soporte varía según el motor de origen y el de destino, por ejemplo, de SQL
 Server a Azure SQL Managed Instance. Revisa los escenarios admitidos antes de
 elegir la herramienta.
 
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "/es/posts/2026/12/glosario-aliyun#dts-data-transmission-service--migración-y-sincronización-de-bases-de-datos",
+      "Data Transmission Service (DTS)",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#aws-dms-database-migration-service--migración-de-bases-de-datos",
+      "AWS DMS",
+    ],
+    [
+      "Azure",
+      "https://azure.microsoft.com/en-us/products/database-migration/",
+      "Azure Database Migration Service",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#database-migration-service--migración-de-bases-de-datos",
+      "Database Migration Service",
+    ],
+  ]}
+/>
+
 ### Azure Catalyst (antes Azure Migrate) — Descubrimiento y migración de cargas
 
 Descubre los servidores, las bases de datos y las aplicaciones web de un centro
 de datos, evalúa si están listos para Azure y estima su costo. Desde el mismo
 portal puedes replicar y migrar máquinas VMware, Hyper-V, físicas o de otras
 nubes.
+
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "/es/posts/2026/12/glosario-aliyun#smc-server-migration-center--migración-de-servidores",
+      "Server Migration Center (SMC)",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#aws-transform-mgn-antes-aws-application-migration-service--migración-de-servidores",
+      "AWS Transform MGN",
+    ],
+    [
+      "Azure",
+      "https://learn.microsoft.com/en-us/azure/migrate/migrate-services-overview?view=migrate",
+      "Azure Catalyst (antes Azure Migrate)",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#migrate-to-virtual-machines--migración-de-servidores",
+      "Migrate to Virtual Machines",
+    ],
+  ]}
+/>
 
 ## Dispositivos y escritorios virtuales
 
@@ -487,12 +2006,52 @@ MQTT y AMQP. Cada dispositivo tiene su propia identidad. Puedes enviarle
 comandos y dirigir su telemetría a servicios como Event Hubs, Stream Analytics o
 Blob Storage.
 
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "/es/posts/2026/12/glosario-aliyun#iot-platform--conexión-de-dispositivos",
+      "IoT Platform",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#aws-iot-core--conexión-de-dispositivos",
+      "AWS IoT Core",
+    ],
+    [
+      "Azure",
+      "https://azure.microsoft.com/en-us/products/iot-hub/",
+      "Azure IoT Hub",
+    ],
+  ]}
+/>
+
 ### Azure Virtual Desktop — Escritorios virtuales
 
 Entrega escritorios y aplicaciones Windows que se ejecutan en Azure. Admite
 sesiones múltiples de Windows, de modo que varios usuarios pueden compartir una
 misma máquina virtual. Los usuarios se conectan desde clientes para varios
 sistemas o desde el navegador.
+
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "/es/posts/2026/12/glosario-aliyun#eds-elastic-desktop-service--escritorios-virtuales",
+      "Elastic Desktop Service (EDS)",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#amazon-workspaces--escritorios-virtuales",
+      "Amazon WorkSpaces",
+    ],
+    [
+      "Azure",
+      "https://azure.microsoft.com/en-us/products/virtual-desktop/",
+      "Azure Virtual Desktop",
+    ],
+  ]}
+/>
 
 ## Cómputo especializado
 
@@ -502,6 +2061,21 @@ Permite enviar programas desde un área de trabajo de Azure a simuladores y
 dispositivos cuánticos de distintos proveedores. Puedes elegir el destino en
 función de la tecnología, los recursos disponibles y las características del
 experimento.
+
+<CloudServiceLinks
+  links={[
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#amazon-braket--acceso-a-hardware-cuántico",
+      "Amazon Braket",
+    ],
+    [
+      "Azure",
+      "https://learn.microsoft.com/en-us/azure/quantum/overview-azure-quantum",
+      "Azure Quantum",
+    ],
+  ]}
+/>
 
 ## Fuentes verificadas
 

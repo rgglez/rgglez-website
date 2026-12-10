@@ -21,6 +21,8 @@ license: "CC BY-NC-ND 4.0"
 licenseUrl: "https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode.es"
 ---
 
+import CloudServiceLinks from "@/components/CloudServiceLinks.astro";
+
 ## Introducción
 
 Alibaba Cloud, conocida en China como Aliyun, nombra sus servicios con siglas
@@ -60,12 +62,62 @@ ejecución o software que necesita acceso al sistema operativo. Eliges la imagen
 la capacidad de cómputo y los discos. La administración del sistema invitado,
 incluidas sus actualizaciones, queda a tu cargo.
 
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "https://www.alibabacloud.com/en/product/ecs",
+      "ECS (Elastic Compute Service)",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#amazon-ec2-elastic-compute-cloud--máquinas-virtuales",
+      "Amazon EC2",
+    ],
+    [
+      "Azure",
+      "/es/posts/2026/12/glosario-azure#azure-virtual-machines--máquinas-virtuales",
+      "Azure Virtual Machines",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#compute-engine--máquinas-virtuales",
+      "Compute Engine",
+    ],
+  ]}
+/>
+
 ### Auto Scaling (ESS) — Escalamiento automático de máquinas virtuales
 
 Ajusta el número de instancias ECS de un grupo de escalamiento según reglas
 programadas o métricas de Cloud Monitor. Puedes agregar servidores antes de una
 campaña de ventas y retirarlos al terminar. El grupo también reemplaza las
 instancias que dejan de estar en buen estado.
+
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "https://www.alibabacloud.com/en/product/auto-scaling",
+      "Auto Scaling (ESS)",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#amazon-ec2-auto-scaling--escalamiento-automático-de-máquinas-virtuales",
+      "Amazon EC2 Auto Scaling",
+    ],
+    [
+      "Azure",
+      "/es/posts/2026/12/glosario-azure#azure-virtual-machine-scale-sets--escalamiento-automático-de-máquinas-virtuales",
+      "Azure Virtual Machine Scale Sets",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#autoscaler-de-compute-engine--escalamiento-automático-de-máquinas-virtuales",
+      "Autoscaler de Compute Engine",
+    ],
+  ]}
+/>
 
 ### ACK (Container Service for Kubernetes) — Kubernetes administrado
 
@@ -74,6 +126,31 @@ modalidades que ofrece el servicio. Úsalo cuando ya tienes despliegues,
 servicios y otras definiciones de Kubernetes y quieres integrarlos con redes,
 discos y balanceadores de Alibaba Cloud.
 
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "https://www.alibabacloud.com/en/product/kubernetes",
+      "ACK (Container Service for Kubernetes)",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#amazon-eks-elastic-kubernetes-service--kubernetes-administrado",
+      "Amazon EKS",
+    ],
+    [
+      "Azure",
+      "/es/posts/2026/12/glosario-azure#aks-azure-kubernetes-service--kubernetes-administrado",
+      "Azure Kubernetes Service (AKS)",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#gke-google-kubernetes-engine--kubernetes-administrado",
+      "Google Kubernetes Engine (GKE)",
+    ],
+  ]}
+/>
+
 ### ECI (Elastic Container Instance) — Contenedores sin administrar servidores
 
 Ejecuta contenedores sin que administres servidores ni un clúster. Puedes lanzar
@@ -81,12 +158,62 @@ una instancia para una tarea puntual o integrarla con ACK como nodo virtual para
 absorber picos de carga. Se cobra por los recursos que usa el contenedor
 mientras se ejecuta.
 
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "https://www.alibabacloud.com/en/product/elastic-container-instance",
+      "ECI (Elastic Container Instance)",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#aws-fargate--contenedores-sin-administrar-servidores",
+      "AWS Fargate",
+    ],
+    [
+      "Azure",
+      "/es/posts/2026/12/glosario-azure#azure-container-instances--contenedores-sin-administrar-servidores",
+      "Azure Container Instances",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#gke-google-kubernetes-engine--kubernetes-administrado",
+      "GKE Autopilot",
+    ],
+  ]}
+/>
+
 ### FC (Function Compute) — Funciones sin servidor
 
 Ejecuta una función cuando llega una solicitud HTTP o se produce un evento
 compatible. Por ejemplo, puedes generar una miniatura después de que alguien
 suba una imagen a OSS. Alibaba Cloud se encarga del aprovisionamiento y escala
 la capacidad de ejecución según la configuración de la función.
+
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "https://www.alibabacloud.com/en/product/function-compute",
+      "FC (Function Compute)",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#aws-lambda--funciones-sin-servidor",
+      "AWS Lambda",
+    ],
+    [
+      "Azure",
+      "/es/posts/2026/12/glosario-azure#azure-functions--funciones-sin-servidor",
+      "Azure Functions",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#cloud-run-functions-antes-cloud-functions--funciones-sin-servidor",
+      "Cloud Run functions",
+    ],
+  ]}
+/>
 
 ### SAE (Serverless App Engine) — Alojamiento de aplicaciones administrado
 
@@ -99,12 +226,71 @@ Además de imágenes, SAE acepta paquetes de código, como archivos JAR o WAR. P
 eso también cumple el papel de plataformas como AWS Elastic Beanstalk o Azure
 App Service.
 
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "https://www.alibabacloud.com/help/en/sae/product-overview/what-is-serverless-app-engine",
+      "SAE (Serverless App Engine)",
+    ],
+    [
+      "AWS · Amazon ECS Express Mode",
+      "/es/posts/2026/12/glosario-aws#amazon-ecs-express-mode--alojamiento-de-contenedores-web",
+    ],
+    [
+      "AWS · AWS Elastic Beanstalk",
+      "/es/posts/2026/12/glosario-aws#aws-elastic-beanstalk--plataforma-administrada-para-aplicaciones-web",
+    ],
+    [
+      "Azure · Azure Container Apps",
+      "/es/posts/2026/12/glosario-azure#azure-container-apps--alojamiento-de-aplicaciones-en-contenedores",
+    ],
+    [
+      "Azure · Azure App Service",
+      "/es/posts/2026/12/glosario-azure#azure-app-service--plataforma-administrada-para-aplicaciones-web",
+    ],
+    [
+      "Google Cloud · Cloud Run",
+      "/es/posts/2026/12/glosario-gcp#cloud-run--alojamiento-de-aplicaciones-en-contenedores",
+    ],
+    [
+      "Google Cloud · App Engine",
+      "/es/posts/2026/12/glosario-gcp#app-engine--plataforma-administrada-para-aplicaciones-web",
+    ],
+  ]}
+/>
+
 ### ACR (Container Registry) — Registro de imágenes de contenedor
 
 Almacena y distribuye imágenes a partir de repositorios con permisos de acceso.
 Un proceso de integración continua puede publicar una versión y después
 desplegar esa misma imagen en un clúster ACK o en otra plataforma de ejecución
 compatible.
+
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "https://www.alibabacloud.com/en/product/container-registry",
+      "ACR (Container Registry)",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#amazon-ecr-elastic-container-registry--registro-de-imágenes-de-contenedor",
+      "Amazon ECR",
+    ],
+    [
+      "Azure",
+      "/es/posts/2026/12/glosario-azure#acr-azure-container-registry--registro-de-imágenes-de-contenedor",
+      "Azure Container Registry (ACR)",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#artifact-registry--registro-de-imágenes-y-paquetes",
+      "Artifact Registry",
+    ],
+  ]}
+/>
 
 ## Redes y entrega de contenido
 
@@ -114,12 +300,62 @@ Delimita una red en la que defines rangos de direcciones, tablas de rutas y
 segmentos llamados _vSwitches_. Puedes separar los servidores que reciben
 tráfico de los componentes internos y controlar las rutas entre esos segmentos.
 
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "https://www.alibabacloud.com/en/product/vpc",
+      "VPC (Virtual Private Cloud)",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#amazon-vpc-virtual-private-cloud--red-virtual-privada",
+      "Amazon VPC",
+    ],
+    [
+      "Azure",
+      "/es/posts/2026/12/glosario-azure#azure-virtual-network-vnet--red-virtual-privada",
+      "Azure Virtual Network (VNet)",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#virtual-private-cloud-vpc--red-virtual-privada",
+      "Virtual Private Cloud (VPC)",
+    ],
+  ]}
+/>
+
 ### ALB (Application Load Balancer) — Balanceo de tráfico HTTP y HTTPS
 
 Es la opción de Server Load Balancer para distribuir solicitudes web entre
 varios destinos. Puedes dirigir solicitudes a distintos servicios según el
 dominio o la ruta y usar comprobaciones de estado para evitar enviar tráfico a
 destinos que no responden correctamente.
+
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "https://www.alibabacloud.com/help/en/slb/application-load-balancer/what-is-alb",
+      "ALB (Application Load Balancer)",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#application-load-balancer-de-elastic-load-balancing--balanceo-http-y-https",
+      "Application Load Balancer de Elastic Load Balancing",
+    ],
+    [
+      "Azure",
+      "/es/posts/2026/12/glosario-azure#azure-application-gateway--balanceo-http-y-https",
+      "Azure Application Gateway",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#application-load-balancer-de-cloud-load-balancing--balanceo-http-y-https",
+      "Application Load Balancer de Cloud Load Balancing",
+    ],
+  ]}
+/>
 
 ### NLB (Network Load Balancer) — Balanceo TCP y UDP
 
@@ -128,6 +364,31 @@ conexiones TCP y UDP entre servidores y está pensado para volúmenes altos de
 conexiones. Puedes usarlo para servicios que no hablan HTTP, como bases de
 datos, juegos o dispositivos IoT.
 
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "https://www.alibabacloud.com/help/en/slb/network-load-balancer/product-overview/what-is-nlb",
+      "NLB (Network Load Balancer)",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#network-load-balancer-de-elastic-load-balancing--balanceo-tcp-y-udp",
+      "Network Load Balancer de Elastic Load Balancing",
+    ],
+    [
+      "Azure",
+      "/es/posts/2026/12/glosario-azure#azure-load-balancer--balanceo-tcp-y-udp",
+      "Azure Load Balancer",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#network-load-balancer-de-cloud-load-balancing--balanceo-tcp-y-udp",
+      "Network Load Balancer de Cloud Load Balancing",
+    ],
+  ]}
+/>
+
 ### Alibaba Cloud CDN — Distribución de contenido
 
 Coloca copias de recursos como imágenes, hojas de estilo o archivos descargables
@@ -135,11 +396,61 @@ en nodos de borde. Al atender desde la caché las solicitudes que correspondan,
 reduce la latencia para públicos distantes y el trabajo que llega al servidor de
 origen.
 
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "https://www.alibabacloud.com/product/content-delivery-network",
+      "Alibaba Cloud CDN",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#amazon-cloudfront--distribución-de-contenido",
+      "Amazon CloudFront",
+    ],
+    [
+      "Azure",
+      "/es/posts/2026/12/glosario-azure#azure-front-door--distribución-de-contenido-y-entrada-web-global",
+      "Azure Front Door",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#cloud-cdn--distribución-de-contenido",
+      "Cloud CDN",
+    ],
+  ]}
+/>
+
 ### Alibaba Cloud DNS — Resolución de nombres de dominio
 
 Publica registros que relacionan un dominio con direcciones, alias o servidores
 de correo. El servicio también abarca resolución privada, que permite usar
 nombres internos para acceder a recursos dentro de redes autorizadas.
+
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "https://www.alibabacloud.com/en/product/dns",
+      "Alibaba Cloud DNS",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#amazon-route-53--resolución-de-nombres-de-dominio",
+      "Amazon Route 53",
+    ],
+    [
+      "Azure",
+      "/es/posts/2026/12/glosario-azure#azure-dns--resolución-de-nombres-de-dominio",
+      "Azure DNS",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#cloud-dns--resolución-de-nombres-de-dominio",
+      "Cloud DNS",
+    ],
+  ]}
+/>
 
 ### NAT Gateway — Traducción de direcciones de red
 
@@ -148,11 +459,57 @@ inicien conexiones salientes compartiendo una o más direcciones públicas
 mediante SNAT. Es útil, por ejemplo, para descargar actualizaciones desde
 subredes privadas sin asignar una IP pública a cada máquina.
 
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "https://www.alibabacloud.com/help/en/nat-gateway/product-overview/what-is-nat-gateway",
+      "NAT Gateway",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#nat-gateway-de-amazon-vpc--traducción-de-direcciones-de-red",
+      "NAT Gateway de Amazon VPC",
+    ],
+    [
+      "Azure",
+      "/es/posts/2026/12/glosario-azure#azure-nat-gateway--traducción-de-direcciones-de-red",
+      "Azure NAT Gateway",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#cloud-nat--traducción-de-direcciones-de-red",
+      "Cloud NAT",
+    ],
+  ]}
+/>
+
 ### Cloud Firewall — Firewall de red administrado
 
 Controla desde una consola central el tráfico entre Internet y tus recursos,
 entre VPC y hacia el exterior. Puedes definir políticas de acceso, detectar
 intrusiones y ver qué puertos y direcciones están expuestos públicamente.
+
+<CloudServiceLinks
+  links={[
+    ["Aliyun", "https://www.alibabacloud.com/product/cfw", "Cloud Firewall"],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#aws-network-firewall--firewall-de-red-administrado",
+      "AWS Network Firewall",
+    ],
+    [
+      "Azure",
+      "/es/posts/2026/12/glosario-azure#azure-firewall--firewall-de-red-administrado",
+      "Azure Firewall",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#cloud-ngfw-cloud-next-generation-firewall--firewall-de-red-administrado",
+      "Cloud NGFW",
+    ],
+  ]}
+/>
 
 ### Express Connect — Enlace privado con redes externas
 
@@ -161,11 +518,61 @@ circuitos privados y el enrutamiento correspondiente. Es una opción para
 integraciones híbridas con intercambio frecuente de datos o requisitos de
 conectividad más predecible.
 
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "https://www.alibabacloud.com/en/product/express-connect",
+      "Express Connect",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#aws-direct-connect--enlace-privado-con-redes-externas",
+      "AWS Direct Connect",
+    ],
+    [
+      "Azure",
+      "/es/posts/2026/12/glosario-azure#azure-expressroute--enlace-privado-con-redes-externas",
+      "Azure ExpressRoute",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#cloud-interconnect--enlace-privado-con-redes-externas",
+      "Cloud Interconnect",
+    ],
+  ]}
+/>
+
 ### VPN Gateway — Conexiones cifradas entre redes
 
 Establece túneles IPsec para enlazar una VPC con otra red a través de una
 infraestructura IP. Puedes usarlo para comunicar una oficina con recursos
 privados o como ruta de respaldo de una conexión dedicada.
+
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "https://www.alibabacloud.com/en/product/vpn-gateway",
+      "VPN Gateway",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#aws-site-to-site-vpn--conexiones-cifradas-entre-redes",
+      "AWS Site-to-Site VPN",
+    ],
+    [
+      "Azure",
+      "/es/posts/2026/12/glosario-azure#azure-vpn-gateway--conexiones-cifradas-entre-redes",
+      "Azure VPN Gateway",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#cloud-vpn--conexiones-cifradas-entre-redes",
+      "Cloud VPN",
+    ],
+  ]}
+/>
 
 ### PrivateLink — Acceso privado a servicios
 
@@ -173,12 +580,62 @@ Conecta una VPC con servicios de Alibaba Cloud o con servicios publicados por
 otras cuentas mediante puntos de conexión privados. El consumidor llega al
 servicio con direcciones internas y sin abrir la red completa del proveedor.
 
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "https://www.alibabacloud.com/help/en/privatelink/what-is-a-private-network-connection",
+      "PrivateLink",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#aws-privatelink--acceso-privado-a-servicios",
+      "AWS PrivateLink",
+    ],
+    [
+      "Azure",
+      "/es/posts/2026/12/glosario-azure#azure-private-link--acceso-privado-a-servicios",
+      "Azure Private Link",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#private-service-connect--acceso-privado-a-servicios",
+      "Private Service Connect",
+    ],
+  ]}
+/>
+
 ### CEN (Cloud Enterprise Network) — Interconexión de redes
 
 Conecta VPC de distintas regiones y redes locales mediante routers de tránsito
 (_transit routers_). En lugar de configurar un enlace por cada par de redes,
 conectas cada una a CEN. Las tablas de rutas controlan qué tráfico puede
 circular entre ellas.
+
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "https://www.alibabacloud.com/en/product/cen",
+      "CEN (Cloud Enterprise Network)",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#aws-transit-gateway--interconexión-de-redes",
+      "AWS Transit Gateway",
+    ],
+    [
+      "Azure",
+      "/es/posts/2026/12/glosario-azure#azure-virtual-wan--interconexión-de-redes",
+      "Azure Virtual WAN",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#network-connectivity-center--interconexión-de-redes",
+      "Network Connectivity Center",
+    ],
+  ]}
+/>
 
 ## Almacenamiento
 
@@ -189,12 +646,62 @@ _buckets_. Se accede a ellos mediante una API, lo que encaja con respaldos,
 multimedia y datos para análisis. Las clases de almacenamiento y las reglas de
 ciclo de vida permiten adaptar el costo a la frecuencia de acceso.
 
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "https://www.alibabacloud.com/product/object-storage-service",
+      "OSS (Object Storage Service)",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#amazon-s3-simple-storage-service--almacenamiento-de-objetos",
+      "Amazon S3",
+    ],
+    [
+      "Azure",
+      "/es/posts/2026/12/glosario-azure#azure-blob-storage--almacenamiento-de-objetos",
+      "Azure Blob Storage",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#cloud-storage--almacenamiento-de-objetos",
+      "Cloud Storage",
+    ],
+  ]}
+/>
+
 ### EBS (Elastic Block Storage) — Almacenamiento en bloques
 
 Proporciona discos en la nube para instancias ECS. El sistema operativo los
 utiliza como volúmenes de arranque o de datos. Puedes elegir un tipo de disco
 según el rendimiento de entrada y salida que requiera la carga y crear
 instantáneas para conservar puntos de recuperación.
+
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "https://www.alibabacloud.com/help/en/ecs/block-storage-devices",
+      "EBS (Elastic Block Storage)",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#amazon-ebs-elastic-block-store--almacenamiento-en-bloques",
+      "Amazon EBS",
+    ],
+    [
+      "Azure",
+      "/es/posts/2026/12/glosario-azure#azure-managed-disks--almacenamiento-en-bloques",
+      "Azure Managed Disks",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#hyperdisk-y-persistent-disk--almacenamiento-en-bloques",
+      "Hyperdisk y Persistent Disk",
+    ],
+  ]}
+/>
 
 ### File Storage NAS — Sistemas de archivos compartidos
 
@@ -203,11 +710,61 @@ protocolos como NFS o SMB, según la modalidad. Es útil para aplicaciones que
 esperan acceder a los datos mediante rutas de archivos y compartir un directorio
 entre varios servidores.
 
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "https://www.alibabacloud.com/en/product/nas",
+      "File Storage NAS",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#amazon-efs-elastic-file-system--sistemas-de-archivos-compartidos",
+      "Amazon EFS",
+    ],
+    [
+      "Azure",
+      "/es/posts/2026/12/glosario-azure#azure-files--sistemas-de-archivos-compartidos",
+      "Azure Files",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#filestore--sistemas-de-archivos-compartidos",
+      "Filestore",
+    ],
+  ]}
+/>
+
 ### Cloud Backup — Respaldos y recuperación ante desastres
 
 Respalda instancias ECS, bases de datos, datos de OSS y NAS, y servidores
 locales desde una sola consola. Los respaldos se guardan en bóvedas, y las
 políticas definen la frecuencia, la retención y la réplica a otra región.
+
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "https://www.alibabacloud.com/help/en/cloud-backup/product-overview/what-is-hbr",
+      "Cloud Backup",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#aws-backup--respaldos-centralizados",
+      "AWS Backup",
+    ],
+    [
+      "Azure",
+      "/es/posts/2026/12/glosario-azure#azure-backup--respaldos-centralizados",
+      "Azure Backup",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#backup-and-dr-service--respaldos-y-recuperación-ante-desastres",
+      "Backup and DR Service",
+    ],
+  ]}
+/>
 
 ## Bases de datos y caché
 
@@ -218,12 +775,58 @@ Cloud opera la infraestructura y ofrece funciones como respaldos y alta
 disponibilidad según la edición. Sigues diseñando el esquema, los índices y las
 consultas de la aplicación.
 
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "https://www.alibabacloud.com/help/en/rds/product-overview/what-is-apsaradb-rds-what-is-apsaradb-rds",
+      "ApsaraDB RDS (Relational Database Service)",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#amazon-rds-relational-database-service--bases-relacionales-administradas",
+      "Amazon RDS",
+    ],
+    [
+      "Azure",
+      "/es/posts/2026/12/glosario-azure#azure-database-for-postgresql--base-relacional-postgresql-administrada",
+      "Azure Database for PostgreSQL",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#cloud-sql--bases-relacionales-administradas",
+      "Cloud SQL",
+    ],
+  ]}
+/>
+
 ### PolarDB — Base relacional nativa de la nube
 
 Es una base relacional compatible con MySQL y PostgreSQL que separa el cómputo
 del almacenamiento. Las réplicas de lectura comparten el mismo almacenamiento,
 de modo que puedes agregarlas sin copiar los datos. También existen una edición
 compatible con Oracle y una edición distribuida.
+
+<CloudServiceLinks
+  links={[
+    ["Aliyun", "https://www.alibabacloud.com/en/product/polardb", "PolarDB"],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#amazon-aurora--base-relacional-nativa-de-la-nube",
+      "Amazon Aurora",
+    ],
+    [
+      "Azure",
+      "/es/posts/2026/12/glosario-azure#azure-horizondb-vista-previa--base-postgresql-nativa-de-la-nube",
+      "Azure HorizonDB (vista previa)",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#alloydb-for-postgresql--base-postgresql-nativa-de-la-nube",
+      "AlloyDB for PostgreSQL",
+    ],
+  ]}
+/>
 
 ### Tablestore — Base de datos NoSQL de columnas anchas
 
@@ -233,6 +836,31 @@ como recuperar los registros de un dispositivo por identificador y rango de
 tiempo. El orden de los campos de la clave afecta las consultas que puedes hacer
 de manera eficiente.
 
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "https://www.alibabacloud.com/help/en/tablestore/table-store-service/product-overview/what-is-tablestore",
+      "Tablestore",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#amazon-dynamodb--base-nosql-de-clave-valor-y-documentos",
+      "Amazon DynamoDB",
+    ],
+    [
+      "Azure",
+      "/es/posts/2026/12/glosario-azure#azure-cosmos-db-for-nosql--base-de-datos-nosql-de-documentos",
+      "Azure Cosmos DB for NoSQL",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#firestore--base-de-datos-nosql-de-documentos",
+      "Firestore",
+    ],
+  ]}
+/>
+
 ### ApsaraDB for MongoDB — Base de documentos compatible con MongoDB
 
 Ofrece instancias administradas de MongoDB con respaldos, monitoreo y alta
@@ -240,12 +868,62 @@ disponibilidad mediante conjuntos de réplicas. Puedes elegir una arquitectura
 fragmentada (_sharding_) cuando los datos o el tráfico superan la capacidad de
 un solo conjunto.
 
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "https://www.alibabacloud.com/en/product/apsaradb-for-mongodb",
+      "ApsaraDB for MongoDB",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#amazon-documentdb--base-de-documentos-compatible-con-mongodb",
+      "Amazon DocumentDB",
+    ],
+    [
+      "Azure",
+      "/es/posts/2026/12/glosario-azure#azure-documentdb--base-de-documentos-compatible-con-mongodb",
+      "Azure DocumentDB",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#firestore--base-de-datos-nosql-de-documentos",
+      "Firestore con compatibilidad con MongoDB",
+    ],
+  ]}
+/>
+
 ### Tair (Redis OSS-Compatible) — Caché y base de datos en memoria
 
 Ofrece instancias compatibles con Redis para mantener en memoria datos que se
 consultan con frecuencia, como sesiones o resultados de consultas. La edición y
 la topología influyen en la disponibilidad, la capacidad y las funciones de
 persistencia a las que puedes recurrir.
+
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "https://www.alibabacloud.com/product/tair",
+      "Tair (Redis OSS-Compatible)",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#amazon-elasticache--caché-administrada-en-memoria",
+      "Amazon ElastiCache",
+    ],
+    [
+      "Azure",
+      "/es/posts/2026/12/glosario-azure#azure-managed-redis--caché-y-base-de-datos-en-memoria",
+      "Azure Managed Redis",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#memorystore--caché-administrada-en-memoria",
+      "Memorystore",
+    ],
+  ]}
+/>
 
 ## Integración y mensajería
 
@@ -260,12 +938,68 @@ SMQ también ofrece un modelo de temas. Un mensaje publicado en un tema se
 entrega a varios suscriptores, como colas de SMQ o puntos de conexión HTTP, para
 que cada uno reaccione al mismo evento.
 
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "https://www.alibabacloud.com/help/en/mns/product-overview/what-is-mns",
+      "SMQ (Simple Message Queue, antes MNS)",
+    ],
+    [
+      "AWS · Amazon SQS",
+      "/es/posts/2026/12/glosario-aws#amazon-sqs-simple-queue-service--colas-de-mensajes",
+    ],
+    [
+      "AWS · Amazon SNS",
+      "/es/posts/2026/12/glosario-aws#amazon-sns-simple-notification-service--publicación-y-suscripción",
+    ],
+    [
+      "Azure",
+      "/es/posts/2026/12/glosario-azure#azure-service-bus--colas-y-temas-de-mensajes",
+      "Azure Service Bus",
+    ],
+    [
+      "Google Cloud · Cloud Tasks",
+      "/es/posts/2026/12/glosario-gcp#cloud-tasks--colas-para-ejecutar-tareas-asíncronas",
+    ],
+    [
+      "Google Cloud · Pub/Sub",
+      "/es/posts/2026/12/glosario-gcp#pubsub--publicación-y-suscripción",
+    ],
+  ]}
+/>
+
 ### EventBridge — Enrutamiento de eventos
 
 Recibe eventos de servicios y aplicaciones y usa reglas para filtrarlos y
 entregarlos a destinos compatibles. Así puedes dirigir a distintos consumidores
 los eventos que corresponden a cada uno, como cambios de estado que deben
 activar una función.
+
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "https://www.alibabacloud.com/en/product/eventbridge",
+      "EventBridge",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#amazon-eventbridge--enrutamiento-de-eventos",
+      "Amazon EventBridge",
+    ],
+    [
+      "Azure",
+      "/es/posts/2026/12/glosario-azure#azure-event-grid--enrutamiento-de-eventos",
+      "Azure Event Grid",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#eventarc--enrutamiento-de-eventos",
+      "Eventarc",
+    ],
+  ]}
+/>
 
 ### ApsaraMQ for Kafka — Flujos de eventos con Apache Kafka
 
@@ -274,11 +1008,61 @@ particionados y los consumidores avanzan a su propio ritmo. Es adecuado para
 telemetría o integraciones que necesitan conservar temporalmente el flujo y
 permitir que varios consumidores lo lean de forma independiente.
 
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "https://www.alibabacloud.com/help/en/apsaramq-for-kafka/cloud-message-queue-for-kafka/product-overview/what-is-apsaramq-for-kafka-1",
+      "ApsaraMQ for Kafka",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#amazon-msk-managed-streaming-for-apache-kafka--apache-kafka-administrado",
+      "Amazon MSK",
+    ],
+    [
+      "Azure",
+      "/es/posts/2026/12/glosario-azure#azure-event-hubs--ingesta-de-flujos-de-eventos",
+      "Azure Event Hubs (protocolo de Kafka)",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#managed-service-for-apache-kafka--apache-kafka-administrado",
+      "Managed Service for Apache Kafka",
+    ],
+  ]}
+/>
+
 ### Cloud-native API Gateway — Publicación y control de API
 
 Actúa como punto de entrada para las API de una aplicación. Puedes definir rutas
 hacia distintos servicios y aplicar políticas de autenticación, control de
 tráfico y observabilidad en la pasarela.
+
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "https://www.alibabacloud.com/help/en/api-gateway/cloud-native-api-gateway/product-overview/what-is-cloud-native-api-gateway",
+      "Cloud-native API Gateway",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#amazon-api-gateway--publicación-y-control-de-api",
+      "Amazon API Gateway",
+    ],
+    [
+      "Azure",
+      "/es/posts/2026/12/glosario-azure#azure-api-management--publicación-y-control-de-api",
+      "Azure API Management",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#apigee--administración-del-ciclo-de-vida-de-api",
+      "Apigee",
+    ],
+  ]}
+/>
 
 ### CloudFlow (antes Serverless Workflow) — Orquestación de flujos de trabajo
 
@@ -287,6 +1071,31 @@ máquinas virtuales y contenedores. Los flujos se describen con Flow Definition
 Language (FDL) y combinan pasos secuenciales, condicionales y paralelos. Si un
 paso falla, CloudFlow aplica la política de reintentos o ejecuta el manejador de
 errores que definiste.
+
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "https://www.alibabacloud.com/help/en/serverless-workflow/latest/what-is-cloudflow",
+      "CloudFlow (antes Serverless Workflow)",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#aws-step-functions--orquestación-de-flujos-de-trabajo",
+      "AWS Step Functions",
+    ],
+    [
+      "Azure",
+      "/es/posts/2026/12/glosario-azure#azure-logic-apps--orquestación-de-flujos-de-trabajo",
+      "Azure Logic Apps",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#workflows--orquestación-de-flujos-de-trabajo",
+      "Workflows",
+    ],
+  ]}
+/>
 
 ## Seguridad y observabilidad
 
@@ -297,11 +1106,61 @@ realizar cada identidad sobre los recursos de Alibaba Cloud. Por ejemplo, puedes
 asignar a una función un rol con permiso de lectura sobre un _bucket_ específico
 de OSS.
 
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "https://www.alibabacloud.com/en/product/ram",
+      "RAM (Resource Access Management)",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#aws-iam-identity-and-access-management--identidades-y-permisos",
+      "AWS IAM",
+    ],
+    [
+      "Azure",
+      "/es/posts/2026/12/glosario-azure#microsoft-entra-id-y-azure-rbac--identidades-y-permisos",
+      "Microsoft Entra ID y Azure RBAC",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#iam-identity-and-access-management--identidades-y-permisos",
+      "IAM",
+    ],
+  ]}
+/>
+
 ### Bastionhost — Acceso administrado a servidores
 
 Centraliza el acceso de operación a servidores y bases de datos mediante un
 bastión administrado. Controla qué usuario puede entrar a qué recurso y graba
 las sesiones para auditarlas después.
+
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "https://www.alibabacloud.com/en/product/bastionhost",
+      "Bastionhost",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#aws-systems-manager-session-manager--acceso-remoto-sin-bastión",
+      "AWS Systems Manager Session Manager",
+    ],
+    [
+      "Azure",
+      "/es/posts/2026/12/glosario-azure#azure-bastion--acceso-remoto-sin-exponer-las-máquinas",
+      "Azure Bastion",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#iap-identity-aware-proxy--acceso-según-la-identidad",
+      "Identity-Aware Proxy (IAP)",
+    ],
+  ]}
+/>
 
 ### KMS (Key Management Service) — Administración de claves criptográficas
 
@@ -309,11 +1168,61 @@ Administra el ciclo de vida y el uso de claves para operaciones como el cifrado
 de datos. Permite controlar por políticas qué identidades pueden usar una clave
 y habilitar integraciones con servicios de la nube según el caso.
 
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "https://www.alibabacloud.com/help/en/kms/key-management-service/product-overview/what-is-key-management-service-1",
+      "KMS (Key Management Service)",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#aws-kms-key-management-service--administración-de-claves-criptográficas",
+      "AWS KMS",
+    ],
+    [
+      "Azure",
+      "/es/posts/2026/12/glosario-azure#azure-key-vault--administración-de-claves-criptográficas",
+      "Azure Key Vault",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#cloud-kms-key-management-service--administración-de-claves-criptográficas",
+      "Cloud KMS",
+    ],
+  ]}
+/>
+
 ### Secrets Manager de KMS — Administración de secretos
 
 Guarda credenciales y otros valores confidenciales para que las aplicaciones
 autorizadas los recuperen cuando los necesiten. Puedes centralizar el acceso y,
 para los secretos compatibles, automatizar su rotación.
+
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "https://www.alibabacloud.com/help/en/kms/key-management-service/product-overview/secrets-manager-overview",
+      "Secrets Manager de KMS",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#aws-secrets-manager--administración-de-secretos",
+      "AWS Secrets Manager",
+    ],
+    [
+      "Azure",
+      "/es/posts/2026/12/glosario-azure#azure-key-vault-secrets--administración-de-secretos",
+      "Azure Key Vault Secrets",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#secret-manager--administración-de-secretos",
+      "Secret Manager",
+    ],
+  ]}
+/>
 
 ### Certificate Management Service — Certificados TLS
 
@@ -322,11 +1231,61 @@ autoridades reconocidas. Desde la consola puedes desplegar el certificado en
 servicios como ALB, NLB, WAF o Alibaba Cloud CDN. También ofrece una autoridad
 certificadora privada (PCA) para certificados de uso interno.
 
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "https://www.alibabacloud.com/help/en/ssl-certificate/product-overview/what-is-certificate-management-service",
+      "Certificate Management Service",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#aws-certificate-manager-acm--certificados-tls",
+      "AWS Certificate Manager (ACM)",
+    ],
+    [
+      "Azure",
+      "/es/posts/2026/12/glosario-azure#azure-key-vault-certificates--certificados-tls",
+      "Azure Key Vault Certificates",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#certificate-manager--certificados-tls",
+      "Certificate Manager",
+    ],
+  ]}
+/>
+
 ### WAF (Web Application Firewall) — Protección de aplicaciones web
 
 Inspecciona solicitudes HTTP y HTTPS para aplicar reglas contra patrones de
 ataque y tráfico no deseado. Se sitúa delante de aplicaciones publicadas y
 permite ajustar las reglas a las características del tráfico que estas reciben.
+
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "https://www.alibabacloud.com/en/product/web-application-firewall",
+      "WAF (Web Application Firewall)",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#aws-waf--protección-de-aplicaciones-web",
+      "AWS WAF",
+    ],
+    [
+      "Azure",
+      "/es/posts/2026/12/glosario-azure#azure-web-application-firewall-waf--protección-de-aplicaciones-web",
+      "Azure Web Application Firewall (WAF)",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#google-cloud-armor--protección-de-aplicaciones-web-y-contra-ddos",
+      "Google Cloud Armor",
+    ],
+  ]}
+/>
 
 ### Anti-DDoS — Protección contra ataques DDoS
 
@@ -336,11 +1295,61 @@ Anti-DDoS Origin y Anti-DDoS Proxy, amplían la capacidad de mitigación. Para
 ataques en la capa de aplicación, como las inundaciones HTTP, se requiere una
 edición de pago o el WAF.
 
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "https://www.alibabacloud.com/en/product/anti-ddos",
+      "Anti-DDoS",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#aws-shield--protección-contra-ataques-ddos",
+      "AWS Shield",
+    ],
+    [
+      "Azure",
+      "/es/posts/2026/12/glosario-azure#azure-ddos-protection--protección-contra-ataques-ddos",
+      "Azure DDoS Protection",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#google-cloud-armor--protección-de-aplicaciones-web-y-contra-ddos",
+      "Google Cloud Armor",
+    ],
+  ]}
+/>
+
 ### Cloud Monitor — Métricas, alertas y paneles
 
 Recopila indicadores de los recursos y los presenta en paneles. Puedes fijar
 umbrales de alerta para seguir, por ejemplo, el uso de CPU de un grupo de
 instancias o detectar un aumento en la latencia de un servicio.
+
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "https://www.alibabacloud.com/en/product/cloud-monitor",
+      "Cloud Monitor",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#amazon-cloudwatch--métricas-alertas-y-paneles",
+      "Amazon CloudWatch",
+    ],
+    [
+      "Azure",
+      "/es/posts/2026/12/glosario-azure#azure-monitor--métricas-alertas-y-paneles",
+      "Azure Monitor",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#cloud-monitoring--métricas-alertas-y-paneles",
+      "Cloud Monitoring",
+    ],
+  ]}
+/>
 
 ### SLS (Simple Log Service) — Recolección y análisis de registros
 
@@ -348,11 +1357,61 @@ Centraliza registros de aplicaciones e infraestructura para buscarlos,
 agruparlos y analizarlos. Puedes indexar campos como el código de respuesta o el
 nombre del servicio para investigar en qué componentes se concentra un error.
 
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "https://www.alibabacloud.com/en/product/log-service",
+      "SLS (Simple Log Service)",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#amazon-cloudwatch-logs--recolección-y-análisis-de-registros",
+      "Amazon CloudWatch Logs",
+    ],
+    [
+      "Azure",
+      "/es/posts/2026/12/glosario-azure#azure-monitor-logs-y-log-analytics--análisis-de-registros",
+      "Azure Monitor Logs y Log Analytics",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#cloud-logging--recolección-y-análisis-de-registros",
+      "Cloud Logging",
+    ],
+  ]}
+/>
+
 ### ARMS (Application Real-Time Monitoring Service) — Monitoreo de aplicaciones y trazas
 
 Supervisa aplicaciones con trazas distribuidas y métricas. Puedes seguir una
 solicitud entre microservicios e identificar qué llamada a la base de datos la
 retrasa.
+
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "https://www.alibabacloud.com/en/product/arms",
+      "ARMS (Application Real-Time Monitoring Service)",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#aws-x-ray--trazas-distribuidas",
+      "AWS X-Ray",
+    ],
+    [
+      "Azure",
+      "/es/posts/2026/12/glosario-azure#application-insights--monitoreo-de-aplicaciones-y-trazas",
+      "Application Insights",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#cloud-trace--trazas-distribuidas",
+      "Cloud Trace",
+    ],
+  ]}
+/>
 
 ### Security Center — Detección de amenazas y postura de seguridad
 
@@ -361,12 +1420,62 @@ protege servidores y contenedores frente a amenazas como el _ransomware_ o la
 minería maliciosa. Cubre cargas en Alibaba Cloud, en otras nubes y en centros de
 datos locales. Algunas funciones dependen de la edición contratada.
 
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "https://www.alibabacloud.com/product/security_center",
+      "Security Center",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#amazon-guardduty--detección-de-amenazas",
+      "Amazon GuardDuty",
+    ],
+    [
+      "Azure",
+      "/es/posts/2026/12/glosario-azure#microsoft-defender-for-cloud--detección-de-amenazas-y-postura-de-seguridad",
+      "Microsoft Defender for Cloud",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#security-command-center--detección-de-amenazas-y-postura-de-seguridad",
+      "Security Command Center",
+    ],
+  ]}
+/>
+
 ### ActionTrail — Auditoría de operaciones
 
 Registra las operaciones realizadas sobre los recursos de la cuenta desde la
 consola, la API o los SDK. Cada evento indica quién hizo la operación, cuándo y
 con qué resultado. Puedes enviar los eventos a OSS o a SLS para conservarlos más
 tiempo y analizarlos.
+
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "https://www.alibabacloud.com/en/product/actiontrail",
+      "ActionTrail",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#aws-cloudtrail--auditoría-de-operaciones",
+      "AWS CloudTrail",
+    ],
+    [
+      "Azure",
+      "/es/posts/2026/12/glosario-azure#registro-de-actividad-de-azure-monitor--auditoría-de-operaciones",
+      "Registro de actividad de Azure Monitor",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#cloud-audit-logs--auditoría-de-operaciones",
+      "Cloud Audit Logs",
+    ],
+  ]}
+/>
 
 ## Administración y automatización
 
@@ -377,11 +1486,61 @@ redes y bases de datos junto con sus dependencias. Cada plantilla se despliega
 como una pila, que puedes actualizar mediante conjuntos de cambios. ROS también
 admite plantillas de Terraform.
 
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "https://www.alibabacloud.com/en/product/ros",
+      "ROS (Resource Orchestration Service)",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#aws-cloudformation--infraestructura-como-código",
+      "AWS CloudFormation",
+    ],
+    [
+      "Azure",
+      "/es/posts/2026/12/glosario-azure#azure-resource-manager-y-bicep--infraestructura-como-código",
+      "Azure Resource Manager y Bicep",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#infrastructure-manager--infraestructura-como-código",
+      "Infrastructure Manager",
+    ],
+  ]}
+/>
+
 ### Resource Directory — Organización de cuentas
 
 Organiza varias cuentas de Alibaba Cloud en una jerarquía con una cuenta de
 administración. Puedes centralizar la facturación y aplicar políticas de control
 a las cuentas miembro. Estas políticas restringen permisos, pero no los otorgan.
+
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "https://www.alibabacloud.com/help/en/resource-management/resource-directory/product-overview/resource-directory-overview",
+      "Resource Directory",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#aws-organizations--organización-de-cuentas",
+      "AWS Organizations",
+    ],
+    [
+      "Azure",
+      "/es/posts/2026/12/glosario-azure#grupos-de-administración-de-azure--organización-de-suscripciones",
+      "Grupos de administración de Azure",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#resource-manager--jerarquía-de-organización-carpetas-y-proyectos",
+      "Resource Manager",
+    ],
+  ]}
+/>
 
 ### Cloud Config — Registro de configuración y cumplimiento
 
@@ -390,6 +1549,31 @@ administradas o propias. Cuando un recurso no cumple, puede ejecutar una
 corrección automática. Un cambio que se revierte en menos de diez minutos puede
 no quedar registrado.
 
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "https://www.alibabacloud.com/help/en/cloud-config/latest/what-is-cloud-config",
+      "Cloud Config",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#aws-config--registro-de-configuración-y-cumplimiento",
+      "AWS Config",
+    ],
+    [
+      "Azure",
+      "/es/posts/2026/12/glosario-azure#azure-policy--directivas-y-cumplimiento",
+      "Azure Policy",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#organization-policy-service--restricciones-para-toda-la-organización",
+      "Organization Policy Service",
+    ],
+  ]}
+/>
+
 ### OOS (CloudOps Orchestration Service) — Automatización de operaciones
 
 Automatiza tareas de operación sobre ECS, RDS, SLB y VPC mediante plantillas que
@@ -397,12 +1581,62 @@ definen los pasos, su orden y sus parámetros. Puedes, por ejemplo, reiniciar
 instancias por lotes con una plantilla reutilizable. El servicio no tiene costo,
 aunque sí lo tienen los recursos que crea.
 
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "https://www.alibabacloud.com/help/en/oos/product-overview/introduction-to-oos",
+      "OOS (CloudOps Orchestration Service)",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#aws-systems-manager--operación-de-servidores",
+      "AWS Systems Manager",
+    ],
+    [
+      "Azure",
+      "/es/posts/2026/12/glosario-azure#azure-update-manager--actualización-de-servidores",
+      "Azure Update Manager",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#vm-manager--operación-de-máquinas-virtuales",
+      "VM Manager",
+    ],
+  ]}
+/>
+
 ### Alibaba Cloud DevOps Flow — Integración y entrega continuas
 
 Construye canalizaciones de integración y entrega continuas con entornos de
 compilación preconfigurados. Las etapas pueden compilar, ejecutar pruebas y
 desplegar en servicios como SAE. En el sitio internacional, Alibaba Cloud DevOps
 ofrece los módulos Codeup, Flow y Packages.
+
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "https://www.alibabacloud.com/help/en/yunxiao/user-guide/what-is-the-pipeline",
+      "Alibaba Cloud DevOps Flow",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#aws-codepipeline-y-aws-codebuild--integración-y-entrega-continuas",
+      "AWS CodePipeline y AWS CodeBuild",
+    ],
+    [
+      "Azure",
+      "/es/posts/2026/12/glosario-azure#azure-pipelines--integración-y-entrega-continuas",
+      "Azure Pipelines",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#cloud-build--integración-y-entrega-continuas",
+      "Cloud Build",
+    ],
+  ]}
+/>
 
 ## Analítica e inteligencia artificial
 
@@ -412,11 +1646,61 @@ Almacena y procesa conjuntos de datos grandes para consultas analíticas y
 transformaciones por lotes. Puedes cargar datos de diversas fuentes y ejecutar
 SQL para preparar históricos, agregar resultados o alimentar reportes.
 
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "https://www.alibabacloud.com/en/product/maxcompute",
+      "MaxCompute",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#amazon-redshift--almacén-de-datos-para-analítica",
+      "Amazon Redshift",
+    ],
+    [
+      "Azure",
+      "/es/posts/2026/12/glosario-azure#azure-synapse-analytics-grupo-de-sql-dedicado--almacén-de-datos-analítico",
+      "Azure Synapse Analytics (grupo de SQL dedicado)",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#bigquery--almacén-de-datos-para-analítica",
+      "BigQuery",
+    ],
+  ]}
+/>
+
 ### EMR (E-MapReduce) — Procesamiento distribuido de datos
 
 Administra entornos para herramientas como Apache Spark. Puedes ejecutar
 transformaciones sobre grandes volúmenes de datos, leer archivos desde OSS y
 escribir los resultados para que otros procesos los consuman.
+
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "https://www.alibabacloud.com/help/en/emr/product-introduction-1",
+      "EMR (E-MapReduce)",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#amazon-emr--procesamiento-distribuido-de-datos",
+      "Amazon EMR",
+    ],
+    [
+      "Azure",
+      "/es/posts/2026/12/glosario-azure#azure-databricks--procesamiento-distribuido-con-apache-spark",
+      "Azure Databricks",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#managed-service-for-apache-spark-antes-dataproc--procesamiento-distribuido",
+      "Managed Service for Apache Spark",
+    ],
+  ]}
+/>
 
 ### Realtime Compute for Apache Flink — Procesamiento de flujos
 
@@ -424,17 +1708,92 @@ Ejecuta trabajos administrados de Apache Flink para procesar eventos en tiempo
 real. Puedes escribir la lógica en SQL o en Java, leer de ApsaraMQ for Kafka y
 escribir los resultados en MaxCompute u otros destinos.
 
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "https://www.alibabacloud.com/help/en/flink/realtime-flink/product-overview/what-is-alibaba-cloud-realtime-compute-for-apache-flink",
+      "Realtime Compute for Apache Flink",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#amazon-managed-service-for-apache-flink--procesamiento-de-flujos",
+      "Amazon Managed Service for Apache Flink",
+    ],
+    [
+      "Azure",
+      "/es/posts/2026/12/glosario-azure#azure-stream-analytics--procesamiento-de-flujos",
+      "Azure Stream Analytics",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#dataflow--procesamiento-de-flujos-y-lotes",
+      "Dataflow",
+    ],
+  ]}
+/>
+
 ### DataWorks — Integración y desarrollo de datos
 
 Reúne la integración de datos entre fuentes, el desarrollo de transformaciones y
 la programación de tareas. Puedes sincronizar una base transaccional con
 MaxCompute y encadenar los trabajos que preparan los datos para el análisis.
 
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "https://www.alibabacloud.com/help/en/dataworks/user-guide/what-is-dataworks",
+      "DataWorks",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#aws-glue--integración-y-transformación-de-datos",
+      "AWS Glue",
+    ],
+    [
+      "Azure",
+      "/es/posts/2026/12/glosario-azure#azure-data-factory--integración-y-transformación-de-datos",
+      "Azure Data Factory",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#cloud-data-fusion--integración-y-transformación-de-datos",
+      "Cloud Data Fusion",
+    ],
+  ]}
+/>
+
 ### Quick BI — Inteligencia de negocios
 
 Crea paneles y reportes a partir de fuentes como MaxCompute, bases relacionales
 o archivos. Los usuarios de negocio pueden explorar los datos con filtros y
 compartir los reportes dentro de la organización.
+
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "https://www.alibabacloud.com/help/en/quick-bi/product-overview/introduction-to-quick-bi-1",
+      "Quick BI",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#aws-quick-sight-antes-amazon-quicksight--inteligencia-de-negocios",
+      "AWS Quick Sight",
+    ],
+    [
+      "Azure",
+      "/es/posts/2026/12/glosario-azure#microsoft-power-bi--inteligencia-de-negocios",
+      "Microsoft Power BI",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#looker--inteligencia-de-negocios",
+      "Looker",
+    ],
+  ]}
+/>
 
 ### PAI (Platform for AI) — Desarrollo y despliegue de modelos
 
@@ -443,11 +1802,61 @@ modelos como servicios de inferencia. Permite organizar experimentos y asignar
 cómputo de acuerdo con la fase del proyecto, desde la exploración hasta la
 ejecución del modelo.
 
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "https://www.alibabacloud.com/en/product/machine-learning",
+      "PAI (Platform for AI)",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#amazon-sagemaker-ai--desarrollo-y-despliegue-de-modelos",
+      "Amazon SageMaker AI",
+    ],
+    [
+      "Azure",
+      "/es/posts/2026/12/glosario-azure#azure-machine-learning--desarrollo-y-despliegue-de-modelos",
+      "Azure Machine Learning",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#managed-training-en-gemini-platform--entrenamiento-administrado",
+      "Managed training en Gemini platform",
+    ],
+  ]}
+/>
+
 ### Alibaba Cloud Model Studio — Acceso a modelos de IA generativa
 
 Da acceso por API a modelos como los de la familia Qwen y ofrece herramientas
 para integrarlos en aplicaciones. El catálogo y las opciones de despliegue
 dependen de la región y del modelo.
+
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "https://www.alibabacloud.com/help/en/model-studio/what-is-model-studio",
+      "Alibaba Cloud Model Studio",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#amazon-bedrock--acceso-a-modelos-de-ia-generativa",
+      "Amazon Bedrock",
+    ],
+    [
+      "Azure",
+      "/es/posts/2026/12/glosario-azure#microsoft-foundry--acceso-a-modelos-de-ia-generativa",
+      "Microsoft Foundry",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#gemini-platform-antes-vertex-ai-platform--acceso-a-modelos-de-ia-generativa",
+      "Gemini platform",
+    ],
+  ]}
+/>
 
 ## Migración
 
@@ -458,11 +1867,61 @@ aplicación sigue en funcionamiento. Admite motores relacionales y NoSQL, y
 migraciones entre motores distintos. También sirve para alimentar sistemas
 analíticos con los cambios de una base transaccional.
 
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "https://www.alibabacloud.com/en/product/data-transmission-service",
+      "DTS (Data Transmission Service)",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#aws-dms-database-migration-service--migración-de-bases-de-datos",
+      "AWS DMS",
+    ],
+    [
+      "Azure",
+      "/es/posts/2026/12/glosario-azure#azure-database-migration-service--migración-de-bases-de-datos",
+      "Azure Database Migration Service",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#database-migration-service--migración-de-bases-de-datos",
+      "Database Migration Service",
+    ],
+  ]}
+/>
+
 ### SMC (Server Migration Center) — Migración de servidores
 
 Migra servidores físicos, máquinas virtuales y servidores de otras nubes hacia
 instancias ECS. Replica los discos de origen y permite sincronizar los cambios
 antes del corte definitivo.
+
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "https://www.alibabacloud.com/help/en/smc/product-overview/what-is-smc",
+      "SMC (Server Migration Center)",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#aws-transform-mgn-antes-aws-application-migration-service--migración-de-servidores",
+      "AWS Transform MGN",
+    ],
+    [
+      "Azure",
+      "/es/posts/2026/12/glosario-azure#azure-catalyst-antes-azure-migrate--descubrimiento-y-migración-de-cargas",
+      "Azure Catalyst",
+    ],
+    [
+      "Google Cloud",
+      "/es/posts/2026/12/glosario-gcp#migrate-to-virtual-machines--migración-de-servidores",
+      "Migrate to Virtual Machines",
+    ],
+  ]}
+/>
 
 ## Dispositivos y escritorios virtuales
 
@@ -473,11 +1932,47 @@ Tu servidor puede enviarles comandos mediante una API HTTPS. Las reglas de
 reenvío llevan los datos a servicios como ApsaraDB RDS, Tablestore o Function
 Compute.
 
+<CloudServiceLinks
+  links={[
+    ["Aliyun", "https://www.alibabacloud.com/en/product/iot", "IoT Platform"],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#aws-iot-core--conexión-de-dispositivos",
+      "AWS IoT Core",
+    ],
+    [
+      "Azure",
+      "/es/posts/2026/12/glosario-azure#azure-iot-hub--conexión-de-dispositivos",
+      "Azure IoT Hub",
+    ],
+  ]}
+/>
+
 ### EDS (Elastic Desktop Service) — Escritorios virtuales
 
 Entrega escritorios en la nube a los que los usuarios se conectan desde clientes
 o navegadores. La organización administra las imágenes y las políticas de
 seguridad desde una consola central, y los datos permanecen en la nube.
+
+<CloudServiceLinks
+  links={[
+    [
+      "Aliyun",
+      "https://www.alibabacloud.com/en/product/cloud-desktop",
+      "EDS (Elastic Desktop Service)",
+    ],
+    [
+      "AWS",
+      "/es/posts/2026/12/glosario-aws#amazon-workspaces--escritorios-virtuales",
+      "Amazon WorkSpaces",
+    ],
+    [
+      "Azure",
+      "/es/posts/2026/12/glosario-azure#azure-virtual-desktop--escritorios-virtuales",
+      "Azure Virtual Desktop",
+    ],
+  ]}
+/>
 
 ## Fuentes verificadas
 

@@ -1,0 +1,32 @@
+---
+interface Props {
+  links: [label: string, href: string, name?: string][];
+}
+
+const { links } = Astro.props;
+---
+
+<div class="not-prose my-3 flex flex-wrap gap-1 font-app">
+  {links.map(([label, href, name]) => {
+    const official = href.startsWith("https://");
+    const description = name && `${label} · ${name}`;
+
+    return (
+      <a
+        href={href}
+        title={description}
+        aria-label={description}
+        target={official ? "_blank" : undefined}
+        rel={official ? "noopener noreferrer" : undefined}
+        class:list={[
+          "link-exempt inline-flex min-h-6 items-center rounded border px-1.5 py-0.5 text-[0.6875rem] leading-tight no-underline",
+          official
+            ? "border-accent font-medium text-accent dark:border-heading dark:text-heading"
+              : "border-border text-foreground/90 hover:border-accent hover:text-accent",
+        ]}
+      >
+        {label}
+      </a>
+    );
+  })}
+</div>

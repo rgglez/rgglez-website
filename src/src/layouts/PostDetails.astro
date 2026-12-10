@@ -425,11 +425,6 @@ const nextPost =
     }
   }
   attachCopyButtons();
-
-  /* Go to page start after page swap */
-  document.addEventListener("astro:after-swap", () =>
-    window.scrollTo({ left: 0, top: 0, behavior: "instant" })
-  );
 </script>
 
 <script>
@@ -536,6 +531,9 @@ const nextPost =
   }
 
   function restorePosition() {
+    // Explicit anchors take precedence over the saved reading position.
+    if (window.location.hash) return;
+
     const id = localStorage.getItem(rpKey());
     if (!id) return;
     const el = document.getElementById(id);
