@@ -1,0 +1,546 @@
+---
+title: "Glosario de Microsoft Azure."
+description: >-
+  Reconoce los servicios de Microsoft Azure y entiende cómo se usan para
+  ejecutar aplicaciones, conectar redes, proteger datos y analizar información.
+slug: "glosario-azure"
+pubDatetime: 2026-12-09T00:00:00-06:00
+modDatetime: 2026-12-09T00:00:00-06:00
+lang: es
+featured: false
+draft: false
+tags:
+  - azure
+  - computacion-en-la-nube
+  - glosario
+timezone: "America/Mexico_City"
+license: "CC BY-NC-ND 4.0"
+licenseUrl: "https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode.es"
+---
+
+## Introducción
+
+Los nombres de Microsoft Azure suelen ser descriptivos, como Azure Virtual
+Machines o Azure Backup. La dificultad está en otra parte. Varias funciones que
+otros proveedores venden por separado son capacidades de un producto mayor. Key
+Vault, por ejemplo, administra claves, secretos y certificados. Además,
+Microsoft renombra productos con frecuencia, y Azure Active Directory es hoy
+Microsoft Entra ID.
+
+Las entradas están agrupadas por función, desde el cómputo y las redes hasta la
+analítica y la migración. Cada una da el nombre completo del servicio, explica
+qué problema resuelve y muestra un ejemplo de uso. El glosario cubre los
+servicios de uso más frecuente en cada área. Los proveedores agregan, renombran
+y retiran servicios con frecuencia, así que este glosario puede quedar
+desfasado. La fuente de verdad es el <a
+href="https://azure.microsoft.com/en-us/products/" target="_blank">catálogo
+oficial de Azure</a>.
+
+Los glosarios de [Alibaba Cloud](/es/posts/2026/12/glosario-aliyun),
+[AWS](/es/posts/2026/12/glosario-aws) y [Google
+Cloud](/es/posts/2026/12/glosario-gcp) siguen el mismo orden de secciones. Para
+encontrar el servicio equivalente en otra nube, consulta la [comparación de
+servicios](/es/posts/2026/12/comparacion-servicios-cloud).
+
+---
+
+## Tabla de contenido
+
+---
+
+## Cómputo y contenedores
+
+### Azure Virtual Machines — Máquinas virtuales
+
+Ejecuta sistemas operativos Windows o Linux con el tamaño de máquina y los
+discos que requiere la carga. Puedes instalar software con requisitos
+específicos y administrar el sistema invitado, mientras Azure se ocupa de la
+infraestructura física que lo aloja.
+
+### Azure Virtual Machine Scale Sets — Escalamiento automático de máquinas virtuales
+
+Administra un conjunto de máquinas virtuales como una sola unidad. Puedes
+configurar reglas que agregan instancias cuando aumenta la carga y las retiran
+cuando disminuye. Las instancias pueden repartirse entre zonas de disponibilidad
+para tolerar fallas.
+
+### AKS (Azure Kubernetes Service) — Kubernetes administrado
+
+Administra el plano de control de un clúster de Kubernetes. Puedes distribuir
+cargas entre grupos de nodos y conectar las aplicaciones con redes,
+balanceadores y servicios de almacenamiento de Azure.
+
+### Azure Container Instances — Contenedores sin administrar servidores
+
+Ejecuta un contenedor o un grupo de contenedores sin crear máquinas virtuales ni
+un clúster. Es adecuado para tareas aisladas, como un proceso de compilación o
+un trabajo de datos. AKS puede usarlo como nodos virtuales para absorber picos
+de carga.
+
+### Azure Functions — Funciones sin servidor
+
+Ejecuta código cuando se activa un desencadenador como una solicitud HTTP, un
+temporizador o un mensaje. Puedes usar una función para validar un archivo al
+recibirlo. El plan de hospedaje determina aspectos como el escalamiento, la
+conectividad y las opciones de ejecución.
+
+### Azure Container Apps — Alojamiento de aplicaciones en contenedores
+
+Despliega contenedores con ingreso HTTP opcional, revisiones y reglas de
+escalamiento. Puede ajustar el número de réplicas con base en solicitudes o
+fuentes de eventos compatibles. Resulta práctico para API, microservicios y
+procesadores en segundo plano.
+
+### Azure App Service — Plataforma administrada para aplicaciones web
+
+Aloja aplicaciones web y API escritas en .NET, Java, Node.js, Python o PHP, o
+empaquetadas como contenedor. Azure se ocupa del sistema operativo, el balanceo
+y el escalamiento. Las ranuras de implementación te permiten probar una versión
+nueva y después intercambiarla con la de producción.
+
+### Azure Batch — Trabajos por lotes
+
+Administra grupos de máquinas virtuales que ejecutan tareas en paralelo. Defines
+un trabajo con muchas tareas y Batch las reparte entre los nodos del grupo, que
+puede crecer o reducirse de forma automática. Se usa en simulaciones,
+renderizado y procesamiento de grandes volúmenes de archivos.
+
+### ACR (Azure Container Registry) — Registro de imágenes de contenedor
+
+Conserva imágenes y otros artefactos OCI en registros privados. Puedes dar
+permiso a un proceso de compilación para publicar imágenes y a un entorno de
+ejecución para descargarlas mediante una identidad administrada cuando la
+integración lo admite.
+
+## Redes y entrega de contenido
+
+### Azure Virtual Network (VNet) — Red virtual privada
+
+Permite definir espacios de direcciones, subredes y rutas para los recursos de
+Azure. Una VNet puede conectarse con otras mediante emparejamiento o extender la
+comunicación hacia una red local mediante VPN o ExpressRoute.
+
+### Azure Application Gateway — Balanceo HTTP y HTTPS
+
+Distribuye tráfico web dentro de una arquitectura regional. Puede terminar TLS,
+enrutar por nombre de host o ruta y comprobar si los destinos están disponibles.
+Las versiones con WAF integran políticas de protección en el punto de entrada.
+
+### Azure Load Balancer — Balanceo TCP y UDP
+
+Distribuye tráfico en la capa de transporte entre máquinas virtuales o conjuntos
+de escalado. Puede ser público, para recibir conexiones de Internet, o interno,
+para repartir tráfico dentro de una red virtual. Usa sondeos de estado para
+dejar de enviar conexiones a las instancias que no responden.
+
+### Azure Front Door — Distribución de contenido y entrada web global
+
+Recibe peticiones en el borde de la red de Microsoft y puede servir respuestas
+desde la caché o enrutar solicitudes a orígenes en distintas regiones. Es útil
+cuando una aplicación necesita una entrada global y reglas comunes para su
+tráfico web.
+
+### Azure DNS — Resolución de nombres de dominio
+
+Aloja zonas públicas para dominios expuestos a Internet y zonas privadas para
+resolver nombres desde redes virtuales vinculadas. Puedes mantener un nombre
+estable para un recurso aunque cambie el destino al que apunta su registro.
+
+### Azure NAT Gateway — Traducción de direcciones de red
+
+Da salida a Internet a los recursos de las subredes asociadas usando direcciones
+IP públicas configuradas en la pasarela. Puedes usar esas direcciones al
+registrar la salida de una aplicación en la lista de acceso de un servicio
+externo.
+
+### Azure Firewall — Firewall de red administrado
+
+Filtra el tráfico de entrada, de salida y entre redes virtuales con reglas de
+red y de aplicación. Puede limitar las conexiones de salida a nombres de dominio
+permitidos. El nivel Premium agrega inspección de TLS y detección de
+intrusiones.
+
+### Azure ExpressRoute — Enlace privado con redes externas
+
+Usa circuitos aprovisionados mediante proveedores de conectividad o conexiones
+directas compatibles para enlazar redes externas con Microsoft. Es una opción
+para conectar un centro de datos con redes virtuales de Azure sin usar Internet
+como ruta de tránsito.
+
+### Azure VPN Gateway — Conexiones cifradas entre redes
+
+Conecta una red virtual con redes locales u otras redes virtuales mediante
+túneles. En una conexión de sitio a sitio, cifra el tráfico con IPsec. También
+ofrece conexiones de punto a sitio para equipos individuales.
+
+### Azure Private Link — Acceso privado a servicios
+
+Proporciona puntos de conexión privados, que son interfaces de red con una
+dirección privada dentro de tu VNet. A través de ellos llegas a servicios como
+Blob Storage o Azure SQL Database, o a servicios propios, sin exponer el tráfico
+a Internet.
+
+### Azure Virtual WAN — Interconexión de redes
+
+Reúne en centros virtuales administrados las conexiones entre redes virtuales,
+sucursales y usuarios remotos. Puedes conectar VNet, enlaces de VPN y circuitos
+de ExpressRoute a un mismo centro, que se encarga del enrutamiento entre ellos.
+
+## Almacenamiento
+
+### Azure Blob Storage — Almacenamiento de objetos
+
+Guarda objetos en contenedores de una cuenta de almacenamiento. Sirve para
+imágenes, respaldos y datos para análisis. Distintos niveles de acceso permiten
+ajustar el costo a la frecuencia con la que lees o recuperas los objetos.
+
+### Azure Managed Disks — Almacenamiento en bloques
+
+Proporciona discos de sistema y de datos para máquinas virtuales. Puedes
+seleccionar tipos con distintas características de rendimiento y tomar
+instantáneas para conservar una copia de un volumen en un momento específico.
+
+### Azure Files — Sistemas de archivos compartidos
+
+Expone recursos compartidos administrados mediante SMB o NFS según el tipo de
+cuenta y la configuración. Puedes montar un recurso desde clientes autorizados y
+migrar aplicaciones que esperan encontrar archivos en una ruta compartida.
+
+### Azure Backup — Respaldos centralizados
+
+Respalda máquinas virtuales, recursos compartidos de Azure Files, bases de datos
+y servidores locales. Las directivas de respaldo definen la frecuencia y la
+retención, y los datos se guardan en almacenes separados de los recursos
+originales.
+
+## Bases de datos y caché
+
+### Azure Database for PostgreSQL — Base relacional PostgreSQL administrada
+
+Hospeda bases PostgreSQL con funciones de respaldo, mantenimiento y alta
+disponibilidad según la configuración. Otros motores tienen ofertas separadas,
+como Azure Database for MySQL y Azure SQL Database. Elige una según el motor y
+las funciones que utiliza la aplicación.
+
+### Azure HorizonDB (vista previa) — Base PostgreSQL nativa de la nube
+
+Es un servicio compatible con PostgreSQL que separa el cómputo del
+almacenamiento y escala las lecturas mediante réplicas. El almacenamiento
+resiste fallas de zona de forma predeterminada. Como está en vista previa,
+confirma su estado antes de planear una migración a producción.
+
+### Azure Cosmos DB for NoSQL — Base de datos NoSQL de documentos
+
+Almacena documentos JSON y ofrece consultas sobre ellos. La clave de partición
+ayuda a distribuir datos y solicitudes, por lo que su elección tiene efecto en
+el rendimiento. Puedes configurar la distribución por regiones y elegir un nivel
+de consistencia según las necesidades de la carga.
+
+### Azure DocumentDB — Base de documentos compatible con MongoDB
+
+Usa el protocolo de red de MongoDB y un modelo de capacidad por núcleos
+virtuales (vCore). Microsoft ofrece además Azure Cosmos DB for MongoDB, un
+servicio distribuido que se mide en unidades de solicitud. Revisa las versiones
+y los comandos de MongoDB que admite cada uno.
+
+### Azure Managed Redis — Caché y base de datos en memoria
+
+Ofrece Redis administrado para sesiones, caché de lecturas y otras cargas que
+necesitan acceso rápido. Es la oferta a la que Microsoft dirige las migraciones
+de Azure Cache for Redis. Revisa el nivel de servicio para determinar qué
+opciones de replicación y persistencia puedes usar.
+
+## Integración y mensajería
+
+### Azure Service Bus — Colas y temas de mensajes
+
+Ofrece colas y temas para comunicar componentes de una aplicación de forma
+asíncrona. Un consumidor puede tomar un mensaje, procesarlo y confirmarlo. El
+servicio también facilita gestionar mensajes que agotan sus reintentos y
+conservar el orden de grupos de mensajes mediante sesiones.
+
+En un tema, cada suscripción recibe su propia copia del mensaje. Así varios
+consumidores pueden reaccionar al mismo evento, por ejemplo, un servicio que
+factura un pedido y otro que lo envía.
+
+### Azure Event Grid — Enrutamiento de eventos
+
+Recibe notificaciones sobre cambios y las distribuye a suscriptores según
+filtros. Por ejemplo, una aplicación puede reaccionar a un objeto recién creado
+en Blob Storage o dirigir su notificación a un servicio de procesamiento.
+
+### Azure Event Hubs — Ingesta de flujos de eventos
+
+Ingiere telemetría y otros eventos en particiones para que los consumidores
+puedan leerlos a velocidades independientes. Ofrece un punto de conexión
+compatible con el protocolo de Kafka. La compatibilidad depende del nivel y de
+las funciones de Kafka que utilice el cliente.
+
+### Azure API Management — Publicación y control de API
+
+Sitúa una pasarela frente a los servicios que implementan una API. Puedes
+definir políticas de autenticación, control de tráfico y transformación de
+solicitudes, además de ofrecer un portal a los equipos que van a consumirla.
+
+### Azure Logic Apps — Orquestación de flujos de trabajo
+
+Define flujos que se activan con un evento o un horario y ejecutan una secuencia
+de acciones. Ofrece conectores para servicios de Azure y aplicaciones externas.
+Puedes, por ejemplo, recibir un archivo, validarlo con una función y notificar
+el resultado por correo.
+
+## Seguridad y observabilidad
+
+### Microsoft Entra ID y Azure RBAC — Identidades y permisos
+
+Microsoft Entra ID autentica usuarios, aplicaciones e identidades administradas.
+Azure Role-Based Access Control (RBAC) asigna permisos sobre recursos mediante
+roles vinculados a un alcance, como una suscripción, un grupo de recursos o un
+recurso individual.
+
+### Azure Bastion — Acceso remoto sin exponer las máquinas
+
+Permite conectarse por RDP o SSH a máquinas virtuales desde el portal de Azure o
+un cliente nativo, sin asignarles direcciones IP públicas. El servicio se
+despliega dentro de la red virtual y recibe la conexión mediante TLS.
+
+### Microsoft Entra External ID — Identidades para usuarios de aplicaciones
+
+Gestiona el registro y el inicio de sesión de clientes y socios en tus
+aplicaciones. Admite cuentas locales, proveedores sociales como Google y la
+federación con otros proveedores de identidad. Puedes personalizar las pantallas
+de inicio de sesión con la marca de la aplicación.
+
+### Azure Key Vault — Administración de claves criptográficas
+
+Administra claves usadas, por ejemplo, para cifrar datos mediante claves
+controladas por tu organización. Puedes conceder a una identidad acceso a las
+operaciones criptográficas que necesita y supervisar su uso.
+
+### Azure Key Vault Secrets — Administración de secretos
+
+Es la capacidad de Key Vault para conservar valores confidenciales como
+contraseñas y claves de API. Una aplicación con una identidad autorizada puede
+leer una versión del secreto y evitar guardar el valor dentro de su código.
+
+### Azure Key Vault Certificates — Certificados TLS
+
+Es la capacidad de Key Vault para crear, importar y renovar certificados X.509.
+Puedes solicitar certificados a autoridades integradas con el servicio y
+configurar la renovación automática. Servicios como App Service o Application
+Gateway pueden leer el certificado desde el almacén.
+
+### Azure Web Application Firewall (WAF) — Protección de aplicaciones web
+
+Inspecciona tráfico web en servicios como Application Gateway y Front Door.
+Puedes activar conjuntos de reglas administradas y agregar reglas para filtrar
+solicitudes según sus características.
+
+### Azure DDoS Protection — Protección contra ataques DDoS
+
+Agrega mitigación ajustada al tráfico de los recursos con dirección IP pública
+de una red virtual. Aprende los patrones habituales del tráfico y aplica medidas
+cuando detecta un ataque en las capas de red y de transporte. Para la capa de
+aplicación se complementa con el WAF.
+
+### Azure Monitor — Métricas, alertas y paneles
+
+Reúne datos operativos de recursos y aplicaciones. Por ejemplo, puedes graficar
+la latencia de una API o configurar una alerta cuando sube la tasa de errores.
+El servicio también integra registros y otras señales de observabilidad.
+
+### Azure Monitor Logs y Log Analytics — Análisis de registros
+
+Azure Monitor Logs almacena registros en áreas de trabajo de Log Analytics.
+Puedes consultarlos con Kusto Query Language (KQL) para seguir una solicitud
+entre varios componentes o comparar errores antes y después de un despliegue.
+
+### Application Insights — Monitoreo de aplicaciones y trazas
+
+Es la función de Azure Monitor para observar aplicaciones. Recibe telemetría de
+OpenTelemetry con solicitudes, dependencias, excepciones y trazas distribuidas.
+Puedes ver un mapa de la aplicación y seguir una solicitud lenta hasta la
+llamada que la retrasa.
+
+### Microsoft Defender for Cloud — Detección de amenazas y postura de seguridad
+
+Evalúa la configuración de tus recursos frente a recomendaciones de seguridad y
+detecta amenazas en cargas como servidores, contenedores y bases de datos.
+Puedes revisar una puntuación de seguridad y atender las alertas que el servicio
+genera.
+
+### Registro de actividad de Azure Monitor — Auditoría de operaciones
+
+Registra las operaciones de administración realizadas sobre los recursos de una
+suscripción, como crear una máquina virtual o cambiar una asignación de roles.
+Puedes enviarlo a Log Analytics para conservarlo más tiempo y consultarlo junto
+con otros registros.
+
+## Administración y automatización
+
+### Azure Resource Manager y Bicep — Infraestructura como código
+
+Resource Manager es la capa de implementación y administración de Azure. Recibe
+las solicitudes del portal, de la CLI y de las plantillas. Bicep es un lenguaje
+declarativo que se compila en plantillas de Resource Manager (ARM). Puedes
+describir un entorno completo en un archivo y desplegarlo de forma repetible en
+un grupo de recursos.
+
+### Grupos de administración de Azure — Organización de suscripciones
+
+Agrupan suscripciones en una jerarquía. Las asignaciones de roles y las
+directivas que aplicas a un grupo se heredan en todas las suscripciones que
+contiene. Así puedes aplicar las mismas reglas a todas las suscripciones de
+producción.
+
+### Azure Policy — Directivas y cumplimiento
+
+Evalúa los recursos contra reglas, como exigir etiquetas o limitar las regiones
+permitidas. Una directiva puede auditar, impedir la creación de un recurso que
+no cumple o corregir los existentes. Los resultados se muestran en un panel de
+cumplimiento.
+
+### Azure Update Manager — Actualización de servidores
+
+Evalúa y aplica actualizaciones en máquinas Windows y Linux, tanto en Azure como
+en servidores locales o de otras nubes conectados mediante Azure Arc. Puedes
+programar ventanas de mantenimiento y revisar el cumplimiento desde un solo
+panel.
+
+### Azure Pipelines — Integración y entrega continuas
+
+Es el servicio de Azure DevOps para compilar, probar y desplegar código. Las
+canalizaciones se definen en YAML junto al código y pueden desplegar en Azure,
+en otras nubes o en servidores locales. Muchos equipos usan también GitHub
+Actions para la misma función.
+
+## Analítica e inteligencia artificial
+
+### Azure Synapse Analytics (grupo de SQL dedicado) — Almacén de datos analítico
+
+El grupo de SQL dedicado distribuye tablas y consultas entre recursos de cómputo
+para ejecutar análisis sobre grandes volúmenes de datos. Dentro de Synapse
+existen otras modalidades, como SQL sin servidor para consultar archivos en un
+lago de datos.
+
+### Azure Databricks — Procesamiento distribuido con Apache Spark
+
+Proporciona entornos para ejecutar trabajos de Spark, preparar datos y operar
+flujos de procesamiento. Un equipo puede desarrollar transformaciones en
+cuadernos y después ejecutarlas como trabajos programados con acceso a su lago
+de datos.
+
+### Azure Stream Analytics — Procesamiento de flujos
+
+Procesa eventos en tiempo real con un lenguaje parecido a SQL. Puedes leer un
+flujo de Event Hubs o de IoT Hub, calcular promedios por ventanas de tiempo y
+enviar los resultados a una base de datos o a un panel.
+
+### Azure Data Factory — Integración y transformación de datos
+
+Organiza canalizaciones que copian datos entre fuentes locales y en la nube, y
+que coordinan su transformación. Puedes programar una carga nocturna desde una
+base transaccional hacia el lago de datos y controlar las dependencias entre
+actividades.
+
+### Microsoft Power BI — Inteligencia de negocios
+
+Conecta fuentes de datos, construye modelos y publica informes y paneles
+interactivos. Los usuarios de negocio pueden filtrar indicadores y compartir los
+informes dentro de la organización.
+
+### Azure Machine Learning — Desarrollo y despliegue de modelos
+
+Organiza experimentos, recursos de entrenamiento y versiones de modelos en un
+área de trabajo. Puedes ejecutar entrenamientos repetibles y desplegar el modelo
+en un punto de conexión en línea o en un proceso de inferencia por lotes.
+
+### Microsoft Foundry — Acceso a modelos de IA generativa
+
+Integra un catálogo de modelos con herramientas para probarlos, evaluarlos y
+desplegarlos. Desde Foundry Models puedes acceder a distintos proveedores y a
+Azure OpenAI, con modalidades de despliegue que dependen del modelo.
+
+## Migración
+
+### Azure Database Migration Service — Migración de bases de datos
+
+Migra bases de datos hacia Azure en modalidad en línea o fuera de línea. El
+soporte varía según el motor de origen y el de destino, por ejemplo, de SQL
+Server a Azure SQL Managed Instance. Revisa los escenarios admitidos antes de
+elegir la herramienta.
+
+### Azure Catalyst (antes Azure Migrate) — Descubrimiento y migración de cargas
+
+Descubre los servidores, las bases de datos y las aplicaciones web de un centro
+de datos, evalúa si están listos para Azure y estima su costo. Desde el mismo
+portal puedes replicar y migrar máquinas VMware, Hyper-V, físicas o de otras
+nubes.
+
+## Dispositivos y escritorios virtuales
+
+### Azure IoT Hub — Conexión de dispositivos
+
+Conecta dispositivos con comunicación en ambos sentidos mediante protocolos como
+MQTT y AMQP. Cada dispositivo tiene su propia identidad. Puedes enviarle
+comandos y dirigir su telemetría a servicios como Event Hubs, Stream Analytics o
+Blob Storage.
+
+### Azure Virtual Desktop — Escritorios virtuales
+
+Entrega escritorios y aplicaciones Windows que se ejecutan en Azure. Admite
+sesiones múltiples de Windows, de modo que varios usuarios pueden compartir una
+misma máquina virtual. Los usuarios se conectan desde clientes para varios
+sistemas o desde el navegador.
+
+## Cómputo especializado
+
+### Azure Quantum — Acceso a hardware cuántico
+
+Permite enviar programas desde un área de trabajo de Azure a simuladores y
+dispositivos cuánticos de distintos proveedores. Puedes elegir el destino en
+función de la tecnología, los recursos disponibles y las características del
+experimento.
+
+## Fuentes verificadas
+
+- Microsoft. (s. f.). <a href="https://azure.microsoft.com/en-us/products/" target="_blank"><em>Azure products</em></a>.
+- Microsoft. (s. f.). <a href="https://learn.microsoft.com/en-us/azure/guidance/guidance-azure-for-aws-professionals-service-map" target="_blank"><em>Azure for AWS professionals</em></a>. Microsoft Learn.
+- Microsoft. (s. f.). <a href="https://learn.microsoft.com/en-us/azure/redis/overview" target="_blank"><em>What is Azure Managed Redis?</em></a>. Microsoft Learn.
+- Microsoft. (s. f.). <a href="https://learn.microsoft.com/en-us/azure/event-hubs/azure-event-hubs-apache-kafka-overview" target="_blank"><em>Apache Kafka protocol support in Azure Event Hubs</em></a>. Microsoft Learn.
+- Microsoft. (s. f.). <a href="https://learn.microsoft.com/en-us/azure/synapse-analytics/overview-what-is" target="_blank"><em>What is Azure Synapse Analytics?</em></a>. Microsoft Learn.
+- Microsoft. (s. f.). <a href="https://learn.microsoft.com/en-us/azure/foundry/concepts/foundry-models-overview" target="_blank"><em>Microsoft Foundry Models overview</em></a>. Microsoft Learn.
+- Microsoft. (s. f.). <a href="https://learn.microsoft.com/en-us/azure/quantum/overview-azure-quantum" target="_blank"><em>What is Azure Quantum?</em></a>. Microsoft Learn.
+- Microsoft. (s. f.). <a href="https://learn.microsoft.com/en-us/azure/virtual-machine-scale-sets/overview" target="_blank"><em>Azure Virtual Machine Scale Sets overview</em></a>. Microsoft Learn.
+- Microsoft. (s. f.). <a href="https://learn.microsoft.com/en-us/azure/load-balancer/load-balancer-overview" target="_blank"><em>What is Azure Load Balancer?</em></a>. Microsoft Learn.
+- Microsoft. (s. f.). <a href="https://learn.microsoft.com/en-us/azure/private-link/private-link-overview" target="_blank"><em>What is Azure Private Link?</em></a>. Microsoft Learn.
+- Microsoft. (s. f.). <a href="https://learn.microsoft.com/en-us/azure/virtual-wan/virtual-wan-about" target="_blank"><em>Azure Virtual WAN overview</em></a>. Microsoft Learn.
+- Microsoft. (s. f.). <a href="https://learn.microsoft.com/en-us/azure/backup/backup-overview" target="_blank"><em>What is Azure Backup?</em></a>. Microsoft Learn.
+- Microsoft. (s. f.). <a href="https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-queues-topics-subscriptions" target="_blank"><em>Azure Service Bus queues, topics, and subscriptions</em></a>. Microsoft Learn.
+- Microsoft. (s. f.). <a href="https://learn.microsoft.com/en-us/azure/logic-apps/logic-apps-overview" target="_blank"><em>What is Azure Logic Apps?</em></a>. Microsoft Learn.
+- Microsoft. (s. f.). <a href="https://learn.microsoft.com/en-us/azure/key-vault/certificates/about-certificates" target="_blank"><em>About Azure Key Vault certificates</em></a>. Microsoft Learn.
+- Microsoft. (s. f.). <a href="https://learn.microsoft.com/en-us/azure/ddos-protection/ddos-protection-overview" target="_blank"><em>Azure DDoS Protection overview</em></a>. Microsoft Learn.
+- Microsoft. (s. f.). <a href="https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-cloud-introduction" target="_blank"><em>Microsoft Defender for Cloud overview</em></a>. Microsoft Learn.
+- Microsoft. (s. f.). <a href="https://learn.microsoft.com/en-us/azure/azure-monitor/platform/activity-log" target="_blank"><em>Activity log in Azure Monitor</em></a>. Microsoft Learn.
+- Microsoft. (s. f.). <a href="https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/overview" target="_blank"><em>What is Azure Resource Manager?</em></a>. Microsoft Learn.
+- Microsoft. (s. f.). <a href="https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/overview" target="_blank"><em>What is Bicep?</em></a>. Microsoft Learn.
+- Microsoft. (s. f.). <a href="https://learn.microsoft.com/en-us/azure/data-factory/introduction" target="_blank"><em>Introduction to Azure Data Factory</em></a>. Microsoft Learn.
+- Microsoft. (s. f.). <a href="https://learn.microsoft.com/en-us/power-bi/fundamentals/power-bi-overview" target="_blank"><em>What is Power BI?</em></a>. Microsoft Learn.
+- Microsoft. (s. f.). <a href="https://learn.microsoft.com/en-us/azure/container-instances/container-instances-overview" target="_blank"><em>Serverless containers in Azure</em></a>. Microsoft Learn.
+- Microsoft. (s. f.). <a href="https://learn.microsoft.com/en-us/azure/app-service/overview" target="_blank"><em>Overview of Azure App Service</em></a>. Microsoft Learn.
+- Microsoft. (s. f.). <a href="https://learn.microsoft.com/en-us/azure/batch/batch-technical-overview" target="_blank"><em>Azure Batch runs large parallel jobs in the cloud</em></a>. Microsoft Learn.
+- Microsoft. (s. f.). <a href="https://learn.microsoft.com/en-us/azure/firewall/overview" target="_blank"><em>What is Azure Firewall?</em></a>. Microsoft Learn.
+- Microsoft. (s. f.). <a href="https://learn.microsoft.com/en-us/azure/horizondb/overview" target="_blank"><em>What is Azure HorizonDB?</em></a>. Microsoft Learn.
+- Microsoft. (s. f.). <a href="https://learn.microsoft.com/en-us/azure/documentdb/overview" target="_blank"><em>What is Azure DocumentDB (with MongoDB compatibility)?</em></a>. Microsoft Learn.
+- Microsoft. (s. f.). <a href="https://learn.microsoft.com/en-us/azure/bastion/bastion-overview" target="_blank"><em>What is Azure Bastion?</em></a>. Microsoft Learn.
+- Microsoft. (s. f.). <a href="https://learn.microsoft.com/en-us/entra/external-id/external-identities-overview" target="_blank"><em>Microsoft Entra External ID overview</em></a>. Microsoft Learn.
+- Microsoft. (s. f.). <a href="https://learn.microsoft.com/en-us/azure/azure-monitor/app/app-insights-overview" target="_blank"><em>Application Insights OpenTelemetry observability overview</em></a>. Microsoft Learn.
+- Microsoft. (s. f.). <a href="https://learn.microsoft.com/en-us/azure/governance/management-groups/overview" target="_blank"><em>Organize your resources with management groups</em></a>. Microsoft Learn.
+- Microsoft. (s. f.). <a href="https://learn.microsoft.com/en-us/azure/governance/policy/overview" target="_blank"><em>Overview of Azure Policy</em></a>. Microsoft Learn.
+- Microsoft. (s. f.). <a href="https://learn.microsoft.com/en-us/azure/update-manager/overview" target="_blank"><em>Azure Update Manager overview</em></a>. Microsoft Learn.
+- Microsoft. (s. f.). <a href="https://learn.microsoft.com/en-us/azure/devops/pipelines/get-started/what-is-azure-pipelines" target="_blank"><em>What is Azure Pipelines?</em></a>. Microsoft Learn.
+- Microsoft. (s. f.). <a href="https://learn.microsoft.com/en-us/azure/stream-analytics/stream-analytics-introduction" target="_blank"><em>Introduction to Azure Stream Analytics</em></a>. Microsoft Learn.
+- Microsoft. (s. f.). <a href="https://learn.microsoft.com/en-us/azure/dms/dms-overview" target="_blank"><em>What is Azure Database Migration Service?</em></a>. Microsoft Learn.
+- Microsoft. (s. f.). <a href="https://learn.microsoft.com/en-us/azure/migrate/migrate-services-overview" target="_blank"><em>About Azure Catalyst</em></a>. Microsoft Learn.
+- Microsoft. (s. f.). <a href="https://learn.microsoft.com/en-us/azure/iot-hub/iot-concepts-and-iot-hub" target="_blank"><em>What is Azure IoT Hub?</em></a>. Microsoft Learn.
+- Microsoft. (s. f.). <a href="https://learn.microsoft.com/en-us/azure/virtual-desktop/overview" target="_blank"><em>What is Azure Virtual Desktop?</em></a>. Microsoft Learn.

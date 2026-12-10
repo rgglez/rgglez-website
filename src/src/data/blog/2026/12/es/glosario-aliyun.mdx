@@ -1,0 +1,518 @@
+---
+title: "Glosario de Alibaba Cloud (Aliyun)."
+description: >-
+  Identifica los servicios de Alibaba Cloud por su nombre comercial y entiende
+  cómo se usan en redes, cómputo, almacenamiento, bases de datos, seguridad e
+  IA.
+slug: "glosario-aliyun"
+pubDatetime: 2026-12-09T00:00:00-06:00
+modDatetime: 2026-12-09T00:00:00-06:00
+lang: es
+featured: false
+draft: false
+tags:
+  - aliyun
+  - alibaba-cloud
+  - computacion-en-la-nube
+  - glosario
+timezone: "America/Mexico_City"
+license: "CC BY-NC-ND 4.0"
+licenseUrl: "https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode.es"
+---
+
+## Introducción
+
+Alibaba Cloud, conocida en China como Aliyun, nombra sus servicios con siglas
+que a veces coinciden con las de otros proveedores y significan otra cosa. ECS,
+por ejemplo, es una máquina virtual en Alibaba Cloud, mientras que en AWS la
+misma sigla designa un servicio de contenedores. Algunos productos, además,
+cambiaron de nombre y siguen apareciendo con el anterior en la documentación,
+como SMQ, antes MNS.
+
+Las entradas están agrupadas por función, desde el cómputo y las redes hasta la
+analítica y la migración. Cada una da el nombre completo del servicio, explica
+qué problema resuelve y muestra un ejemplo de uso. El glosario cubre los
+servicios de uso más frecuente en cada área. Los proveedores agregan, renombran
+y retiran servicios con frecuencia, así que este glosario puede quedar
+desfasado. La fuente de verdad es el <a
+href="https://www.alibabacloud.com/en/product" target="_blank">catálogo oficial
+de Alibaba Cloud</a>.
+
+Los glosarios de [AWS](/es/posts/2026/12/glosario-aws), [Microsoft
+Azure](/es/posts/2026/12/glosario-azure) y [Google
+Cloud](/es/posts/2026/12/glosario-gcp) siguen el mismo orden de secciones. Para
+encontrar el servicio equivalente en otra nube, consulta la [comparación de
+servicios](/es/posts/2026/12/comparacion-servicios-cloud).
+
+---
+
+## Tabla de contenido
+
+---
+
+## Cómputo y contenedores
+
+### ECS (Elastic Compute Service) — Máquinas virtuales
+
+Proporciona instancias en las que puedes instalar un servidor web, un entorno de
+ejecución o software que necesita acceso al sistema operativo. Eliges la imagen,
+la capacidad de cómputo y los discos. La administración del sistema invitado,
+incluidas sus actualizaciones, queda a tu cargo.
+
+### Auto Scaling (ESS) — Escalamiento automático de máquinas virtuales
+
+Ajusta el número de instancias ECS de un grupo de escalamiento según reglas
+programadas o métricas de Cloud Monitor. Puedes agregar servidores antes de una
+campaña de ventas y retirarlos al terminar. El grupo también reemplaza las
+instancias que dejan de estar en buen estado.
+
+### ACK (Container Service for Kubernetes) — Kubernetes administrado
+
+Ejecuta cargas de Kubernetes con un plano de control administrado en las
+modalidades que ofrece el servicio. Úsalo cuando ya tienes despliegues,
+servicios y otras definiciones de Kubernetes y quieres integrarlos con redes,
+discos y balanceadores de Alibaba Cloud.
+
+### ECI (Elastic Container Instance) — Contenedores sin administrar servidores
+
+Ejecuta contenedores sin que administres servidores ni un clúster. Puedes lanzar
+una instancia para una tarea puntual o integrarla con ACK como nodo virtual para
+absorber picos de carga. Se cobra por los recursos que usa el contenedor
+mientras se ejecuta.
+
+### FC (Function Compute) — Funciones sin servidor
+
+Ejecuta una función cuando llega una solicitud HTTP o se produce un evento
+compatible. Por ejemplo, puedes generar una miniatura después de que alguien
+suba una imagen a OSS. Alibaba Cloud se encarga del aprovisionamiento y escala
+la capacidad de ejecución según la configuración de la función.
+
+### SAE (Serverless App Engine) — Alojamiento de aplicaciones administrado
+
+Aloja aplicaciones web y microservicios con despliegues y escalamiento
+administrados. Puedes publicar una imagen de contenedor y mantener el servicio
+accesible durante varias revisiones de la aplicación, con la infraestructura
+subyacente a cargo del proveedor.
+
+Además de imágenes, SAE acepta paquetes de código, como archivos JAR o WAR. Por
+eso también cumple el papel de plataformas como AWS Elastic Beanstalk o Azure
+App Service.
+
+### ACR (Container Registry) — Registro de imágenes de contenedor
+
+Almacena y distribuye imágenes a partir de repositorios con permisos de acceso.
+Un proceso de integración continua puede publicar una versión y después
+desplegar esa misma imagen en un clúster ACK o en otra plataforma de ejecución
+compatible.
+
+## Redes y entrega de contenido
+
+### VPC (Virtual Private Cloud) — Red virtual privada
+
+Delimita una red en la que defines rangos de direcciones, tablas de rutas y
+segmentos llamados _vSwitches_. Puedes separar los servidores que reciben
+tráfico de los componentes internos y controlar las rutas entre esos segmentos.
+
+### ALB (Application Load Balancer) — Balanceo de tráfico HTTP y HTTPS
+
+Es la opción de Server Load Balancer para distribuir solicitudes web entre
+varios destinos. Puedes dirigir solicitudes a distintos servicios según el
+dominio o la ruta y usar comprobaciones de estado para evitar enviar tráfico a
+destinos que no responden correctamente.
+
+### NLB (Network Load Balancer) — Balanceo TCP y UDP
+
+Es la opción de Server Load Balancer para la capa de transporte. Distribuye
+conexiones TCP y UDP entre servidores y está pensado para volúmenes altos de
+conexiones. Puedes usarlo para servicios que no hablan HTTP, como bases de
+datos, juegos o dispositivos IoT.
+
+### Alibaba Cloud CDN — Distribución de contenido
+
+Coloca copias de recursos como imágenes, hojas de estilo o archivos descargables
+en nodos de borde. Al atender desde la caché las solicitudes que correspondan,
+reduce la latencia para públicos distantes y el trabajo que llega al servidor de
+origen.
+
+### Alibaba Cloud DNS — Resolución de nombres de dominio
+
+Publica registros que relacionan un dominio con direcciones, alias o servidores
+de correo. El servicio también abarca resolución privada, que permite usar
+nombres internos para acceder a recursos dentro de redes autorizadas.
+
+### NAT Gateway — Traducción de direcciones de red
+
+En su modalidad de Internet, permite que instancias con direcciones privadas
+inicien conexiones salientes compartiendo una o más direcciones públicas
+mediante SNAT. Es útil, por ejemplo, para descargar actualizaciones desde
+subredes privadas sin asignar una IP pública a cada máquina.
+
+### Cloud Firewall — Firewall de red administrado
+
+Controla desde una consola central el tráfico entre Internet y tus recursos,
+entre VPC y hacia el exterior. Puedes definir políticas de acceso, detectar
+intrusiones y ver qué puertos y direcciones están expuestos públicamente.
+
+### Express Connect — Enlace privado con redes externas
+
+Conecta un centro de datos u otra red externa con Alibaba Cloud a través de
+circuitos privados y el enrutamiento correspondiente. Es una opción para
+integraciones híbridas con intercambio frecuente de datos o requisitos de
+conectividad más predecible.
+
+### VPN Gateway — Conexiones cifradas entre redes
+
+Establece túneles IPsec para enlazar una VPC con otra red a través de una
+infraestructura IP. Puedes usarlo para comunicar una oficina con recursos
+privados o como ruta de respaldo de una conexión dedicada.
+
+### PrivateLink — Acceso privado a servicios
+
+Conecta una VPC con servicios de Alibaba Cloud o con servicios publicados por
+otras cuentas mediante puntos de conexión privados. El consumidor llega al
+servicio con direcciones internas y sin abrir la red completa del proveedor.
+
+### CEN (Cloud Enterprise Network) — Interconexión de redes
+
+Conecta VPC de distintas regiones y redes locales mediante routers de tránsito
+(_transit routers_). En lugar de configurar un enlace por cada par de redes,
+conectas cada una a CEN. Las tablas de rutas controlan qué tráfico puede
+circular entre ellas.
+
+## Almacenamiento
+
+### OSS (Object Storage Service) — Almacenamiento de objetos
+
+Guarda objetos identificados por una clave dentro de contenedores llamados
+_buckets_. Se accede a ellos mediante una API, lo que encaja con respaldos,
+multimedia y datos para análisis. Las clases de almacenamiento y las reglas de
+ciclo de vida permiten adaptar el costo a la frecuencia de acceso.
+
+### EBS (Elastic Block Storage) — Almacenamiento en bloques
+
+Proporciona discos en la nube para instancias ECS. El sistema operativo los
+utiliza como volúmenes de arranque o de datos. Puedes elegir un tipo de disco
+según el rendimiento de entrada y salida que requiera la carga y crear
+instantáneas para conservar puntos de recuperación.
+
+### File Storage NAS — Sistemas de archivos compartidos
+
+Ofrece sistemas de archivos que varios clientes autorizados pueden montar con
+protocolos como NFS o SMB, según la modalidad. Es útil para aplicaciones que
+esperan acceder a los datos mediante rutas de archivos y compartir un directorio
+entre varios servidores.
+
+### Cloud Backup — Respaldos y recuperación ante desastres
+
+Respalda instancias ECS, bases de datos, datos de OSS y NAS, y servidores
+locales desde una sola consola. Los respaldos se guardan en bóvedas, y las
+políticas definen la frecuencia, la retención y la réplica a otra región.
+
+## Bases de datos y caché
+
+### ApsaraDB RDS (Relational Database Service) — Bases relacionales administradas
+
+Proporciona instancias de motores como MySQL, PostgreSQL o SQL Server. Alibaba
+Cloud opera la infraestructura y ofrece funciones como respaldos y alta
+disponibilidad según la edición. Sigues diseñando el esquema, los índices y las
+consultas de la aplicación.
+
+### PolarDB — Base relacional nativa de la nube
+
+Es una base relacional compatible con MySQL y PostgreSQL que separa el cómputo
+del almacenamiento. Las réplicas de lectura comparten el mismo almacenamiento,
+de modo que puedes agregarlas sin copiar los datos. También existen una edición
+compatible con Oracle y una edición distribuida.
+
+### Tablestore — Base de datos NoSQL de columnas anchas
+
+Organiza la información en tablas con claves primarias y atributos flexibles.
+Sirve para acceder a grandes conjuntos de datos mediante patrones conocidos,
+como recuperar los registros de un dispositivo por identificador y rango de
+tiempo. El orden de los campos de la clave afecta las consultas que puedes hacer
+de manera eficiente.
+
+### ApsaraDB for MongoDB — Base de documentos compatible con MongoDB
+
+Ofrece instancias administradas de MongoDB con respaldos, monitoreo y alta
+disponibilidad mediante conjuntos de réplicas. Puedes elegir una arquitectura
+fragmentada (_sharding_) cuando los datos o el tráfico superan la capacidad de
+un solo conjunto.
+
+### Tair (Redis OSS-Compatible) — Caché y base de datos en memoria
+
+Ofrece instancias compatibles con Redis para mantener en memoria datos que se
+consultan con frecuencia, como sesiones o resultados de consultas. La edición y
+la topología influyen en la disponibilidad, la capacidad y las funciones de
+persistencia a las que puedes recurrir.
+
+## Integración y mensajería
+
+### SMQ (Simple Message Queue, antes MNS) — Colas y temas de mensajes
+
+Permite que un productor deje un mensaje en una cola y que otro proceso lo
+recoja para atenderlo de forma asíncrona. Por ejemplo, una API puede encolar una
+exportación y responder de inmediato, mientras un proceso independiente genera
+el archivo.
+
+SMQ también ofrece un modelo de temas. Un mensaje publicado en un tema se
+entrega a varios suscriptores, como colas de SMQ o puntos de conexión HTTP, para
+que cada uno reaccione al mismo evento.
+
+### EventBridge — Enrutamiento de eventos
+
+Recibe eventos de servicios y aplicaciones y usa reglas para filtrarlos y
+entregarlos a destinos compatibles. Así puedes dirigir a distintos consumidores
+los eventos que corresponden a cada uno, como cambios de estado que deben
+activar una función.
+
+### ApsaraMQ for Kafka — Flujos de eventos con Apache Kafka
+
+Administra clústeres de Kafka, donde los productores escriben en temas
+particionados y los consumidores avanzan a su propio ritmo. Es adecuado para
+telemetría o integraciones que necesitan conservar temporalmente el flujo y
+permitir que varios consumidores lo lean de forma independiente.
+
+### Cloud-native API Gateway — Publicación y control de API
+
+Actúa como punto de entrada para las API de una aplicación. Puedes definir rutas
+hacia distintos servicios y aplicar políticas de autenticación, control de
+tráfico y observabilidad en la pasarela.
+
+### CloudFlow (antes Serverless Workflow) — Orquestación de flujos de trabajo
+
+Coordina tareas distribuidas entre funciones, API de servicios de la nube,
+máquinas virtuales y contenedores. Los flujos se describen con Flow Definition
+Language (FDL) y combinan pasos secuenciales, condicionales y paralelos. Si un
+paso falla, CloudFlow aplica la política de reintentos o ejecuta el manejador de
+errores que definiste.
+
+## Seguridad y observabilidad
+
+### RAM (Resource Access Management) — Identidades y permisos
+
+Administra usuarios, roles y políticas que determinan qué acciones puede
+realizar cada identidad sobre los recursos de Alibaba Cloud. Por ejemplo, puedes
+asignar a una función un rol con permiso de lectura sobre un _bucket_ específico
+de OSS.
+
+### Bastionhost — Acceso administrado a servidores
+
+Centraliza el acceso de operación a servidores y bases de datos mediante un
+bastión administrado. Controla qué usuario puede entrar a qué recurso y graba
+las sesiones para auditarlas después.
+
+### KMS (Key Management Service) — Administración de claves criptográficas
+
+Administra el ciclo de vida y el uso de claves para operaciones como el cifrado
+de datos. Permite controlar por políticas qué identidades pueden usar una clave
+y habilitar integraciones con servicios de la nube según el caso.
+
+### Secrets Manager de KMS — Administración de secretos
+
+Guarda credenciales y otros valores confidenciales para que las aplicaciones
+autorizadas los recuperen cuando los necesiten. Puedes centralizar el acceso y,
+para los secretos compatibles, automatizar su rotación.
+
+### Certificate Management Service — Certificados TLS
+
+Permite comprar, solicitar, desplegar y renovar certificados SSL emitidos por
+autoridades reconocidas. Desde la consola puedes desplegar el certificado en
+servicios como ALB, NLB, WAF o Alibaba Cloud CDN. También ofrece una autoridad
+certificadora privada (PCA) para certificados de uso interno.
+
+### WAF (Web Application Firewall) — Protección de aplicaciones web
+
+Inspecciona solicitudes HTTP y HTTPS para aplicar reglas contra patrones de
+ataque y tráfico no deseado. Se sitúa delante de aplicaciones publicadas y
+permite ajustar las reglas a las características del tráfico que estas reciben.
+
+### Anti-DDoS — Protección contra ataques DDoS
+
+Anti-DDoS Basic protege sin costo los recursos con dirección IP pública frente a
+ataques en las capas de red y de transporte. Las ediciones de pago, como
+Anti-DDoS Origin y Anti-DDoS Proxy, amplían la capacidad de mitigación. Para
+ataques en la capa de aplicación, como las inundaciones HTTP, se requiere una
+edición de pago o el WAF.
+
+### Cloud Monitor — Métricas, alertas y paneles
+
+Recopila indicadores de los recursos y los presenta en paneles. Puedes fijar
+umbrales de alerta para seguir, por ejemplo, el uso de CPU de un grupo de
+instancias o detectar un aumento en la latencia de un servicio.
+
+### SLS (Simple Log Service) — Recolección y análisis de registros
+
+Centraliza registros de aplicaciones e infraestructura para buscarlos,
+agruparlos y analizarlos. Puedes indexar campos como el código de respuesta o el
+nombre del servicio para investigar en qué componentes se concentra un error.
+
+### ARMS (Application Real-Time Monitoring Service) — Monitoreo de aplicaciones y trazas
+
+Supervisa aplicaciones con trazas distribuidas y métricas. Puedes seguir una
+solicitud entre microservicios e identificar qué llamada a la base de datos la
+retrasa.
+
+### Security Center — Detección de amenazas y postura de seguridad
+
+Inventaría los activos, detecta vulnerabilidades y configuraciones inseguras, y
+protege servidores y contenedores frente a amenazas como el _ransomware_ o la
+minería maliciosa. Cubre cargas en Alibaba Cloud, en otras nubes y en centros de
+datos locales. Algunas funciones dependen de la edición contratada.
+
+### ActionTrail — Auditoría de operaciones
+
+Registra las operaciones realizadas sobre los recursos de la cuenta desde la
+consola, la API o los SDK. Cada evento indica quién hizo la operación, cuándo y
+con qué resultado. Puedes enviar los eventos a OSS o a SLS para conservarlos más
+tiempo y analizarlos.
+
+## Administración y automatización
+
+### ROS (Resource Orchestration Service) — Infraestructura como código
+
+Crea recursos a partir de plantillas en JSON o YAML que declaran instancias,
+redes y bases de datos junto con sus dependencias. Cada plantilla se despliega
+como una pila, que puedes actualizar mediante conjuntos de cambios. ROS también
+admite plantillas de Terraform.
+
+### Resource Directory — Organización de cuentas
+
+Organiza varias cuentas de Alibaba Cloud en una jerarquía con una cuenta de
+administración. Puedes centralizar la facturación y aplicar políticas de control
+a las cuentas miembro. Estas políticas restringen permisos, pero no los otorgan.
+
+### Cloud Config — Registro de configuración y cumplimiento
+
+Registra la configuración de los recursos y sus cambios, y los evalúa con reglas
+administradas o propias. Cuando un recurso no cumple, puede ejecutar una
+corrección automática. Un cambio que se revierte en menos de diez minutos puede
+no quedar registrado.
+
+### OOS (CloudOps Orchestration Service) — Automatización de operaciones
+
+Automatiza tareas de operación sobre ECS, RDS, SLB y VPC mediante plantillas que
+definen los pasos, su orden y sus parámetros. Puedes, por ejemplo, reiniciar
+instancias por lotes con una plantilla reutilizable. El servicio no tiene costo,
+aunque sí lo tienen los recursos que crea.
+
+### Alibaba Cloud DevOps Flow — Integración y entrega continuas
+
+Construye canalizaciones de integración y entrega continuas con entornos de
+compilación preconfigurados. Las etapas pueden compilar, ejecutar pruebas y
+desplegar en servicios como SAE. En el sitio internacional, Alibaba Cloud DevOps
+ofrece los módulos Codeup, Flow y Packages.
+
+## Analítica e inteligencia artificial
+
+### MaxCompute — Almacén de datos para analítica
+
+Almacena y procesa conjuntos de datos grandes para consultas analíticas y
+transformaciones por lotes. Puedes cargar datos de diversas fuentes y ejecutar
+SQL para preparar históricos, agregar resultados o alimentar reportes.
+
+### EMR (E-MapReduce) — Procesamiento distribuido de datos
+
+Administra entornos para herramientas como Apache Spark. Puedes ejecutar
+transformaciones sobre grandes volúmenes de datos, leer archivos desde OSS y
+escribir los resultados para que otros procesos los consuman.
+
+### Realtime Compute for Apache Flink — Procesamiento de flujos
+
+Ejecuta trabajos administrados de Apache Flink para procesar eventos en tiempo
+real. Puedes escribir la lógica en SQL o en Java, leer de ApsaraMQ for Kafka y
+escribir los resultados en MaxCompute u otros destinos.
+
+### DataWorks — Integración y desarrollo de datos
+
+Reúne la integración de datos entre fuentes, el desarrollo de transformaciones y
+la programación de tareas. Puedes sincronizar una base transaccional con
+MaxCompute y encadenar los trabajos que preparan los datos para el análisis.
+
+### Quick BI — Inteligencia de negocios
+
+Crea paneles y reportes a partir de fuentes como MaxCompute, bases relacionales
+o archivos. Los usuarios de negocio pueden explorar los datos con filtros y
+compartir los reportes dentro de la organización.
+
+### PAI (Platform for AI) — Desarrollo y despliegue de modelos
+
+Ofrece entornos de trabajo, recursos de entrenamiento y opciones para publicar
+modelos como servicios de inferencia. Permite organizar experimentos y asignar
+cómputo de acuerdo con la fase del proyecto, desde la exploración hasta la
+ejecución del modelo.
+
+### Alibaba Cloud Model Studio — Acceso a modelos de IA generativa
+
+Da acceso por API a modelos como los de la familia Qwen y ofrece herramientas
+para integrarlos en aplicaciones. El catálogo y las opciones de despliegue
+dependen de la región y del modelo.
+
+## Migración
+
+### DTS (Data Transmission Service) — Migración y sincronización de bases de datos
+
+Migra datos entre bases de datos y los mantiene sincronizados mientras la
+aplicación sigue en funcionamiento. Admite motores relacionales y NoSQL, y
+migraciones entre motores distintos. También sirve para alimentar sistemas
+analíticos con los cambios de una base transaccional.
+
+### SMC (Server Migration Center) — Migración de servidores
+
+Migra servidores físicos, máquinas virtuales y servidores de otras nubes hacia
+instancias ECS. Replica los discos de origen y permite sincronizar los cambios
+antes del corte definitivo.
+
+## Dispositivos y escritorios virtuales
+
+### IoT Platform — Conexión de dispositivos
+
+Conecta dispositivos que mantienen una conexión MQTT y publican datos en temas.
+Tu servidor puede enviarles comandos mediante una API HTTPS. Las reglas de
+reenvío llevan los datos a servicios como ApsaraDB RDS, Tablestore o Function
+Compute.
+
+### EDS (Elastic Desktop Service) — Escritorios virtuales
+
+Entrega escritorios en la nube a los que los usuarios se conectan desde clientes
+o navegadores. La organización administra las imágenes y las políticas de
+seguridad desde una consola central, y los datos permanecen en la nube.
+
+## Fuentes verificadas
+
+- Alibaba Cloud. (s. f.). <a href="https://www.alibabacloud.com/help/en" target="_blank"><em>Alibaba Cloud documentation</em></a>.
+- Alibaba Cloud. (2026, 27 de noviembre). <a href="https://www.alibabacloud.com/en/product/product-mapping?_p_lc=1" target="_blank"><em>Alibaba Cloud services migration guide</em></a>.
+- Alibaba Cloud. (s. f.). <a href="https://www.alibabacloud.com/help/en/nas/product-overview/comparison-of-nas-oss-and-ebs" target="_blank"><em>How to choose between NAS, OSS, and EBS</em></a>.
+- Alibaba Cloud. (s. f.). <a href="https://www.alibabacloud.com/help/en/tablestore/table-store-service/product-overview/what-is-tablestore" target="_blank"><em>What is Tablestore?</em></a>.
+- Alibaba Cloud. (s. f.). <a href="https://www.alibabacloud.com/help/en/mns/product-overview/what-is-mns" target="_blank"><em>What is Alibaba Cloud Simple Message Queue (formerly MNS)?</em></a>.
+- Alibaba Cloud. (s. f.). <a href="https://www.alibabacloud.com/help/en/kms/key-management-service/product-overview/what-is-key-management-service-1" target="_blank"><em>What is Key Management Service</em></a>.
+- Alibaba Cloud. (s. f.). <a href="https://www.alibabacloud.com/help/en/pai/product-overview/what-is-machine-learning-platform-for-ai/" target="_blank"><em>What is Alibaba Cloud Platform for AI (PAI)?</em></a>.
+- Alibaba Cloud. (s. f.). <a href="https://www.alibabacloud.com/help/en/model-studio/faq-about-alibaba-cloud-model-studio" target="_blank"><em>FAQ: Alibaba Cloud Model Studio</em></a>.
+- Alibaba Cloud. (s. f.). <a href="https://www.alibabacloud.com/help/en/auto-scaling/product-overview/what-is-auto-scaling" target="_blank"><em>What is Auto Scaling?</em></a>.
+- Alibaba Cloud. (s. f.). <a href="https://www.alibabacloud.com/help/en/slb/network-load-balancer/product-overview/what-is-nlb" target="_blank"><em>What is NLB?</em></a>.
+- Alibaba Cloud. (s. f.). <a href="https://www.alibabacloud.com/help/en/privatelink/what-is-a-private-network-connection" target="_blank"><em>What is PrivateLink?</em></a>.
+- Alibaba Cloud. (s. f.). <a href="https://www.alibabacloud.com/help/en/cen/product-overview/what-is-cen" target="_blank"><em>What is Cloud Enterprise Network?</em></a>.
+- Alibaba Cloud. (s. f.). <a href="https://www.alibabacloud.com/help/en/cloud-backup/product-overview/what-is-hbr" target="_blank"><em>What is Cloud Backup</em></a>.
+- Alibaba Cloud. (s. f.). <a href="https://www.alibabacloud.com/help/en/serverless-workflow/latest/what-is-cloudflow" target="_blank"><em>What is CloudFlow?</em></a>.
+- Alibaba Cloud. (s. f.). <a href="https://www.alibabacloud.com/help/en/ssl-certificate/product-overview/what-is-certificate-management-service" target="_blank"><em>What is Certificate Management Service?</em></a>.
+- Alibaba Cloud. (s. f.). <a href="https://www.alibabacloud.com/help/en/anti-ddos/basic-ddos-protection/product-overview/what-is-anti-ddos-basic" target="_blank"><em>What is Anti-DDoS Basic?</em></a>.
+- Alibaba Cloud. (s. f.). <a href="https://www.alibabacloud.com/help/en/security-center/product-overview/what-is-security-center" target="_blank"><em>What is Security Center</em></a>.
+- Alibaba Cloud. (s. f.). <a href="https://www.alibabacloud.com/help/en/actiontrail/product-overview/what-is-actiontrail" target="_blank"><em>ActionTrail</em></a>.
+- Alibaba Cloud. (s. f.). <a href="https://www.alibabacloud.com/help/en/ros/product-overview/what-is-ros" target="_blank"><em>What is ROS?</em></a>.
+- Alibaba Cloud. (s. f.). <a href="https://www.alibabacloud.com/help/en/dataworks/product-overview/what-is-dataworks" target="_blank"><em>What is DataWorks</em></a>.
+- Alibaba Cloud. (s. f.). <a href="https://www.alibabacloud.com/help/en/quick-bi/product-overview/product-introduction" target="_blank"><em>Quick BI: Product introduction</em></a>.
+- Alibaba Cloud. (s. f.). <a href="https://www.alibabacloud.com/help/en/eci/product-overview/what-is-elastic-container-instance" target="_blank"><em>What is Elastic Container Instance?</em></a>.
+- Alibaba Cloud. (s. f.). <a href="https://www.alibabacloud.com/help/en/cloud-firewall/product-overview/what-is-cloud-firewall" target="_blank"><em>What is Cloud Firewall</em></a>.
+- Alibaba Cloud. (s. f.). <a href="https://www.alibabacloud.com/help/en/polardb/product-overview/" target="_blank"><em>Cloud-native database PolarDB</em></a>.
+- Alibaba Cloud. (s. f.). <a href="https://www.alibabacloud.com/help/en/mongodb/product-overview/what-is-apsaradb-for-mongodb" target="_blank"><em>What is ApsaraDB for MongoDB?</em></a>.
+- Alibaba Cloud. (s. f.). <a href="https://www.alibabacloud.com/help/en/bastion-host/latest/what-is-bastionhost" target="_blank"><em>What is Bastionhost</em></a>.
+- Alibaba Cloud. (s. f.). <a href="https://www.alibabacloud.com/help/en/arms/product-overview/what-is-arms" target="_blank"><em>What is ARMS?</em></a>.
+- Alibaba Cloud. (s. f.). <a href="https://www.alibabacloud.com/help/en/resource-management/resource-directory/product-overview/resource-directory-overview" target="_blank"><em>What is Resource Directory?</em></a>.
+- Alibaba Cloud. (s. f.). <a href="https://www.alibabacloud.com/help/en/cloud-config/latest/what-is-cloud-config" target="_blank"><em>What is Cloud Config?</em></a>.
+- Alibaba Cloud. (s. f.). <a href="https://www.alibabacloud.com/help/en/oos/product-overview/introduction-to-oos" target="_blank"><em>What is CloudOps Orchestration Service?</em></a>.
+- Alibaba Cloud. (s. f.). <a href="https://www.alibabacloud.com/help/en/yunxiao/what-is-cloud-effect-pipeline-flow" target="_blank"><em>What is a pipeline</em></a>.
+- Alibaba Cloud. (s. f.). <a href="https://www.alibabacloud.com/help/en/flink/product-overview/what-is-alibaba-cloud-realtime-compute-for-apache-flink" target="_blank"><em>What is Realtime Compute for Apache Flink?</em></a>.
+- Alibaba Cloud. (s. f.). <a href="https://www.alibabacloud.com/help/en/dts/product-overview/what-is-dts" target="_blank"><em>What is Data Transmission Service (DTS)</em></a>.
+- Alibaba Cloud. (s. f.). <a href="https://www.alibabacloud.com/help/en/smc/product-overview/what-is-smc" target="_blank"><em>What is Server Migration Center</em></a>.
+- Alibaba Cloud. (s. f.). <a href="https://www.alibabacloud.com/help/en/iot/product-overview/what-is-iot-platform" target="_blank"><em>What is IoT Platform?</em></a>.
+- Alibaba Cloud. (s. f.). <a href="https://www.alibabacloud.com/help/en/wuying-workspace/product-overview/what-is-wuying-workspace" target="_blank"><em>What is Elastic Desktop Service (EDS) Enterprise?</em></a>.

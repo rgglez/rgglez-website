@@ -1,0 +1,196 @@
+---
+title: "Equivalencias entre servicios de cloud computing."
+description: >-
+  Compara los servicios de Alibaba Cloud, AWS, Microsoft Azure y Google Cloud
+  por su función y reconoce diferencias clave antes de migrar una carga.
+slug: "comparacion-servicios-cloud"
+pubDatetime: 2026-12-09T00:00:00-06:00
+modDatetime: 2026-12-09T00:00:00-06:00
+lang: es
+featured: true
+draft: false
+tags:
+  - alibaba-cloud
+  - aws
+  - azure
+  - google-cloud
+  - computacion-en-la-nube
+timezone: "America/Mexico_City"
+license: "CC BY-NC-ND 4.0"
+licenseUrl: "https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode.es"
+---
+
+## Introducción
+
+Los glosarios de esta serie describen por separado los servicios de [Alibaba
+Cloud](/es/posts/2026/12/glosario-aliyun),
+[AWS](/es/posts/2026/12/glosario-aws), [Microsoft
+Azure](/es/posts/2026/12/glosario-azure) y [Google
+Cloud](/es/posts/2026/12/glosario-gcp). Este artículo los cruza. Cada fila de la
+tabla reúne los servicios de los cuatro proveedores que cumplen la misma función
+en una arquitectura.
+
+La tabla sirve para dos tareas. La primera es leer un diagrama hecho para una
+nube que no conoces. La segunda es planear una migración, porque te indica dónde
+empezar a buscar el servicio de destino.
+
+Una equivalencia no garantiza compatibilidad. Si llevas una función de AWS
+Lambda a Function Compute, el patrón de ejecución se conserva, pero tendrás que
+adaptar el formato de los eventos, la identidad con la que se ejecuta y los
+límites de la plataforma. Después de la tabla se describen las diferencias que
+más afectan una migración.
+
+---
+
+## Tabla de contenido
+
+---
+
+## Tabla de equivalencias
+
+Cada fila reúne servicios o capacidades que atienden una necesidad similar. Las
+filas siguen el orden de las secciones de los glosarios. Tres guiones marcan los
+casos en que los catálogos consultados carecen de un equivalente directo para la
+función específica de la fila.
+
+| Alibaba Cloud (Aliyun)                          | Amazon Web Services (AWS)                           | Microsoft Azure                                 | Google Cloud (GCP)                                |
+| ----------------------------------------------- | --------------------------------------------------- | ----------------------------------------------- | ------------------------------------------------- |
+| Elastic Compute Service (ECS)                   | Amazon EC2                                          | Azure Virtual Machines                          | Compute Engine                                    |
+| Auto Scaling (ESS)                              | Amazon EC2 Auto Scaling                             | Azure Virtual Machine Scale Sets                | Autoscaler de Compute Engine                      |
+| Container Service for Kubernetes (ACK)          | Amazon EKS                                          | Azure Kubernetes Service (AKS)                  | Google Kubernetes Engine (GKE)                    |
+| Elastic Container Instance (ECI)                | AWS Fargate                                         | Azure Container Instances                       | GKE Autopilot                                     |
+| Function Compute (FC)                           | AWS Lambda                                          | Azure Functions                                 | Cloud Run functions                               |
+| Serverless App Engine (SAE)                     | Amazon ECS Express Mode                             | Azure Container Apps                            | Cloud Run                                         |
+| Serverless App Engine (SAE)                     | AWS Elastic Beanstalk                               | Azure App Service                               | App Engine                                        |
+| {"---"}                                         | AWS Batch                                           | Azure Batch                                     | Batch                                             |
+| Container Registry (ACR)                        | Amazon ECR                                          | Azure Container Registry (ACR)                  | Artifact Registry                                 |
+| Virtual Private Cloud (VPC)                     | Amazon VPC                                          | Azure Virtual Network (VNet)                    | Virtual Private Cloud (VPC)                       |
+| Application Load Balancer (ALB)                 | Application Load Balancer de Elastic Load Balancing | Azure Application Gateway                       | Application Load Balancer de Cloud Load Balancing |
+| Network Load Balancer (NLB)                     | Network Load Balancer de Elastic Load Balancing     | Azure Load Balancer                             | Network Load Balancer de Cloud Load Balancing     |
+| Alibaba Cloud CDN                               | Amazon CloudFront                                   | Azure Front Door                                | Cloud CDN                                         |
+| Alibaba Cloud DNS                               | Amazon Route 53                                     | Azure DNS                                       | Cloud DNS                                         |
+| NAT Gateway                                     | NAT Gateway de Amazon VPC                           | Azure NAT Gateway                               | Cloud NAT                                         |
+| Cloud Firewall                                  | AWS Network Firewall                                | Azure Firewall                                  | Cloud NGFW                                        |
+| Express Connect                                 | AWS Direct Connect                                  | Azure ExpressRoute                              | Cloud Interconnect                                |
+| VPN Gateway                                     | AWS Site-to-Site VPN                                | Azure VPN Gateway                               | Cloud VPN                                         |
+| PrivateLink                                     | AWS PrivateLink                                     | Azure Private Link                              | Private Service Connect                           |
+| Cloud Enterprise Network (CEN)                  | AWS Transit Gateway                                 | Azure Virtual WAN                               | Network Connectivity Center                       |
+| Object Storage Service (OSS)                    | Amazon S3                                           | Azure Blob Storage                              | Cloud Storage                                     |
+| Elastic Block Storage (EBS)                     | Amazon EBS                                          | Azure Managed Disks                             | Hyperdisk y Persistent Disk                       |
+| File Storage NAS                                | Amazon EFS                                          | Azure Files                                     | Filestore                                         |
+| Cloud Backup                                    | AWS Backup                                          | Azure Backup                                    | Backup and DR Service                             |
+| ApsaraDB RDS                                    | Amazon RDS                                          | Azure Database for PostgreSQL                   | Cloud SQL                                         |
+| PolarDB                                         | Amazon Aurora                                       | Azure HorizonDB (vista previa)                  | AlloyDB for PostgreSQL                            |
+| Tablestore                                      | Amazon DynamoDB                                     | Azure Cosmos DB for NoSQL                       | Firestore                                         |
+| ApsaraDB for MongoDB                            | Amazon DocumentDB                                   | Azure DocumentDB                                | Firestore con compatibilidad con MongoDB          |
+| Tair (Redis OSS-Compatible)                     | Amazon ElastiCache                                  | Azure Managed Redis                             | Memorystore                                       |
+| Simple Message Queue (SMQ)                      | Amazon SQS                                          | Azure Service Bus                               | Cloud Tasks                                       |
+| Simple Message Queue (SMQ), temas               | Amazon SNS                                          | Azure Service Bus (temas)                       | Pub/Sub                                           |
+| EventBridge                                     | Amazon EventBridge                                  | Azure Event Grid                                | Eventarc                                          |
+| ApsaraMQ for Kafka                              | Amazon MSK                                          | Azure Event Hubs (protocolo de Kafka)           | Managed Service for Apache Kafka                  |
+| Cloud-native API Gateway                        | Amazon API Gateway                                  | Azure API Management                            | Apigee                                            |
+| CloudFlow                                       | AWS Step Functions                                  | Azure Logic Apps                                | Workflows                                         |
+| Resource Access Management (RAM)                | AWS IAM                                             | Microsoft Entra ID y Azure RBAC                 | IAM                                               |
+| Bastionhost                                     | AWS Systems Manager Session Manager                 | Azure Bastion                                   | Identity-Aware Proxy (IAP)                        |
+| {"---"}                                         | Amazon Cognito                                      | Microsoft Entra External ID                     | Identity Platform                                 |
+| Key Management Service (KMS)                    | AWS KMS                                             | Azure Key Vault                                 | Cloud KMS                                         |
+| Secrets Manager de KMS                          | AWS Secrets Manager                                 | Azure Key Vault Secrets                         | Secret Manager                                    |
+| Certificate Management Service                  | AWS Certificate Manager (ACM)                       | Azure Key Vault Certificates                    | Certificate Manager                               |
+| Web Application Firewall (WAF)                  | AWS WAF                                             | Azure Web Application Firewall (WAF)            | Google Cloud Armor                                |
+| Anti-DDoS                                       | AWS Shield                                          | Azure DDoS Protection                           | Google Cloud Armor                                |
+| Cloud Monitor                                   | Amazon CloudWatch                                   | Azure Monitor                                   | Cloud Monitoring                                  |
+| Simple Log Service (SLS)                        | Amazon CloudWatch Logs                              | Azure Monitor Logs y Log Analytics              | Cloud Logging                                     |
+| Application Real-Time Monitoring Service (ARMS) | AWS X-Ray                                           | Application Insights                            | Cloud Trace                                       |
+| Security Center                                 | Amazon GuardDuty                                    | Microsoft Defender for Cloud                    | Security Command Center                           |
+| ActionTrail                                     | AWS CloudTrail                                      | Registro de actividad de Azure Monitor          | Cloud Audit Logs                                  |
+| Resource Orchestration Service (ROS)            | AWS CloudFormation                                  | Azure Resource Manager y Bicep                  | Infrastructure Manager                            |
+| Resource Directory                              | AWS Organizations                                   | Grupos de administración de Azure               | Resource Manager                                  |
+| Cloud Config                                    | AWS Config                                          | Azure Policy                                    | Organization Policy Service                       |
+| CloudOps Orchestration Service (OOS)            | AWS Systems Manager                                 | Azure Update Manager                            | VM Manager                                        |
+| Alibaba Cloud DevOps Flow                       | AWS CodePipeline y AWS CodeBuild                    | Azure Pipelines                                 | Cloud Build                                       |
+| MaxCompute                                      | Amazon Redshift                                     | Azure Synapse Analytics (grupo de SQL dedicado) | BigQuery                                          |
+| E-MapReduce (EMR)                               | Amazon EMR                                          | Azure Databricks                                | Managed Service for Apache Spark                  |
+| Realtime Compute for Apache Flink               | Amazon Managed Service for Apache Flink             | Azure Stream Analytics                          | Dataflow                                          |
+| DataWorks                                       | AWS Glue                                            | Azure Data Factory                              | Cloud Data Fusion                                 |
+| Quick BI                                        | AWS Quick Sight                                     | Microsoft Power BI                              | Looker                                            |
+| Platform for AI (PAI)                           | Amazon SageMaker AI                                 | Azure Machine Learning                          | Managed training en Gemini platform               |
+| Alibaba Cloud Model Studio                      | Amazon Bedrock                                      | Microsoft Foundry                               | Gemini platform                                   |
+| Data Transmission Service (DTS)                 | AWS DMS                                             | Azure Database Migration Service                | Database Migration Service                        |
+| Server Migration Center (SMC)                   | AWS Transform MGN                                   | Azure Catalyst                                  | Migrate to Virtual Machines                       |
+| IoT Platform                                    | AWS IoT Core                                        | Azure IoT Hub                                   | {"---"}                                           |
+| Elastic Desktop Service (EDS)                   | Amazon WorkSpaces                                   | Azure Virtual Desktop                           | {"---"}                                           |
+| {"---"}                                         | Amazon Braket                                       | Azure Quantum                                   | {"---"}                                           |
+
+## Diferencias que afectan una migración
+
+- **Funciones y contenedores.** Si tu aplicación solo ejecuta tareas en
+  respuesta a eventos, empieza por la fila de Lambda y Function Compute. Para
+  una API que ya distribuyes como imagen, revisa la fila de Cloud Run y Azure
+  Container Apps. Amazon ECS Express Mode ofrece una vía de despliegue para
+  contenedores web en AWS. El acceso a AWS App Runner se cerró a clientes nuevos
+  el 30 de abril de 2026.
+- **Bases relacionales y NoSQL.** La fila de bases relacionales toma PostgreSQL
+  como motor común. Azure ofrece otros motores como productos separados. La fila
+  de NoSQL compara bases con esquemas flexibles, incluidas bases de documentos y
+  de columnas anchas. Si migras una aplicación, revisa cómo cambian las claves,
+  los índices, las consultas y las garantías transaccionales.
+- **Bases PostgreSQL nativas de la nube.** Aurora, PolarDB y AlloyDB separan el
+  cómputo del almacenamiento y están disponibles de forma general. Azure
+  HorizonDB cumple la misma función, pero Microsoft lo publica en vista previa.
+  Confirma su estado antes de planear una migración a producción.
+- **Colas y flujos.** Cloud Tasks envía tareas al servicio que las ejecuta,
+  mientras que un consumidor de SQS solicita mensajes a la cola. Azure Event
+  Hubs ofrece un punto de conexión para el protocolo de Kafka, con diferencias
+  de compatibilidad respecto a los clústeres de Apache Kafka administrados.
+  Revisa el protocolo y las operaciones que efectivamente usa tu aplicación.
+- **Publicación y suscripción.** Amazon SNS y Pub/Sub son productos dedicados.
+  En Alibaba Cloud y Azure, la misma función la cubren los temas de SMQ y de
+  Service Bus, que conviven con las colas en un mismo servicio. Las tablas de
+  Google y Microsoft relacionan SNS con Firebase Cloud Messaging y Notification
+  Hubs cuando el destino son notificaciones móviles, un caso distinto del que
+  cubre esta fila.
+- **Identidades, claves y secretos.** En Azure, Entra ID autentica identidades y
+  Azure RBAC les asigna permisos sobre recursos. Key Vault reúne capacidades
+  para administrar claves y secretos. Alibaba Cloud también las ofrece dentro de
+  KMS, mientras que AWS y Google Cloud exponen productos separados para ambas
+  funciones.
+- **Certificados y protección DDoS.** Azure administra los certificados dentro
+  de Key Vault, junto con las claves y los secretos. Google Cloud Armor aparece
+  en dos filas porque sus políticas de seguridad reúnen el filtrado de
+  aplicaciones web y la mitigación de DDoS.
+- **Infraestructura como código.** CloudFormation, ROS y Bicep usan formatos de
+  plantilla propios, mientras que Infrastructure Manager ejecuta configuraciones
+  de Terraform. ROS también admite Terraform. Si tu equipo ya trabaja con
+  Terraform, conservarlo suele costar menos que traducir plantillas entre
+  formatos.
+- **Gobierno de cuentas.** AWS Config y Cloud Config registran configuraciones y
+  evalúan reglas sobre recursos que ya existen. Azure Policy y Organization
+  Policy Service, en cambio, también pueden impedir que se cree un recurso que
+  no cumple. Ten en cuenta que el Resource Manager de Google Cloud organiza la
+  jerarquía de recursos, mientras que Azure Resource Manager es la capa de
+  despliegue de Azure. Comparten nombre, pero no función.
+- **Servicios retirados o ausentes.** Alibaba Cloud programó el cierre
+  definitivo de Batch Compute para el 15 de mayo de 2026 y recomienda E-HPC
+  Instant Computing Service para enviar trabajos. Google Cloud retiró IoT Core y
+  no ofrece un servicio propio de escritorios virtuales, por eso esas filas
+  llevan guiones.
+- **Acceso a hardware cuántico.** La última fila compara ofertas que permiten
+  elegir dispositivos de distintos proveedores de hardware. Google Quantum
+  Computing Service permite acceder al hardware de Google con autorización
+  previa. Los guiones reflejan el alcance de esta comparación.
+
+## Fuentes verificadas
+
+- Alibaba Cloud. (2026, 27 de noviembre). <a href="https://www.alibabacloud.com/en/product/product-mapping?_p_lc=1" target="_blank"><em>Alibaba Cloud services migration guide</em></a>.
+- Amazon Web Services. (2026, 13 de noviembre). <a href="https://docs.aws.amazon.com/decision-guides/latest/decision-guides/modern-apps-strategy-on-aws-how-to-choose.html" target="_blank"><em>Choosing a modern application strategy</em></a>.
+- Amazon Web Services. (s. f.). <a href="https://docs.aws.amazon.com/braket/latest/developerguide/braket-devices.html" target="_blank"><em>Amazon Braket supported regions and devices</em></a>.
+- Google Cloud. (s. f.). <a href="https://docs.cloud.google.com/docs/get-started/aws-azure-gcp-service-comparison" target="_blank"><em>Compare AWS and Azure services to Google Cloud</em></a>.
+- Google Quantum AI. (s. f.). <a href="https://quantumai.google/cirq/google/access" target="_blank"><em>Access and authentication</em></a>.
+- Microsoft. (s. f.). <a href="https://learn.microsoft.com/en-us/azure/guidance/guidance-azure-for-aws-professionals-service-map" target="_blank"><em>Azure for AWS professionals</em></a>. Microsoft Learn.
+- Microsoft. (s. f.). <a href="https://learn.microsoft.com/en-us/azure/event-hubs/azure-event-hubs-apache-kafka-overview" target="_blank"><em>Apache Kafka protocol support in Azure Event Hubs</em></a>. Microsoft Learn.
+- Microsoft. (s. f.). <a href="https://learn.microsoft.com/en-us/azure/quantum/overview-azure-quantum" target="_blank"><em>What is Azure Quantum?</em></a>. Microsoft Learn.
+- Alibaba Cloud. (s. f.). <a href="https://www.alibabacloud.com/help/en/ros/product-overview/what-is-ros" target="_blank"><em>What is ROS?</em></a>.
+- Google Cloud. (s. f.). <a href="https://docs.cloud.google.com/infrastructure-manager/docs/overview" target="_blank"><em>Infrastructure Manager overview</em></a>.
+- Alibaba Cloud. (s. f.). <a href="https://www.alibabacloud.com/help/en/batchcompute/product-overview/batch-compute-discontinuation-and-migration-notice" target="_blank"><em>Batch Compute discontinuation and migration notice</em></a>.
+- Microsoft. (s. f.). <a href="https://learn.microsoft.com/en-us/azure/architecture/aws-professional/compute" target="_blank"><em>Compare AWS and Azure compute services</em></a>. Microsoft Learn.
+- Microsoft. (s. f.). <a href="https://learn.microsoft.com/en-us/azure/architecture/aws-professional/databases" target="_blank"><em>Compare AWS and Azure database services</em></a>. Microsoft Learn.

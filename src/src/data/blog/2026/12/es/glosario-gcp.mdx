@@ -1,0 +1,502 @@
+---
+title: "Glosario de Google Cloud (GCP)."
+description: >-
+  Reconoce los servicios de Google Cloud y sus funciones en cómputo, redes,
+  almacenamiento, bases de datos, integración, seguridad, analítica e IA.
+slug: "glosario-gcp"
+pubDatetime: 2026-12-09T00:00:00-06:00
+modDatetime: 2026-12-09T00:00:00-06:00
+lang: es
+featured: false
+draft: false
+tags:
+  - gcp
+  - google-cloud
+  - computacion-en-la-nube
+  - glosario
+timezone: "America/Mexico_City"
+license: "CC BY-NC-ND 4.0"
+licenseUrl: "https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode.es"
+---
+
+## Introducción
+
+Google Cloud, también conocida como Google Cloud Platform (GCP), renombra sus
+productos con más frecuencia que otros proveedores. Cloud Functions es ahora
+Cloud Run functions, Dataproc es Managed Service for Apache Spark y Vertex AI es
+Gemini platform. Muchos tutoriales, diagramas y nombres de API conservan la
+denominación anterior, por lo que este glosario la indica entre paréntesis
+cuando ayuda a encontrar documentación.
+
+Las entradas están agrupadas por función, desde el cómputo y las redes hasta la
+analítica y la migración. Cada una da el nombre completo del servicio, explica
+qué problema resuelve y muestra un ejemplo de uso. El glosario cubre los
+servicios de uso más frecuente en cada área. Los proveedores agregan, renombran
+y retiran servicios con frecuencia, así que este glosario puede quedar
+desfasado. La fuente de verdad es el <a
+href="https://docs.cloud.google.com/docs/product-list" target="_blank">catálogo
+oficial de Google Cloud</a>.
+
+Los glosarios de [Alibaba Cloud](/es/posts/2026/12/glosario-aliyun),
+[AWS](/es/posts/2026/12/glosario-aws) y [Microsoft
+Azure](/es/posts/2026/12/glosario-azure) siguen el mismo orden de secciones.
+Para encontrar el servicio equivalente en otra nube, consulta la [comparación de
+servicios](/es/posts/2026/12/comparacion-servicios-cloud).
+
+---
+
+## Tabla de contenido
+
+---
+
+## Cómputo y contenedores
+
+### Compute Engine — Máquinas virtuales
+
+Permite ejecutar instancias con la imagen de sistema operativo, la familia de
+máquinas y los discos que necesita una carga. Es una opción para aplicaciones
+que requieren control del sistema invitado o dependen de software instalado
+directamente en el servidor.
+
+### Autoscaler de Compute Engine — Escalamiento automático de máquinas virtuales
+
+Ajusta el número de máquinas virtuales de un grupo de instancias administrado
+(MIG), que las crea a partir de una plantilla común. Puedes basar el
+escalamiento en el uso de CPU, en la capacidad de un balanceador o en métricas
+de Cloud Monitoring.
+
+### GKE (Google Kubernetes Engine) — Kubernetes administrado
+
+Ejecuta aplicaciones en clústeres Kubernetes con un plano de control
+administrado. En Autopilot, Google también administra la infraestructura de
+nodos. Con el modo Standard puedes configurar los grupos de nodos y ajustar la
+infraestructura según requisitos propios.
+
+### Cloud Run functions (antes Cloud Functions) — Funciones sin servidor
+
+Despliega código que responde a solicitudes HTTP o a eventos, por ejemplo,
+notificaciones de Cloud Storage que llegan mediante Eventarc. Cloud Run se
+encarga de ejecutar la función y ajustar capacidad al tráfico y a la
+configuración del servicio.
+
+### Cloud Run — Alojamiento de aplicaciones en contenedores
+
+Ejecuta servicios y trabajos en contenedores sobre infraestructura administrada.
+Puedes exponer una API HTTP como servicio o lanzar como trabajo un contenedor
+que termina al completar una tarea. Cada revisión de un servicio puede recibir
+una proporción distinta del tráfico.
+
+### App Engine — Plataforma administrada para aplicaciones web
+
+Ejecuta aplicaciones web a partir de su código en lenguajes como Python, Java,
+Node.js, Go o PHP. El entorno estándar escala de forma automática, incluso a
+cero instancias cuando no hay tráfico. El entorno flexible ejecuta la aplicación
+en contenedores sobre máquinas virtuales de Compute Engine.
+
+### Batch — Trabajos por lotes
+
+Programa y ejecuta trabajos por lotes en máquinas virtuales de Compute Engine.
+Defines las tareas como _scripts_ o contenedores, y Batch crea los recursos,
+ejecuta las tareas y los elimina al terminar. Sirve para simulaciones,
+procesamiento de imágenes o análisis genómicos.
+
+### Artifact Registry — Registro de imágenes y paquetes
+
+Almacena imágenes de contenedor y paquetes de distintos ecosistemas. Puedes
+controlar quién publica y consume cada repositorio y usar artefactos versionados
+en despliegues de GKE o Cloud Run.
+
+## Redes y entrega de contenido
+
+### Virtual Private Cloud (VPC) — Red virtual privada
+
+Proporciona una red de alcance global con subredes regionales. Puedes asignar
+rangos IP y aplicar reglas de firewall para comunicar recursos entre regiones
+manteniendo controles de acceso en la misma red.
+
+### Application Load Balancer de Cloud Load Balancing — Balanceo HTTP y HTTPS
+
+Distribuye tráfico web entre destinos como máquinas virtuales o servicios
+administrados compatibles. Puedes definir reglas por dominio o ruta y elegir
+modalidades internas o externas con alcance regional o global, según el diseño.
+
+### Network Load Balancer de Cloud Load Balancing — Balanceo TCP y UDP
+
+Distribuye tráfico en la capa de transporte. La modalidad de transferencia
+directa (_passthrough_) conserva la dirección IP de origen del cliente, mientras
+que la modalidad de proxy termina la conexión en el balanceador. Puedes elegir
+un alcance externo o interno según dónde estén los clientes.
+
+### Cloud CDN — Distribución de contenido
+
+Sirve respuestas desde puntos de presencia próximos a los usuarios. Se integra
+con el balanceo de aplicaciones externo y permite controlar qué respuestas se
+guardan en caché, durante cuánto tiempo y cuándo conviene invalidarlas.
+
+### Cloud DNS — Resolución de nombres de dominio
+
+Administra registros en zonas públicas y privadas. Puedes publicar el nombre de
+una aplicación web y mantener, en otra zona, nombres que solo se resuelven desde
+redes autorizadas.
+
+### Cloud NAT — Traducción de direcciones de red
+
+Con Public NAT, los recursos compatibles con direcciones privadas pueden iniciar
+conexiones a Internet mediante direcciones de salida de la pasarela. La función
+de traducción se presta como servicio distribuido en la red, sin instancias
+proxy que debas operar.
+
+### Cloud NGFW (Cloud Next Generation Firewall) — Firewall de red administrado
+
+Aplica reglas de firewall distribuidas a las máquinas virtuales de una VPC
+mediante políticas jerárquicas, globales o regionales. Los niveles superiores
+agregan filtrado por nombres de dominio y ubicación geográfica, además de
+prevención de intrusiones. No necesitas desviar el tráfico hacia un dispositivo
+central.
+
+### Cloud Interconnect — Enlace privado con redes externas
+
+Conecta una red externa con Google Cloud mediante un enlace dedicado o a través
+de un socio. Puedes dimensionar la capacidad y definir el enrutamiento para
+intercambiar datos de forma sostenida entre una red local y la VPC.
+
+### Cloud VPN — Conexiones cifradas entre redes
+
+Conecta redes con túneles IPsec. Una configuración de alta disponibilidad
+combina interfaces y túneles redundantes para que el tráfico pueda seguir una
+ruta alternativa si se interrumpe la principal.
+
+### Private Service Connect — Acceso privado a servicios
+
+Crea puntos de conexión con direcciones internas de tu VPC para consumir API de
+Google o servicios publicados por otros proyectos y organizaciones. El tráfico
+se mantiene dentro de la red de Google, y el productor del servicio no necesita
+compartir su red con el consumidor.
+
+### Network Connectivity Center — Interconexión de redes
+
+Organiza las conexiones de red en un modelo de concentrador y radios. Puedes
+conectar redes VPC, túneles de Cloud VPN y enlaces de Cloud Interconnect a un
+concentrador central para que intercambien rutas entre sí.
+
+## Almacenamiento
+
+### Cloud Storage — Almacenamiento de objetos
+
+Guarda objetos en _buckets_ regionales, birregionales o multirregionales. Puedes
+entregar archivos, conservar respaldos o alimentar procesos analíticos. Las
+clases y reglas de ciclo de vida permiten administrar el costo cuando cambia la
+frecuencia de acceso.
+
+### Hyperdisk y Persistent Disk — Almacenamiento en bloques
+
+Son familias de discos persistentes que puedes usar con máquinas de Compute
+Engine según la serie y el tipo de disco. Hyperdisk permite ajustar IOPS o
+rendimiento en los tipos que ofrecen esas opciones. En ambas familias puedes
+crear instantáneas para proteger los volúmenes.
+
+### Filestore — Sistemas de archivos compartidos
+
+Proporciona recursos compartidos NFS administrados. Los clientes autorizados,
+como instancias de Compute Engine o nodos de GKE, pueden montar el mismo sistema
+de archivos para atender cargas con acceso concurrente.
+
+### Backup and DR Service — Respaldos y recuperación ante desastres
+
+Centraliza los respaldos de máquinas virtuales de Compute Engine, bases de datos
+y otras cargas compatibles. Puedes definir planes con frecuencia y retención, y
+guardar las copias en bóvedas que impiden borrarlas antes de tiempo.
+
+## Bases de datos y caché
+
+### Cloud SQL — Bases relacionales administradas
+
+Hospeda instancias de MySQL, PostgreSQL y SQL Server. Google se ocupa de
+mantenimiento de infraestructura y ofrece opciones de respaldo, réplicas y alta
+disponibilidad según el motor y la configuración.
+
+### AlloyDB for PostgreSQL — Base PostgreSQL nativa de la nube
+
+Es compatible con PostgreSQL y separa el cómputo del almacenamiento. Incluye un
+motor columnar en memoria que acelera las consultas analíticas sobre los mismos
+datos transaccionales. Las réplicas de lectura comparten el almacenamiento con
+la instancia principal.
+
+### Firestore — Base de datos NoSQL de documentos
+
+Organiza documentos en colecciones y ofrece consultas basadas en índices.
+Resulta útil cuando una aplicación necesita guardar y recuperar datos con
+estructura flexible. En modo nativo también permite escuchar cambios mediante
+clientes compatibles.
+
+Firestore con compatibilidad con MongoDB permite usar controladores y
+herramientas de MongoDB sobre la misma infraestructura. Es la opción de Google
+Cloud para aplicaciones que ya usan la API de MongoDB.
+
+### Memorystore — Caché administrada en memoria
+
+Ofrece opciones administradas como Valkey, Redis y Memcached. Puedes mantener
+datos de lectura frecuente cerca de la aplicación y reducir las consultas a la
+base principal. La elección del motor influye en el modelo de datos y en las
+opciones de disponibilidad.
+
+## Integración y mensajería
+
+### Cloud Tasks — Colas para ejecutar tareas asíncronas
+
+Recibe tareas que la cola despacha a un destino, como un servicio HTTP. Puedes
+programar el envío, controlar la tasa de despacho y definir reintentos. Por
+ejemplo, una aplicación puede solicitar el envío de una notificación sin
+bloquear la respuesta al usuario.
+
+### Pub/Sub — Publicación y suscripción
+
+Un publicador envía mensajes a un tema y cada suscripción recibe una copia. Los
+suscriptores pueden extraer los mensajes o recibirlos por envío a un punto de
+conexión HTTP. Sirve para desacoplar servicios y para ingerir flujos de eventos
+que después procesan otras herramientas, como BigQuery.
+
+### Eventarc — Enrutamiento de eventos
+
+Entrega eventos de fuentes compatibles a destinos como Cloud Run. El formato
+CloudEvents facilita que el destino interprete metadatos como el tipo y el
+origen. Las modalidades del servicio ofrecen diferentes opciones para recibir,
+filtrar y distribuir eventos.
+
+### Managed Service for Apache Kafka — Apache Kafka administrado
+
+Opera la infraestructura de clústeres Kafka para que puedas escribir y leer
+eventos mediante el protocolo de Kafka. Conserva el modelo de temas, particiones
+y grupos de consumidores para aplicaciones que ya dependen de esas interfaces.
+
+### Apigee — Administración del ciclo de vida de API
+
+Publica API mediante proxies delante de los servicios de origen. Puedes aplicar
+políticas de autenticación y cuotas, consultar métricas de uso y organizar las
+API en productos para distintos consumidores.
+
+### Workflows — Orquestación de flujos de trabajo
+
+Ejecuta una secuencia de pasos definida en YAML o JSON. Cada paso puede llamar a
+servicios de Cloud Run, a API de Google Cloud o a otros puntos de conexión HTTP.
+Puedes agregar condiciones, reintentos y esperas sin escribir un servicio que
+coordine el proceso.
+
+## Seguridad y observabilidad
+
+### IAM (Identity and Access Management) — Identidades y permisos
+
+Otorga roles a identidades para autorizar acciones sobre recursos de Google
+Cloud. Las políticas pueden aplicarse en distintos niveles de la jerarquía,
+desde la organización hasta recursos concretos. Por ejemplo, una cuenta de
+servicio puede tener acceso de lectura a un _bucket_ determinado.
+
+### IAP (Identity-Aware Proxy) — Acceso según la identidad
+
+Controla el acceso a aplicaciones web y a máquinas virtuales según la identidad
+del usuario, en lugar de la red desde la que se conecta. Con el reenvío de TCP
+puedes abrir sesiones SSH o RDP a máquinas sin dirección IP pública.
+
+### Identity Platform — Identidades para usuarios de aplicaciones
+
+Agrega registro e inicio de sesión a tus aplicaciones con contraseñas, números
+de teléfono o proveedores federados compatibles con SAML u OpenID Connect.
+Admite autenticación multifactor y permite separar usuarios y configuraciones
+por inquilino dentro de un mismo proyecto.
+
+### Cloud KMS (Key Management Service) — Administración de claves criptográficas
+
+Organiza claves y versiones de claves que las aplicaciones o los servicios
+integrados usan para operaciones criptográficas. Puedes decidir qué identidades
+tienen permiso de uso y cómo se rotan las claves que administras.
+
+### Secret Manager — Administración de secretos
+
+Conserva credenciales, tokens y otros valores en secretos versionados. Un
+servicio puede recuperar el valor mediante su identidad autorizada y seguir
+usando una versión concreta durante un despliegue gradual.
+
+### Certificate Manager — Certificados TLS
+
+Obtiene y administra certificados para los balanceadores de carga. Puedes usar
+certificados administrados por Google, que se emiten y renuevan automáticamente,
+o subir certificados propios. Un mismo balanceador puede atender muchos dominios
+mediante mapas de certificados.
+
+### Google Cloud Armor — Protección de aplicaciones web y contra DDoS
+
+Aplica políticas de seguridad a recursos de balanceo compatibles. Incluye reglas
+para filtrar tráfico web y mecanismos de protección frente a ataques
+distribuidos de denegación de servicio. Las opciones dependen del nivel y del
+tipo de recurso protegido.
+
+### Cloud Monitoring — Métricas, alertas y paneles
+
+Agrupa métricas de la nube y de tus cargas. Puedes definir condiciones de
+alerta, visualizar indicadores por servicio y vigilar la disponibilidad desde
+fuera de la aplicación con comprobaciones de tiempo de actividad.
+
+### Cloud Logging — Recolección y análisis de registros
+
+Recoge registros de servicios y aplicaciones y permite consultarlos con filtros.
+Puedes definir destinos para conservarlos o exportarlos y correlacionar
+registros con solicitudes cuando las aplicaciones incluyen identificadores de
+seguimiento.
+
+### Cloud Trace — Trazas distribuidas
+
+Recoge trazas de las solicitudes que atraviesan varios servicios y muestra la
+latencia de cada tramo. Acepta datos de OpenTelemetry. Puedes comparar la
+latencia entre versiones de un servicio para detectar si un despliegue la
+empeoró.
+
+### Security Command Center — Detección de amenazas y postura de seguridad
+
+Inventaría los recursos de la organización, detecta configuraciones inseguras y
+vulnerabilidades, e identifica amenazas activas. Los hallazgos se presentan en
+un mismo lugar para que puedas priorizar su corrección. Las funciones
+disponibles dependen del nivel contratado.
+
+### Cloud Audit Logs — Auditoría de operaciones
+
+Registra quién hizo qué, dónde y cuándo sobre los recursos de Google Cloud. Los
+registros de actividad de administración se generan siempre, mientras que los de
+acceso a datos suelen requerir que los actives. Puedes consultarlos en Cloud
+Logging como cualquier otro registro.
+
+## Administración y automatización
+
+### Infrastructure Manager — Infraestructura como código
+
+Despliega y administra recursos de Google Cloud a partir de configuraciones de
+Terraform. El servicio ejecuta Terraform en un entorno de Cloud Build y guarda
+los metadatos del despliegue, así que no necesitas mantener tu propio servidor
+de automatización.
+
+### Resource Manager — Jerarquía de organización, carpetas y proyectos
+
+Organiza los recursos en una jerarquía que parte de la organización, pasa por
+carpetas y llega a los proyectos. Las políticas de IAM y de organización se
+heredan hacia abajo. No debe confundirse con Azure Resource Manager, que es la
+capa de despliegue de Azure.
+
+### Organization Policy Service — Restricciones para toda la organización
+
+Aplica restricciones a los recursos de una organización, una carpeta o un
+proyecto. Puedes impedir que se creen claves para cuentas de servicio o limitar
+las ubicaciones donde se crean recursos. IAM decide quién puede actuar, mientras
+que estas restricciones deciden qué configuraciones se permiten.
+
+### VM Manager — Operación de máquinas virtuales
+
+Reúne herramientas para administrar flotas de máquinas virtuales de Compute
+Engine. Puedes aplicar parches del sistema operativo con implementaciones
+programadas, consultar el inventario de paquetes y mantener configuraciones
+mediante políticas.
+
+### Cloud Build — Integración y entrega continuas
+
+Ejecuta compilaciones en contenedores a partir de un archivo de configuración
+con pasos. Puede activarse con un cambio en el repositorio, construir una
+imagen, publicarla en Artifact Registry y desplegarla en Cloud Run o GKE.
+
+## Analítica e inteligencia artificial
+
+### BigQuery — Almacén de datos para analítica
+
+Ejecuta consultas SQL sobre volúmenes grandes de datos con infraestructura
+administrada. Puedes cargar tablas o consultar fuentes compatibles, y usar
+particiones para reducir los datos que examina una consulta.
+
+### Managed Service for Apache Spark (antes Dataproc) — Procesamiento distribuido
+
+Ejecuta trabajos de Spark en clústeres administrados o en una modalidad sin
+servidor. Puedes transformar conjuntos de datos de Cloud Storage y usar luego
+los resultados en una aplicación analítica. Los nombres de la API y algunas
+herramientas siguen usando Dataproc.
+
+### Dataflow — Procesamiento de flujos y lotes
+
+Ejecuta canalizaciones de Apache Beam que procesan datos en flujo continuo o por
+lotes con el mismo código. Puedes leer mensajes de Pub/Sub, enriquecerlos y
+escribirlos en BigQuery mientras el servicio ajusta el número de trabajadores.
+
+### Cloud Data Fusion — Integración y transformación de datos
+
+Ofrece un editor visual para construir canalizaciones de extracción,
+transformación y carga (ETL). Incluye conectores para bases de datos, archivos y
+aplicaciones, de modo que puedes llevar datos de un sistema transaccional a
+BigQuery sin programar cada paso.
+
+### Looker — Inteligencia de negocios
+
+Define un modelo semántico con LookML para que cada métrica tenga la misma
+definición en todos los reportes. Sobre ese modelo puedes crear paneles,
+explorar datos de BigQuery y de otras bases SQL, y programar el envío de
+reportes.
+
+### Managed training en Gemini platform — Entrenamiento administrado
+
+Es la capacidad de entrenamiento administrado antes conocida como Vertex AI
+Training. Ejecuta código de entrenamiento sobre recursos administrados, con
+opciones de CPU, GPU o TPU según la modalidad. Puedes controlar dependencias,
+datos de entrada y destino de los artefactos del modelo.
+
+### Gemini platform (antes Vertex AI Platform) — Acceso a modelos de IA generativa
+
+Integra un catálogo de modelos de Google y de terceros, con herramientas para
+probarlos, evaluarlos e incorporarlos a aplicaciones. Para consumir un modelo,
+revisa qué API y opciones de despliegue tiene disponibles.
+
+## Migración
+
+### Database Migration Service — Migración de bases de datos
+
+Migra bases MySQL, PostgreSQL, SQL Server y Oracle hacia Cloud SQL o AlloyDB.
+Después de la carga inicial replica los cambios de forma continua, de modo que
+el cambio a la base nueva requiere poco tiempo de inactividad.
+
+### Migrate to Virtual Machines — Migración de servidores
+
+Migra máquinas virtuales de VMware, AWS y Azure hacia Compute Engine. Replica
+los discos mientras el origen sigue en funcionamiento, y puedes crear clones de
+prueba antes del corte definitivo.
+
+## Fuentes verificadas
+
+- Google Cloud. (s. f.). <a href="https://docs.cloud.google.com/docs/product-list" target="_blank"><em>Google Cloud products at a glance</em></a>.
+- Google Cloud. (s. f.). <a href="https://docs.cloud.google.com/functions/docs/release-notes" target="_blank"><em>Cloud Run functions (formerly known as Cloud Functions) release notes</em></a>.
+- Google Cloud. (s. f.). <a href="https://docs.cloud.google.com/tasks/docs/dual-overview" target="_blank"><em>Understand Cloud Tasks</em></a>.
+- Google Cloud. (s. f.). <a href="https://docs.cloud.google.com/managed-spark/docs" target="_blank"><em>Managed Service for Apache Spark documentation</em></a>.
+- Google Cloud. (s. f.). <a href="https://docs.cloud.google.com/gemini/platform/name-changes" target="_blank"><em>Name changes from previous versions</em></a>.
+- Google Cloud. (s. f.). <a href="https://docs.cloud.google.com/gemini/platform/overview" target="_blank"><em>Gemini platform overview</em></a>.
+- Google Cloud. (s. f.). <a href="https://docs.cloud.google.com/gemini-enterprise-agent-platform/machine-learning/training/overview" target="_blank"><em>Serverless training overview</em></a>.
+- Google Cloud. (s. f.). <a href="https://docs.cloud.google.com/compute/docs/autoscaler" target="_blank"><em>Autoscaling groups of instances</em></a>.
+- Google Cloud. (s. f.). <a href="https://docs.cloud.google.com/load-balancing/docs/load-balancing-overview" target="_blank"><em>Cloud Load Balancing overview</em></a>.
+- Google Cloud. (s. f.). <a href="https://docs.cloud.google.com/vpc/docs/private-service-connect" target="_blank"><em>Private Service Connect</em></a>.
+- Google Cloud. (s. f.). <a href="https://docs.cloud.google.com/network-connectivity/docs/network-connectivity-center/concepts/overview" target="_blank"><em>NCC overview</em></a>.
+- Google Cloud. (s. f.). <a href="https://docs.cloud.google.com/backup-disaster-recovery/docs/concepts/backup-dr" target="_blank"><em>Backup and DR overview</em></a>.
+- Google Cloud. (s. f.). <a href="https://docs.cloud.google.com/pubsub/docs/overview" target="_blank"><em>What is Pub/Sub?</em></a>.
+- Google Cloud. (s. f.). <a href="https://docs.cloud.google.com/workflows/docs/overview" target="_blank"><em>Workflows overview</em></a>.
+- Google Cloud. (s. f.). <a href="https://docs.cloud.google.com/certificate-manager/docs/overview" target="_blank"><em>Certificate Manager overview</em></a>.
+- Google Cloud. (s. f.). <a href="https://docs.cloud.google.com/armor/docs/cloud-armor-overview" target="_blank"><em>Cloud Armor overview</em></a>.
+- Google Cloud. (s. f.). <a href="https://docs.cloud.google.com/security-command-center/docs/security-command-center-overview" target="_blank"><em>Security Command Center overview</em></a>.
+- Google Cloud. (s. f.). <a href="https://docs.cloud.google.com/logging/docs/audit" target="_blank"><em>Cloud Audit Logs overview</em></a>.
+- Google Cloud. (s. f.). <a href="https://docs.cloud.google.com/infrastructure-manager/docs/overview" target="_blank"><em>Infrastructure Manager overview</em></a>.
+- Google Cloud. (s. f.). <a href="https://docs.cloud.google.com/data-fusion/docs/concepts/overview" target="_blank"><em>Cloud Data Fusion overview</em></a>.
+- Google Cloud. (s. f.). <a href="https://docs.cloud.google.com/looker/docs/intro" target="_blank"><em>Looker</em></a>.
+- Google Cloud. (s. f.). <a href="https://docs.cloud.google.com/appengine/docs/an-overview-of-app-engine" target="_blank"><em>An overview of App Engine</em></a>.
+- Google Cloud. (s. f.). <a href="https://docs.cloud.google.com/batch/docs/get-started" target="_blank"><em>Get started with Batch</em></a>.
+- Google Cloud. (s. f.). <a href="https://docs.cloud.google.com/firewall/docs/about-firewalls" target="_blank"><em>Cloud NGFW overview</em></a>.
+- Google Cloud. (s. f.). <a href="https://docs.cloud.google.com/alloydb/docs/overview" target="_blank"><em>AlloyDB overview</em></a>.
+- Google Cloud. (s. f.). <a href="https://docs.cloud.google.com/firestore/mongodb-compatibility/docs/overview" target="_blank"><em>Firestore with MongoDB compatibility overview</em></a>.
+- Google Cloud. (s. f.). <a href="https://docs.cloud.google.com/iap/docs/concepts-overview" target="_blank"><em>Identity-Aware Proxy overview</em></a>.
+- Google Cloud. (s. f.). <a href="https://docs.cloud.google.com/identity-platform/docs" target="_blank"><em>Identity Platform documentation</em></a>.
+- Google Cloud. (s. f.). <a href="https://docs.cloud.google.com/trace/docs/overview" target="_blank"><em>Cloud Trace overview</em></a>.
+- Google Cloud. (s. f.). <a href="https://docs.cloud.google.com/resource-manager/docs/cloud-platform-resource-hierarchy" target="_blank"><em>About resource hierarchy</em></a>.
+- Google Cloud. (s. f.). <a href="https://docs.cloud.google.com/resource-manager/docs/organization-policy/overview" target="_blank"><em>Organization Policy overview</em></a>.
+- Google Cloud. (s. f.). <a href="https://docs.cloud.google.com/compute/vm-manager/docs/overview" target="_blank"><em>VM Manager</em></a>.
+- Google Cloud. (s. f.). <a href="https://docs.cloud.google.com/build/docs/overview" target="_blank"><em>Overview of Cloud Build</em></a>.
+- Google Cloud. (s. f.). <a href="https://docs.cloud.google.com/dataflow/docs/overview" target="_blank"><em>Dataflow overview</em></a>.
+- Google Cloud. (s. f.). <a href="https://docs.cloud.google.com/database-migration/docs/overview" target="_blank"><em>Database Migration Service overview</em></a>.
+- Google Cloud. (s. f.). <a href="https://docs.cloud.google.com/migrate/virtual-machines/docs/5.0/overview" target="_blank"><em>Migrate to Virtual Machines documentation</em></a>.

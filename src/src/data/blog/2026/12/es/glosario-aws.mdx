@@ -1,0 +1,541 @@
+---
+title: "Glosario de Amazon Web Services (AWS)."
+description: >-
+  Conoce los servicios de AWS por área y aprende qué función cumplen EC2, S3,
+  Lambda y otros productos en una arquitectura de nube.
+slug: "glosario-aws"
+pubDatetime: 2026-12-09T00:00:00-06:00
+modDatetime: 2026-12-09T00:00:00-06:00
+lang: es
+featured: false
+draft: false
+tags:
+  - aws
+  - computacion-en-la-nube
+  - glosario
+timezone: "America/Mexico_City"
+license: "CC BY-NC-ND 4.0"
+licenseUrl: "https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode.es"
+---
+
+## Introducción
+
+Los nombres de los servicios de Amazon Web Services (AWS) rara vez describen lo
+que hacen. EC2 y S3 son siglas, mientras que Route 53 y CloudWatch son marcas.
+Si lees un diagrama de arquitectura o una factura sin conocerlos, es difícil
+saber qué parte de la aplicación representa cada uno.
+
+Las entradas están agrupadas por función, desde el cómputo y las redes hasta la
+analítica y la migración. Cada una da el nombre completo del servicio, explica
+qué problema resuelve y muestra un ejemplo de uso. El glosario cubre los
+servicios de uso más frecuente en cada área. Los proveedores agregan, renombran
+y retiran servicios con frecuencia, así que este glosario puede quedar
+desfasado. La fuente de verdad es el <a
+href="https://docs.aws.amazon.com/whitepapers/latest/aws-overview/amazon-web-services-cloud-platform.html"
+target="_blank">catálogo oficial de AWS</a>.
+
+Los glosarios de [Alibaba Cloud](/es/posts/2026/12/glosario-aliyun), [Microsoft
+Azure](/es/posts/2026/12/glosario-azure) y [Google
+Cloud](/es/posts/2026/12/glosario-gcp) siguen el mismo orden de secciones. Para
+encontrar el servicio equivalente en otra nube, consulta la [comparación de
+servicios](/es/posts/2026/12/comparacion-servicios-cloud).
+
+---
+
+## Tabla de contenido
+
+---
+
+## Cómputo y contenedores
+
+### Amazon EC2 (Elastic Compute Cloud) — Máquinas virtuales
+
+Proporciona instancias con capacidad de CPU y memoria ajustada al tipo de carga.
+Puedes elegir la imagen de arranque, instalar un entorno de ejecución y
+configurar el sistema operativo. Se suele combinar con volúmenes EBS para
+conservar datos y con grupos de seguridad para controlar el tráfico.
+
+### Amazon EC2 Auto Scaling — Escalamiento automático de máquinas virtuales
+
+Mantiene un grupo de instancias EC2 con un número mínimo, máximo y deseado de
+servidores. Puedes definir políticas que agregan instancias cuando sube el uso
+de CPU y las retiran cuando baja. El grupo también reemplaza las instancias que
+no superan las comprobaciones de estado.
+
+### Amazon EKS (Elastic Kubernetes Service) — Kubernetes administrado
+
+AWS opera el plano de control de Kubernetes. Tú despliegas las aplicaciones y
+decides cómo proporcionar capacidad para sus _pods_, según el modo de operación.
+Es útil si tu equipo ya utiliza manifiestos y herramientas del ecosistema
+Kubernetes.
+
+### AWS Fargate — Contenedores sin administrar servidores
+
+Ejecuta tareas de Amazon ECS y _pods_ de Amazon EKS sin que aprovisiones ni
+actualices instancias. Indicas la CPU y la memoria de cada tarea, y AWS asigna
+la capacidad. Pagas por los recursos que usa el contenedor mientras se ejecuta.
+
+### AWS Lambda — Funciones sin servidor
+
+Ejecuta código en respuesta a invocaciones y eventos. Puedes procesar un mensaje
+de SQS o un objeto nuevo de S3 sin aprovisionar servidores. La forma de invocar
+la función influye en su comportamiento ante errores, y la ejecución está sujeta
+a límites como el tiempo máximo por invocación.
+
+### Amazon ECS Express Mode — Alojamiento de contenedores web
+
+Configura un servicio de Amazon ECS sobre AWS Fargate a partir de una imagen de
+contenedor. El modo Express aprovisiona componentes como el balanceador, las
+políticas de escalamiento y la observabilidad básica. Está orientado a
+aplicaciones web y API que necesitan un punto de entrada HTTP.
+
+### AWS Elastic Beanstalk — Plataforma administrada para aplicaciones web
+
+Despliega una aplicación a partir de su código en entornos como Java, .NET,
+Node.js, Python o PHP. Elastic Beanstalk crea las instancias EC2, el balanceador
+y el grupo de escalamiento, y tú conservas acceso a esos recursos. Es una vía
+rápida para publicar una aplicación web sin construir la infraestructura pieza
+por pieza.
+
+### AWS Batch — Trabajos por lotes
+
+Ejecuta trabajos en contenedores que esperan en colas hasta que hay capacidad.
+El servicio aprovisiona instancias EC2 o capacidad de Fargate según los recursos
+que pide cada trabajo. Sirve para procesar miles de archivos, ejecutar
+simulaciones o renderizar video sin mantener un clúster encendido.
+
+### Amazon ECR (Elastic Container Registry) — Registro de imágenes de contenedor
+
+Almacena imágenes y otros artefactos compatibles con OCI en repositorios. Puedes
+publicar una revisión desde tu proceso de integración continua y autorizar que
+ECS, EKS u otros clientes la descarguen durante el despliegue.
+
+## Redes y entrega de contenido
+
+### Amazon VPC (Virtual Private Cloud) — Red virtual privada
+
+Organiza recursos dentro de una red lógica con rangos IP, subredes y tablas de
+rutas. Puedes colocar un balanceador en subredes públicas y mantener los
+servidores de aplicación en subredes privadas, con reglas de acceso entre ambos.
+
+### Application Load Balancer de Elastic Load Balancing — Balanceo HTTP y HTTPS
+
+Distribuye tráfico web entre destinos como instancias o contenedores. Evalúa
+reglas basadas en atributos de la solicitud, como el dominio o la ruta, y
+comprueba el estado de los destinos antes de enviarles solicitudes.
+
+### Network Load Balancer de Elastic Load Balancing — Balanceo TCP y UDP
+
+Distribuye conexiones en la capa de transporte, sin examinar el contenido HTTP
+de las solicitudes. Es útil para protocolos distintos de HTTP, como el de una
+base de datos o un servidor de juegos, y para cargas que necesitan direcciones
+IP estáticas por zona.
+
+### Amazon CloudFront — Distribución de contenido
+
+Entrega contenido mediante nodos cercanos a los usuarios y aplica reglas de
+caché frente a orígenes como un _bucket_ de S3 o un servidor web. Puedes definir
+un comportamiento para archivos estáticos y otro para solicitudes dinámicas.
+
+### Amazon Route 53 — Resolución de nombres de dominio
+
+Administra registros DNS en zonas alojadas públicas y privadas. Ofrece políticas
+de enrutamiento y comprobaciones de estado útiles para devolver respuestas
+distintas según la arquitectura, por ejemplo, al conmutar entre destinos.
+
+### NAT Gateway de Amazon VPC — Traducción de direcciones de red
+
+Con una pasarela NAT pública, las instancias de una subred privada pueden
+iniciar conexiones a Internet. El tráfico de retorno sigue la conexión
+establecida y los servidores conservan sus direcciones privadas.
+
+### AWS Network Firewall — Firewall de red administrado
+
+Inspecciona el tráfico que entra y sale de una VPC con reglas con estado y sin
+estado. Puedes bloquear dominios, filtrar protocolos y aplicar reglas
+compatibles con Suricata para detectar intrusiones. Se despliega en subredes
+dedicadas, y las tablas de rutas dirigen el tráfico hacia él.
+
+### AWS Direct Connect — Enlace privado con redes externas
+
+Ofrece una conexión de red dedicada o aprovisionada por un asociado hacia AWS.
+Puedes usar interfaces virtuales para integrar una red corporativa con recursos
+de AWS y planear enlaces redundantes cuando la disponibilidad lo requiera.
+
+### AWS Site-to-Site VPN — Conexiones cifradas entre redes
+
+Establece túneles IPsec entre una red externa y una puerta de enlace de AWS.
+Puedes conectar una sucursal a una VPC o usar los túneles como parte de un
+diseño híbrido con rutas alternativas.
+
+### AWS PrivateLink — Acceso privado a servicios
+
+Expone un servicio dentro de una VPC mediante puntos de enlace de interfaz. Tus
+aplicaciones pueden consumir servicios de AWS, de otras cuentas o de proveedores
+externos con direcciones privadas, sin que el tráfico pase por Internet.
+
+### AWS Transit Gateway — Interconexión de redes
+
+Funciona como un enrutador central al que conectas varias VPC y redes locales.
+En lugar de crear un enlace entre cada par de redes, cada una se conecta a la
+pasarela. Las tablas de rutas deciden qué redes pueden comunicarse entre sí.
+
+## Almacenamiento
+
+### Amazon S3 (Simple Storage Service) — Almacenamiento de objetos
+
+Guarda objetos y sus metadatos en _buckets_. Puedes servir contenido estático,
+preservar respaldos o construir un lago de datos. Las políticas y los permisos
+controlan el acceso, mientras que las reglas de ciclo de vida ayudan a
+conservar, mover o eliminar objetos según su antigüedad.
+
+### Amazon EBS (Elastic Block Store) — Almacenamiento en bloques
+
+Proporciona volúmenes para instancias EC2. Sirve como disco de arranque o unidad
+de datos, por ejemplo, para una base administrada por tu equipo. Los tipos de
+volumen ofrecen distintas combinaciones de rendimiento y capacidad, y puedes
+crear instantáneas para recuperar datos.
+
+### Amazon EFS (Elastic File System) — Sistemas de archivos compartidos
+
+Proporciona sistemas de archivos NFS administrados que varios clientes
+autorizados pueden montar a la vez. Permite compartir un directorio entre
+instancias Linux o contenedores sin administrar un servidor de archivos propio.
+
+### AWS Backup — Respaldos centralizados
+
+Define planes de respaldo con frecuencia y retención para recursos como
+volúmenes EBS, bases RDS, tablas DynamoDB y sistemas de archivos EFS. Los
+respaldos se guardan en bóvedas, y puedes copiarlos a otra región o cuenta para
+recuperarte de un incidente.
+
+## Bases de datos y caché
+
+### Amazon RDS (Relational Database Service) — Bases relacionales administradas
+
+Ofrece instancias de motores como PostgreSQL, MySQL y SQL Server, con funciones
+de respaldo y mantenimiento administrado. Si la carga requiere alta
+disponibilidad, puedes elegir una configuración Multi-AZ compatible con el motor
+y la modalidad de despliegue.
+
+### Amazon Aurora — Base relacional nativa de la nube
+
+Es un motor compatible con MySQL y PostgreSQL que separa el cómputo del
+almacenamiento. El volumen de datos se replica entre varias zonas de
+disponibilidad y crece de forma automática. Las réplicas de lectura comparten
+ese volumen, por lo que se agregan sin copiar los datos.
+
+### Amazon DynamoDB — Base NoSQL de clave-valor y documentos
+
+Almacena elementos en tablas que se consultan mediante una clave de partición y,
+cuando la defines, una clave de ordenación. Resulta útil para cargas con
+patrones de acceso conocidos, como obtener pedidos por cliente y fecha. Los
+índices secundarios permiten atender patrones adicionales.
+
+### Amazon DocumentDB — Base de documentos compatible con MongoDB
+
+Almacena documentos JSON y acepta controladores y herramientas de MongoDB. Al
+igual que Aurora, separa el cómputo del almacenamiento. Antes de migrar, revisa
+qué versiones de la API de MongoDB y qué operadores admite.
+
+### Amazon ElastiCache — Caché administrada en memoria
+
+Ofrece motores como Valkey, Redis OSS y Memcached, según la modalidad. Puedes
+reutilizar lecturas frecuentes o compartir estados breves, como sesiones, entre
+los servidores de una aplicación. La elección del motor condiciona las
+estructuras de datos y las opciones de replicación.
+
+## Integración y mensajería
+
+### Amazon SQS (Simple Queue Service) — Colas de mensajes
+
+Desacopla los procesos que producen trabajo de los que lo ejecutan. Por ejemplo,
+un servicio puede encolar una tarea y un conjunto de consumidores procesarla
+cuando tenga capacidad. SQS ofrece colas estándar y FIFO con distintas garantías
+de orden y entrega.
+
+### Amazon SNS (Simple Notification Service) — Publicación y suscripción
+
+Un productor publica un mensaje en un tema y el servicio lo entrega a todos sus
+suscriptores, como colas SQS, funciones Lambda o puntos de conexión HTTP. Un
+patrón común combina SNS con varias colas SQS para que cada consumidor procese
+su propia copia del mensaje.
+
+### Amazon EventBridge — Enrutamiento de eventos
+
+Un bus recibe eventos de aplicaciones y servicios. Las reglas comparan su
+contenido con patrones y los envían a destinos como funciones o colas. Esto
+permite agregar un consumidor sin reprogramar el servicio que produce el evento.
+
+### Amazon MSK (Managed Streaming for Apache Kafka) — Apache Kafka administrado
+
+Administra infraestructura para ejecutar Kafka y ofrece modalidades
+aprovisionadas y sin servidor. Puedes conservar eventos en temas particionados y
+aprovechar consumidores del ecosistema Kafka para leerlos y volver a procesarlos
+dentro del periodo de retención disponible.
+
+### Amazon API Gateway — Publicación y control de API
+
+Expone API HTTP, REST o WebSocket delante de funciones y otros servicios
+compatibles. La modalidad elegida determina qué opciones tienes para autenticar
+solicitudes, limitar el tráfico y administrar etapas de despliegue.
+
+### AWS Step Functions — Orquestación de flujos de trabajo
+
+Coordina los pasos de un proceso mediante máquinas de estados. Puedes encadenar
+funciones Lambda y llamadas a otros servicios, ejecutar ramas en paralelo y
+definir reintentos ante errores. La consola muestra en qué paso se encuentra
+cada ejecución.
+
+## Seguridad y observabilidad
+
+### AWS IAM (Identity and Access Management) — Identidades y permisos
+
+Define roles y políticas para autorizar llamadas a la API de AWS. Una aplicación
+puede asumir un rol con credenciales temporales y recibir únicamente los
+permisos necesarios para interactuar con recursos concretos.
+
+### AWS Systems Manager Session Manager — Acceso remoto sin bastión
+
+Abre sesiones de terminal en instancias EC2 y servidores locales desde la
+consola o la CLI, sin puertos SSH abiertos ni servidores bastión. El acceso se
+controla con IAM, y cada sesión puede quedar registrada para auditarla después.
+
+### Amazon Cognito — Identidades para usuarios de aplicaciones
+
+Gestiona el registro y el inicio de sesión de los usuarios finales de una
+aplicación web o móvil. Admite contraseñas, autenticación multifactor e inicio
+de sesión con proveedores externos, como Google o un proveedor SAML. La
+aplicación recibe tokens que identifican al usuario.
+
+### AWS KMS (Key Management Service) — Administración de claves criptográficas
+
+Crea y administra claves para cifrado y otras operaciones criptográficas.
+Servicios como S3 y EBS pueden usar esas claves para proteger los datos, y las
+políticas definen quién puede utilizarlas.
+
+### AWS Secrets Manager — Administración de secretos
+
+Guarda credenciales, claves de API y otros valores que una aplicación necesita
+obtener durante la ejecución. Puedes controlar el acceso mediante IAM y
+configurar la rotación para tipos de secretos compatibles.
+
+### AWS Certificate Manager (ACM) — Certificados TLS
+
+Emite y renueva certificados públicos para los dominios que controlas, e importa
+certificados de otras autoridades. Puedes asociarlos con servicios integrados,
+como CloudFront y los balanceadores de carga, para servir tráfico HTTPS sin
+instalar el certificado en cada servidor.
+
+### AWS WAF — Protección de aplicaciones web
+
+Aplica reglas a solicitudes HTTP y HTTPS en recursos compatibles, como
+distribuciones de CloudFront o balanceadores de aplicación. Puedes usar reglas
+administradas y definir otras para filtrar tráfico según atributos de tus
+solicitudes.
+
+### AWS Shield — Protección contra ataques DDoS
+
+Shield Standard protege sin costo adicional contra los ataques más comunes en
+las capas de red y de transporte. Shield Advanced agrega protecciones y
+visibilidad para recursos como CloudFront, Route 53 y los balanceadores de
+carga.
+
+### Amazon CloudWatch — Métricas, alertas y paneles
+
+Recibe métricas de servicios de AWS y de tus aplicaciones. Puedes seguir
+variables como la latencia o la tasa de errores y configurar alarmas ante
+valores fuera del intervalo esperado.
+
+### Amazon CloudWatch Logs — Recolección y análisis de registros
+
+Organiza registros en grupos y flujos con políticas de retención. Puedes
+analizarlos con Logs Insights, por ejemplo, para encontrar qué errores
+aparecieron durante un despliegue y con qué frecuencia.
+
+### AWS X-Ray — Trazas distribuidas
+
+Sigue una solicitud a través de los servicios que la atienden y muestra cuánto
+tarda cada tramo. Así encuentras qué componente provoca la latencia o los
+errores. AWS recomienda instrumentar con OpenTelemetry, porque los SDK y el
+_daemon_ propios de X-Ray dejan de tener soporte el 25 de febrero de 2027.
+
+### Amazon GuardDuty — Detección de amenazas
+
+Analiza fuentes como los eventos de CloudTrail, los registros de flujo de la VPC
+y las consultas DNS para identificar actividad sospechosa. Por ejemplo, puede
+alertar cuando una instancia se comunica con direcciones asociadas a la minería
+de criptomonedas o cuando unas credenciales se usan desde un lugar inusual.
+
+### AWS CloudTrail — Auditoría de operaciones
+
+Registra las acciones que usuarios, roles y servicios realizan en la cuenta,
+como crear una instancia o cambiar una política. Cada evento indica quién hizo
+la llamada, cuándo y desde dónde. Sirve para investigar un incidente o demostrar
+el cumplimiento de controles.
+
+## Administración y automatización
+
+### AWS CloudFormation — Infraestructura como código
+
+Crea y actualiza recursos a partir de plantillas en JSON o YAML. Una plantilla
+describe la red, los servidores y las bases de datos de un entorno, y
+CloudFormation los administra juntos como una pila. Puedes revisar un conjunto
+de cambios antes de aplicarlo.
+
+### AWS Organizations — Organización de cuentas
+
+Agrupa varias cuentas de AWS en una organización con unidades organizativas.
+Puedes consolidar la facturación y aplicar políticas de control de servicios
+(SCP) que limitan lo que pueden hacer las cuentas de cada unidad, por ejemplo,
+usar regiones no autorizadas.
+
+### AWS Config — Registro de configuración y cumplimiento
+
+Registra la configuración de tus recursos y sus cambios a lo largo del tiempo.
+Las reglas evalúan si cada recurso cumple una política, como que los volúmenes
+EBS estén cifrados, y pueden activar acciones de corrección.
+
+### AWS Systems Manager — Operación de servidores
+
+Reúne herramientas para administrar flotas de instancias EC2 y servidores
+locales. Puedes aplicar parches en ventanas de mantenimiento, ejecutar comandos
+en muchos servidores a la vez y mantener un inventario del software instalado.
+
+### AWS CodePipeline y AWS CodeBuild — Integración y entrega continuas
+
+CodeBuild compila el código y ejecuta las pruebas en contenedores efímeros.
+CodePipeline encadena las etapas de un proceso de entrega, desde el cambio en el
+repositorio hasta el despliegue. Puedes, por ejemplo, construir una imagen,
+publicarla en ECR y actualizar un servicio de ECS en cada _commit_.
+
+## Analítica e inteligencia artificial
+
+### Amazon Redshift — Almacén de datos para analítica
+
+Ejecuta consultas SQL sobre grandes conjuntos de datos. Puedes combinar datos
+cargados en el almacén con datos externos según la configuración y elegir entre
+capacidad aprovisionada o una modalidad sin servidor.
+
+### Amazon EMR — Procesamiento distribuido de datos
+
+Ejecuta herramientas como Apache Spark y Hadoop para analizar o transformar
+volúmenes que se reparten entre varios nodos. Ofrece distintas modalidades de
+ejecución para trabajos que pueden leer datos de S3 y devolver allí su salida.
+
+### Amazon Managed Service for Apache Flink — Procesamiento de flujos
+
+Ejecuta aplicaciones de Apache Flink que procesan eventos de manera continua.
+Puedes leer un flujo de Kinesis Data Streams o de Amazon MSK, calcular agregados
+por ventanas de tiempo y escribir los resultados en otro servicio con baja
+latencia.
+
+### AWS Glue — Integración y transformación de datos
+
+Descubre el esquema de tus fuentes y lo registra en un catálogo de datos. Puedes
+ejecutar trabajos de extracción, transformación y carga (ETL) para limpiar datos
+en S3 y dejarlos listos para Redshift u otras herramientas de análisis.
+
+### AWS Quick Sight (antes Amazon QuickSight) — Inteligencia de negocios
+
+Crea paneles y reportes interactivos a partir de fuentes como Redshift, S3 o
+bases relacionales. Forma parte de AWS Quick. Un equipo de negocio puede
+consultar indicadores sin escribir SQL, y los paneles pueden integrarse en otras
+aplicaciones.
+
+### Amazon SageMaker AI — Desarrollo y despliegue de modelos
+
+Ofrece recursos para entrenar, ajustar y desplegar modelos con capacidad
+administrada. Puedes ejecutar entrenamientos con tu propio código y publicar un
+modelo para recibir solicitudes de inferencia o usarlo en procesos por lotes.
+
+### Amazon Bedrock — Acceso a modelos de IA generativa
+
+Presenta un catálogo de modelos fundacionales de Amazon y otros proveedores.
+Puedes invocarlos mediante API e integrarlos en aplicaciones. Funciones como
+bases de conocimiento o controles sobre entradas y salidas se habilitan según el
+modelo y la región.
+
+## Migración
+
+### AWS DMS (Database Migration Service) — Migración de bases de datos
+
+Copia datos de una base de origen a otra de destino, incluso entre motores
+distintos, como de Oracle a PostgreSQL. Después de la carga inicial puede
+replicar los cambios en curso. Así la aplicación se detiene poco tiempo durante
+el cambio a la base nueva.
+
+### AWS Transform MGN (antes AWS Application Migration Service) — Migración de servidores
+
+Replica de forma continua los discos de servidores físicos, virtuales o de otras
+nubes hacia AWS y los convierte para que arranquen como instancias EC2. Puedes
+lanzar instancias de prueba antes del corte definitivo y agrupar los servidores
+en oleadas para migrar muchos a la vez.
+
+## Dispositivos y escritorios virtuales
+
+### AWS IoT Core — Conexión de dispositivos
+
+Conecta dispositivos mediante protocolos como MQTT y HTTPS, y autentica cada uno
+con certificados. Un motor de reglas reenvía los mensajes a servicios como
+Lambda, DynamoDB o S3. Puedes, por ejemplo, recibir las lecturas de un sensor y
+guardar las que superen un umbral.
+
+### Amazon WorkSpaces — Escritorios virtuales
+
+Entrega escritorios Windows o Linux que se ejecutan en AWS. Los usuarios se
+conectan desde un cliente o un navegador, y los datos permanecen en la nube
+aunque se pierda el equipo local. Es útil para personal temporal o para trabajar
+con datos que no deben salir de la organización.
+
+## Cómputo especializado
+
+### Amazon Braket — Acceso a hardware cuántico
+
+Permite ejecutar experimentos en simuladores o enviar trabajos a procesadores
+cuánticos de distintos proveedores desde AWS. Puedes probar un circuito en un
+simulador y luego elegir un dispositivo físico según sus características y
+disponibilidad.
+
+## Fuentes verificadas
+
+- Amazon Web Services. (2026, 2 de junio). <a href="https://docs.aws.amazon.com/whitepapers/latest/aws-overview/amazon-web-services-cloud-platform.html" target="_blank"><em>AWS services by category</em></a>.
+- Amazon Web Services. (2026, 13 de noviembre). <a href="https://docs.aws.amazon.com/decision-guides/latest/decision-guides/modern-apps-strategy-on-aws-how-to-choose.html" target="_blank"><em>Choosing a modern application strategy</em></a>.
+- Amazon Web Services. (s. f.). <a href="https://docs.aws.amazon.com/AmazonECS/latest/developerguide/express-service-overview.html" target="_blank"><em>Amazon ECS Express Mode</em></a>.
+- Amazon Web Services. (s. f.). <a href="https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Introduction.html" target="_blank"><em>What is Amazon DynamoDB?</em></a>.
+- Amazon Web Services. (s. f.). <a href="https://docs.aws.amazon.com/sagemaker/latest/dg/whatis.html" target="_blank"><em>What is Amazon SageMaker AI?</em></a>.
+- Amazon Web Services. (s. f.). <a href="https://docs.aws.amazon.com/bedrock/latest/userguide/what-is-bedrock.html" target="_blank"><em>What is Amazon Bedrock?</em></a>.
+- Amazon Web Services. (s. f.). <a href="https://docs.aws.amazon.com/braket/latest/developerguide/" target="_blank"><em>What is Amazon Braket?</em></a>.
+- Amazon Web Services. (s. f.). <a href="https://docs.aws.amazon.com/autoscaling/ec2/userguide/what-is-amazon-ec2-auto-scaling.html" target="_blank"><em>What is Amazon EC2 Auto Scaling?</em></a>.
+- Amazon Web Services. (s. f.). <a href="https://docs.aws.amazon.com/elasticloadbalancing/latest/network/introduction.html" target="_blank"><em>What is a Network Load Balancer?</em></a>.
+- Amazon Web Services. (s. f.). <a href="https://docs.aws.amazon.com/vpc/latest/privatelink/what-is-privatelink.html" target="_blank"><em>What is AWS PrivateLink?</em></a>.
+- Amazon Web Services. (s. f.). <a href="https://docs.aws.amazon.com/vpc/latest/tgw/what-is-transit-gateway.html" target="_blank"><em>What is AWS Transit Gateway for Amazon VPC?</em></a>.
+- Amazon Web Services. (s. f.). <a href="https://docs.aws.amazon.com/aws-backup/latest/devguide/whatisbackup.html" target="_blank"><em>What is AWS Backup?</em></a>.
+- Amazon Web Services. (s. f.). <a href="https://docs.aws.amazon.com/sns/latest/dg/welcome.html" target="_blank"><em>What is Amazon SNS?</em></a>.
+- Amazon Web Services. (s. f.). <a href="https://docs.aws.amazon.com/step-functions/latest/dg/welcome.html" target="_blank"><em>What is Step Functions?</em></a>.
+- Amazon Web Services. (s. f.). <a href="https://docs.aws.amazon.com/acm/latest/userguide/acm-overview.html" target="_blank"><em>What is AWS Certificate Manager?</em></a>.
+- Amazon Web Services. (s. f.). <a href="https://docs.aws.amazon.com/waf/latest/developerguide/shield-chapter.html" target="_blank"><em>AWS Shield</em></a>.
+- Amazon Web Services. (s. f.). <a href="https://docs.aws.amazon.com/guardduty/latest/ug/what-is-guardduty.html" target="_blank"><em>What is Amazon GuardDuty?</em></a>.
+- Amazon Web Services. (s. f.). <a href="https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-user-guide.html" target="_blank"><em>What is AWS CloudTrail?</em></a>.
+- Amazon Web Services. (s. f.). <a href="https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/Welcome.html" target="_blank"><em>What is CloudFormation?</em></a>.
+- Amazon Web Services. (s. f.). <a href="https://docs.aws.amazon.com/glue/latest/dg/what-is-glue.html" target="_blank"><em>What is AWS Glue?</em></a>.
+- Amazon Web Services. (s. f.). <a href="https://docs.aws.amazon.com/quick/latest/userguide/what-is.html" target="_blank"><em>What is AWS Quick?</em></a>.
+- Amazon Web Services. (s. f.). <a href="https://docs.aws.amazon.com/AmazonECS/latest/developerguide/AWS_Fargate.html" target="_blank"><em>Architect for AWS Fargate for Amazon ECS</em></a>.
+- Amazon Web Services. (s. f.). <a href="https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/Welcome.html" target="_blank"><em>What is AWS Elastic Beanstalk?</em></a>.
+- Amazon Web Services. (s. f.). <a href="https://docs.aws.amazon.com/batch/latest/userguide/what-is-batch.html" target="_blank"><em>What is AWS Batch?</em></a>.
+- Amazon Web Services. (s. f.). <a href="https://docs.aws.amazon.com/network-firewall/latest/developerguide/what-is-aws-network-firewall.html" target="_blank"><em>What is AWS Network Firewall?</em></a>.
+- Amazon Web Services. (s. f.). <a href="https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/CHAP_AuroraOverview.html" target="_blank"><em>What is Amazon Aurora?</em></a>.
+- Amazon Web Services. (s. f.). <a href="https://docs.aws.amazon.com/documentdb/latest/developerguide/what-is.html" target="_blank"><em>What is Amazon DocumentDB (with MongoDB compatibility)</em></a>.
+- Amazon Web Services. (s. f.). <a href="https://docs.aws.amazon.com/systems-manager/latest/userguide/session-manager.html" target="_blank"><em>AWS Systems Manager Session Manager</em></a>.
+- Amazon Web Services. (s. f.). <a href="https://docs.aws.amazon.com/cognito/latest/developerguide/what-is-amazon-cognito.html" target="_blank"><em>What is Amazon Cognito?</em></a>.
+- Amazon Web Services. (s. f.). <a href="https://docs.aws.amazon.com/xray/latest/devguide/xray-daemon-eos.html" target="_blank"><em>X-Ray SDK and daemon end of support timeline</em></a>.
+- Amazon Web Services. (s. f.). <a href="https://docs.aws.amazon.com/organizations/latest/userguide/orgs_introduction.html" target="_blank"><em>What is AWS Organizations?</em></a>.
+- Amazon Web Services. (s. f.). <a href="https://docs.aws.amazon.com/config/latest/developerguide/WhatIsConfig.html" target="_blank"><em>What is AWS Config?</em></a>.
+- Amazon Web Services. (s. f.). <a href="https://docs.aws.amazon.com/systems-manager/latest/userguide/what-is-systems-manager.html" target="_blank"><em>What is AWS Systems Manager?</em></a>.
+- Amazon Web Services. (s. f.). <a href="https://docs.aws.amazon.com/codepipeline/latest/userguide/welcome.html" target="_blank"><em>What is AWS CodePipeline?</em></a>.
+- Amazon Web Services. (s. f.). <a href="https://docs.aws.amazon.com/codebuild/latest/userguide/welcome.html" target="_blank"><em>What is AWS CodeBuild?</em></a>.
+- Amazon Web Services. (s. f.). <a href="https://docs.aws.amazon.com/managed-flink/latest/java/what-is.html" target="_blank"><em>What is Amazon Managed Service for Apache Flink?</em></a>.
+- Amazon Web Services. (s. f.). <a href="https://docs.aws.amazon.com/dms/latest/userguide/Welcome.html" target="_blank"><em>What is AWS Database Migration Service?</em></a>.
+- Amazon Web Services. (s. f.). <a href="https://docs.aws.amazon.com/mgn/latest/ug/what-is-application-migration-service.html" target="_blank"><em>What is AWS Transform MGN?</em></a>.
+- Amazon Web Services. (s. f.). <a href="https://docs.aws.amazon.com/iot/latest/developerguide/what-is-aws-iot.html" target="_blank"><em>What is AWS IoT?</em></a>.
+- Amazon Web Services. (s. f.). <a href="https://docs.aws.amazon.com/workspaces/latest/adminguide/amazon-workspaces.html" target="_blank"><em>What is Amazon WorkSpaces?</em></a>.
