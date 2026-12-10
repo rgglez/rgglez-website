@@ -2,6 +2,7 @@
 title: "Comment afficher des fichiers markdown \"rendus\" sous Linux."
 description: "Cet article décrit comment afficher des fichiers markdown \"rendus\" sous Linux."
 pubDatetime: 2026-03-05T00:00:00-06:00
+modDatetime: 2026-12-09T00:00:00-06:00
 author: "Rodolfo González González"
 slug: "comment-afficher-fichiers-markdown-linux"
 ogImage: "../../../../../assets/posts/2026/03/ver-markdown-linux/header.webp"
@@ -48,6 +49,32 @@ Supposons que nous ayons le document markdown suivant dans un fichier appelé `t
 ```
 
 Étant un fichier texte, il peut être ouvert avec n'importe quel éditeur. Mais si nous souhaitons voir sa représentation graphique ou sa version finale publiable, il existe plusieurs façons de le faire sous Linux :
+
+### mdless
+
+<a href="https://github.com/ttscoff/mdless" target="_blank">`mdless`</a> permet
+d'afficher des fichiers Markdown dans le terminal, avec des couleurs et la
+coloration syntaxique. Sous Debian et ses dérivés, vous pouvez l'installer à
+l'aide de la commande suivante.
+
+```bash
+sudo apt install mdless
+```
+
+Sous Ubuntu et ses dérivés, vous pouvez l'installer via Snap.
+
+```bash
+snap install mdless
+```
+
+Exécutez ensuite la commande suivante pour afficher `test.md`.
+
+```bash
+mdless test.md
+```
+
+C'est utile pour consulter rapidement un fichier Markdown sans quitter le
+terminal.
 
 ### pandoc
 

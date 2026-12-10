@@ -2,6 +2,7 @@
 title: "Cómo ver archivos markdown \"renderizados\" en Linux."
 description: "Este artículo describe cómo ver archivos markdown \"renderizados\" en Linux."
 pubDatetime: 2026-03-05T00:00:00-06:00
+modDatetime: 2026-12-09T00:00:00-06:00
 author: "Rodolfo González González"
 slug: "como-ver-archivos-markdown-linux"
 ogImage: "../../../../../assets/posts/2026/03/ver-markdown-linux/header.webp"
@@ -48,6 +49,28 @@ Digamos que tenemos el siguiente documento markdown en un archivo llamado `test.
 ```
 
 Al ser un archivo de texto, se puede ver con cualquier editor. Pero, si queremos ver su representación gráfica o su versión final publicable, existen varias formas de hacerlo en Linux:
+
+### mdless
+
+<a href="https://github.com/ttscoff/mdless" target="_blank">`mdless`</a> es un programa que permite ver archivos markdown en la terminal, con colores y resaltado de sintaxis. En Debian y derivados se puede instalar con:
+
+```bash
+sudo apt install mdless
+```
+
+En Ubuntu y derivados, se puede instalar con snap:
+
+```bash
+snap install mdless
+```
+
+Luego, para ver el archivo `test.md`:
+
+```bash
+mdless test.md
+```
+
+Esto es útil si queremos ver rápidamente el archivo markdown sin salir de la terminal.
 
 ### pandoc
 
