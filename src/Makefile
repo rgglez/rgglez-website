@@ -13,7 +13,6 @@ dev:
 
 build:
 	bun run build
-	bun run build:og
 	cp -r dist/client/pagefind public/
 
 preview:
