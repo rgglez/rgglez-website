@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T18:33:14.943Z",
+  "generatedAt": "2026-12-15T00:39:05.695Z",
   "source": "github:rgglez",
   "languages": [
     "Go",
@@ -53,7 +53,19 @@
       "stars": 1,
       "forks": 0,
       "archived": false,
-      "pushedAt": "2026-12-07T07:16:47Z"
+      "pushedAt": "2026-12-14T13:19:52Z"
+    },
+    {
+      "name": "rust-mdless",
+      "description": "Pure Rust version of mdless (less for Markdown files)",
+      "url": "https://github.com/rgglez/rust-mdless",
+      "homepage": null,
+      "language": "Rust",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "archived": false,
+      "pushedAt": "2026-12-11T05:47:24Z"
     },
     {
       "name": "rgglez-website",
@@ -67,7 +79,7 @@
       "stars": 1,
       "forks": 0,
       "archived": false,
-      "pushedAt": "2026-12-02T03:48:47Z"
+      "pushedAt": "2026-12-10T17:31:11Z"
     },
     {
       "name": "yii-quill",
