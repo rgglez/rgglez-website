@@ -128,9 +128,14 @@ function remarkMermaidBypass() {
   return (tree: any) => {
     visit(tree, "code", (node: any, index: number | undefined, parent: any) => {
       if (node.lang === "mermaid" && parent && typeof index === "number") {
+        // Escapar: si no, <b> o <br/> de las etiquetas se interpretan como HTML
+        // y se pierden al leer textContent en PostDetails.astro.
+        const source = node.value
+          .replaceAll("&", "&amp;")
+          .replaceAll("<", "&lt;");
         parent.children[index] = {
           type: "html",
-          value: `<pre class="mermaid">\n${node.value}\n</pre>`,
+          value: `<pre class="mermaid">\n${source}\n</pre>`,
         };
       }
     });

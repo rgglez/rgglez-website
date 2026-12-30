@@ -233,6 +233,22 @@ svg.mindmapDiagram [class*="section-"] span {
   color: var(--foreground) !important;
 }
 
+/* Mermaid: no heredar el texto justificado del artículo */
+[data-mermaid] foreignObject * {
+  text-align: center !important;
+}
+
+/* Mermaid: con zoom del navegador, el ancho medido da 199.99998 en vez de 200 y
+   Mermaid no parte la etiqueta, así que calcula una línea de menos y la corta.
+   Se parte siempre por CSS, también en el contenedor temporal donde mide
+   (#dmermaid-*). `width` va sin !important para respetar el que ponga Mermaid. */
+[id^="dmermaid-"] foreignObject > div,
+[data-mermaid] foreignObject > div {
+  display: block !important;
+  white-space: break-spaces !important;
+  width: max-content;
+}
+
 /* Mermaid: flowchart node shapes (graph TD, flowchart LR, etc.) */
 [id^="mermaid-"] .node rect,
 [id^="mermaid-"] .node circle,
